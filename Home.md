@@ -13,8 +13,8 @@
 * Dev
     * New
         * Big
-            * RFQ/GAP [Gap - RFQ](BigEstimation)
-            * [Big Project](BigProject)
+            * Estimation: RFQ/GAP [Gap - RFQ](BigEstimation)
+            * Dev: [Big Project](BigProject)
 
         * Mid
             * [Saas Custo Process](Process)
