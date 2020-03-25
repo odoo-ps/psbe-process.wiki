@@ -1,24 +1,5 @@
 # Ps - Saas Customisation process
 
-This page describe the process to implement customization in the Saas
-Each Saas Customization are represented by a task in the project **Ps - Saas Customisation**
-
-**Those task should be created from the menu kanban view open by the button sub-tasks on the success pack.**
-
-_**Note**: In the process, there is an analysis phase to give a good idea on how to implement the solution and give a estimation as accurate as possible. The time spend for this analysis will be counted for the recurring price.
-If you need a rough estimation, like for a presale estimation, you can talk directly with the person in charge of the support the time spend will be charge directly on the quickstart task (not taken into account for recurring price). If the client want to go further, you will have to create a task and follow the full process this mean that time will be spend for the "deep" analysis._ 
-
-
-[![Process](images/process_saas_custo.png)](https://docs.google.com/drawings/d/1ssqkjAUXbGnrDhxWx9bpqiO7bARHnccWwcg20ZIsNeM/edit)
-
-### Explanation
-For each stage the responsible, switch to and mandatory output are given.
-
- - The responsible is the one that should generate the output of the stage, the one that work on the task at this stage
- - The mandatory output is the outcome of that should be present at the end of the stage, be sure you have all the mandatory output before changing the stage to the next one. 
- - Switch To are the possible next stage
-
-<!-- Done -->
 ## 1. New
 _**Responsible:** Functional Team, Functional consultant that write the specification_  
 
