@@ -10,7 +10,7 @@ dag, jnc, bga, nsc, ise, lop
 * Tue:
 * Wed:
 * Thu:
-* Fri:
+* Fri: ise
 
 ## Goal: 
 - answer question of partners
