@@ -3,8 +3,7 @@
     * Partner
         * [Partner Request](Partner)
     * Client
-        * create a task in the project saas custo direct in Planning stage
-        * [Saas Custo Process](Process)
+        * [Saas Custo Process](Process) in planning stage
     * Functional
         * help a functional
         * Billable Support
