@@ -104,8 +104,6 @@ The initially planned hours is set in order to reserved the hour needed on the p
 ## 5. Development
 _**Responsible:** Technical Team, Assigned to_  
 
-_**Switch to:** Functional Testing_
-
 _**Mandatory output:**_ 
 
 * _Branch on github with the module_
@@ -132,8 +130,6 @@ If the specification are not clear enough ask the task owner and write down the 
 ## 6. Functional Testing 
 _**Responsible:** Functionnal Team, Task Owner_  
 
-_**Switch to:** Client Validation or Fail Validation_
-
 _**Mandatory output:**_ 
 
 * _Technical Analysis in description_
@@ -154,8 +150,6 @@ The task owner should check on the test database that the module works as needed
 ## 7. Client Validation
 _**Responsible:** Functionnal Team, Task Owner_  
 
-_**Switch to:** Merge or Fail Validation_
-
 _**Mandatory output:**_ 
 
 * _Agreement of the client_
@@ -172,8 +166,6 @@ Once the code review happen and the functional consultant has validated the feat
 <!-- Done -->
 ## 8. Fail Validation
 _**Responsible:** Technical Team, Support Responsible_  
-
-_**Switch to:** Development_
 
 _**Mandatory output:**_ 
 
@@ -192,8 +184,6 @@ _**Description:**_
 <!-- Done -->
 ## 9. Merge
 _**Responsible:** Technical Team, Consultant assigned_  
-
-_**Switch to:** Done_
 
 _**Mandatory output:**_ 
 
