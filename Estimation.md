@@ -3,7 +3,7 @@
 NBE
 
 ## Team: 
-JJE, TRI, CRO, BOA, AVS, LCO, HDE
+JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 
 ## Rotation
 * Mon: HDE
