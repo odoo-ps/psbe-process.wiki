@@ -3,7 +3,7 @@
 ## 1. New
 _**Responsible:** Functional Team, Functional consultant that write the specification_  
 
-_**Mandatory input:**_ 
+_**Mandatory output:**_ 
 
 * _Functional Specification and required information_
 * _Meaningful Name_
@@ -71,10 +71,11 @@ Add the estimation and reliability in the chatter.
 
 Add the estimation and reliability in the fields "Initially planned hours" and "Reliability" in the "Timesheets" tab. **In the field "Initially planned hours", the time should take into account the time already spend for the technical analysis.**
 
-If there is anychange in the functional analysis, update the description accordingly.
-If there is change in the estimation, add as not the new estimation. The complete estimation, we don't want to read many message and sum the number of hour to get the final estimation. 
+If there is any change in the functional analysis, update the description accordingly. The chatter is not made for that. This is the functional consultant responsibility.
 
-The time spent by the technical consultant should be logged on the task and thus will be counted for the recurring price. 
+If there is change in the estimation, add as a note the new estimation in the description and update the fields according to these change (Initially planned hours and reliability). We do not want people having to go though the chatter and do additions to get the final time. This is the Technical consultant responsibility.
+
+The entire time spent by the technical consultants must be logged on the task in the timesheets and thus will be counted for the recurring price (analysis, development, feedback, change requests, meeting about the task, etc.)
 
 
 <!-- Done -->
@@ -93,7 +94,7 @@ If the client want to change the scope, make the change accordingly in the descr
 
 if the client don't want to make de development move the task in Cancelled. After a certain amount of times (few month) without news the task can be moved to Backlog
 
-Once the client decide to go for the development, put the estimation in the field "Initially Planned Hours" in order to reserve the hour on the pack of the client and finally change the stage to planning.
+Once the client decide to go for the development, put the estimation in the field "Initially Planned Hours" in order to reserve the hour on the pack of the client and finally change the stage to planning. (should be done in analysis stage)
 
 
 <!-- Done -->
