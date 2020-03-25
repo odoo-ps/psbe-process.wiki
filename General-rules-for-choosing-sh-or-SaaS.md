@@ -1,0 +1,12 @@
+## Cases where we force the use of SH:
+
+### Based on development time
+* Customisations that take at least 20 hours
+* The customer has reached at least 20 hours on previous devs or will be over 20 hours with the new dev request
+* If you anticipate (or the sales or consultant does) that the customer will need many customization in the future and/or will need customization for which only sh will work
+
+### Based on the customization
+* Modification of the webshop's business logic. For cosmetic modifications, we can still do it in Saas if it is validated by the expert Nicolas Wisniewski (NWI)
+* If there are on_change methods on a field and you need to modify these on_change, the only way is with sh as the methods need to be overridden
+* Modification on controllers (even though it's possible in saas, it's painstakingly long)
+* Any method called automatically by Odoo for which you can't replace with server action. Example: change the behavior of a write or create method
