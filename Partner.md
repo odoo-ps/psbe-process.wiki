@@ -3,7 +3,7 @@
 MVA
 
 ## Team: 
-dag, jnc, bga, nsc, ise, lop
+jnc, bga, nsc, ise, lop
 
 ## Rotation
 * Mon: ---
