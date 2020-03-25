@@ -28,6 +28,11 @@
             * No : [Saas Custo Process](Process) in planning stage
 
 * Detailed articles
+    * [[Guidelines]].
+    * [[Is it a development?]]
+    * [[General rules for choosing sh or SaaS]]
+    * [[Saas Custo template]]
+    * [[Standard ps-tech modules]]
 
 # Internal Process
 * [Saas Custo Process](Process)
