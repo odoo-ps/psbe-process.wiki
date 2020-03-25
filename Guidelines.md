@@ -1,18 +1,6 @@
 ## Slides from presentation
 https://drive.google.com/open?id=1evaZuBGFQP-S1y_LflYKZmO4cQLnWeCC9L8_8M7Wj28
 
-## Presales tasks user assignments
-* Put yourself as **reviewer**
-* Functional is **assign to**
-* Sales is **task owner**
-* Follow the template !!!
-
-## Saas custo tasks user assignments
-* Put yourself as **reviewer**
-* functional is **task owner**
-* sales should not be there
-* **assigned to** should be empty as it is reserved for the developer of the task
-
 ## Time estimations
 On the **timesheet** tabs, in the **Initially Planned Hours** field, put the sum of the dev estimation PLUS the time spent for the analysis, BUT the reliability will only be applied to the dev part of the time, not the total time. You can reinsure your functional consultant on that.
 
