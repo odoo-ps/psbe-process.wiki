@@ -3,8 +3,6 @@
 ## 1. New
 _**Responsible:** Functional Team, Functional consultant that write the specification_  
 
-_**Switch to:** Analysis_
-
 _**Mandatory output:**_ 
 
 * _Functional Specification and required information_
