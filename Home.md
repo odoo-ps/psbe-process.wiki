@@ -21,7 +21,7 @@
         * Small
             * [Saas Custo Process](Process)
 
-    * Existing (execption big project is manage by big project team)
+    * Existing and already Done (execption big project is manage by big project team)
         * Maintenance ?
             * Yes : [Maintenance & Migration](Maintenance)
             * No : [Saas Custo Process](Process) in planning stage
