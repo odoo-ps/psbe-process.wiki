@@ -10,7 +10,7 @@
         * [Maintenance & Migration](Maintenance)
     * Presales
         * [[Presales tickets]]
-        * [[GAP/RFQ/RFI/RFP & POC]]
+        * [[GAP RFQ RFI RFP and POC]]
     * Process ask mva
 
 * Dev
