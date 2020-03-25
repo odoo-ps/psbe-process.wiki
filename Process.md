@@ -55,8 +55,8 @@ _**Responsible:** Technical Team(check rotation), Support Responsible_
 _**Mandatory output:**_ 
 
 * _Technical Analysis in description_
-* _Estimate time as note taking into account the time spend on the analysis_
-* _Timesheet Tab->Initially planned hours = time of estimation + time estimated_
+* _Estimate time in description_
+* _Timesheet Tab->Initially planned hours = time spent on estimation + time estimated_
 * _Timesheet Tab->Reliability_
 
 _**Description:**_
