@@ -65,6 +65,8 @@ _**Description:**_
 
 First of all the technical consultant should check that all the information required are present. Based on that information, he write a technical analysis, add the new section at the task's description.
 
+If you find that the task was not correctly written, put it bask as New and ping the consultant on the missing information so that they can correct it. Keep in mind the point of this is not to "punish" people, but to have processes respected. So try to be discerning, everyone makes mistakes.
+
 Add the estimation and reliability in the chatter. 
 
 Add the estimation and reliability in the fields "Initially planned hours" and "Reliability" in the "Timesheets" tab. **In the field "Initially planned hours", the time should take into account the time already spend for the technical analysis.**
