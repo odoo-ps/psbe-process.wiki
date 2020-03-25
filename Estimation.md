@@ -15,11 +15,15 @@ JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 ## Goal: 
 Manage all the estimation + help Functionnal + billable support
 
-## Task: 
-- Anlaysis (saas custo)
-- Presale
-- RFQ
-- GAP
-- BA support + Billable support
+## Tasks: 
+**Billed to customer:**
+* Saas custo analysis
+* Billable support: bug fix for customers without maintenance
+* Billable support : technical help with a database (studio issues, etc.)
+* BA support : technical questions for an existing customer
+* GAP/POC
 
+**Not billed to customer:**
+* Presales analysis (with the consultant present the entire time of the analysis)
+* RFI/RFP/RFQ
 
