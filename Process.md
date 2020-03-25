@@ -56,6 +56,8 @@ _**Mandatory output:**_
 
 * _Technical Analysis in description_
 * _Estimate time as note taking into account the time spend on the analysis_
+* _Timesheet Tab->Initially planned hours = time of estimation + time estimated_
+* _Timesheet Tab->Reliability
 
 _**Description:**_
 
