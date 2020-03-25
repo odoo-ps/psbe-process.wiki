@@ -5,6 +5,12 @@ NBE
 ## Team: 
 JJE, TRI, CRO, BOA, AVS, LCO, HDE
 
+## Rotation
+* Mon: ---
+* Tue: NBE - JJE
+* Wed: TRI - CRO
+* Thu: BOA - AVS
+* Fri: LCO - HDE
 
 ## Goal: 
 Manage all the estimation + help Functionnal + billable support
@@ -16,9 +22,4 @@ Manage all the estimation + help Functionnal + billable support
 - GAP
 - BA support + Billable support
 
-## Rotation
-* Mon: ---
-* Tue: NBE - JJE
-* Wed: TRI - CRO
-* Thu: BOA - AVS
-* Fri: LCO - HDE
+
