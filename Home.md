@@ -9,7 +9,7 @@
     * Migration Plateform
         * [Maintenance & Migration](Maintenance)
     * Presales
-        * [Presales tickets](Presales_ticket)
+        * [Presales tickets](Presales tickets)
         * [GAP/RFQ/RFI/RFP & POC](Gap)
     * Process ask mva
 
