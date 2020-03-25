@@ -17,6 +17,9 @@ _**Fields that must be empty:**_
 * _Reviewer_
 
 _**Description:**_
+
+First the functional consultant needs to determine [[is it a development?]]
+
 This stage should be use by the functional consultant as stage to set all the needed information. Once it's done, he can move the task to the stage analysis.
 
 The task should be create from the button "Sub-tasks", you reach the kanban view. Click on create.
@@ -65,6 +68,10 @@ _**Description:**_
 
 First of all the technical consultant should check that all the information required are present. Based on that information, he write a technical analysis, add the new section at the task's description.
 
+Please follow the [[Saas Custo template]].
+
+Please follow these [[guidelines]] regarding estimations, reliability, analysis and change requests.
+
 If you find that the task was not correctly written, put it bask as New and ping the consultant on the missing information so that they can correct it. Keep in mind the point of this is not to "punish" people, but to have processes respected. So try to be discerning, everyone makes mistakes.
 
 Add the estimation and reliability in the chatter. 
@@ -76,6 +83,7 @@ If there is any change in the functional analysis, update the description accord
 If there is change in the estimation, add as a note the new estimation in the description and update the fields according to these change (Initially planned hours and reliability). We do not want people having to go though the chatter and do additions to get the final time. This is the Technical consultant responsibility.
 
 The entire time spent by the technical consultants must be logged on the task in the timesheets and thus will be counted for the recurring price (analysis, development, feedback, change requests, meeting about the task, etc.)
+
 
 
 <!-- Done -->
