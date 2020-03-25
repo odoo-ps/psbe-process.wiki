@@ -14,8 +14,17 @@
 
 * Dev
     * New
+        * Big
+            * RFQ/GAP [Gap - RFQ](BigEstimation)
+            * Big Project
 
-    * Existing
+        * Mid
+            * [Saas Custo Process](Process)
+
+        * Small
+            * [Saas Custo Process](Process)
+
+    * Existing (execption big project is manage by big project team)
         * Maintenance ?
             * Yes : [Maintenance & Migration](Maintenance)
             * No : [Saas Custo Process](Process) in planning stage
@@ -24,7 +33,8 @@
 # Internal Process
 * [Saas Custo Process](Process)
 * [Maintenance & Migration](Maintenance)
-* [Estimation - Gap - RFQ - Presale - Analysis](Estimation)
+* [Gap - RFQ](BigEstimation)
+* [Estimation - Presale - Analysis](Estimation)
 * [Partner Request](Partner)
 * [[Perf & infra]]
 * [[Timesheet]]
