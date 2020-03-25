@@ -4,9 +4,7 @@
         * [Partner Request](Partner)
     * Client
         * [Saas Custo Process](Process) in planning stage
-    * Functional
-        * help a functional
-        * Billable Support
+    * Functional (help or Billable Support)
         * [Presale/support](Estimation)
     * Migration Plateform
         * [Maintenance & Migration](Maintenance)
