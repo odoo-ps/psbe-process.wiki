@@ -46,7 +46,9 @@ Existing Customization:
 
 ```
 
-Once all the information are present, change the stage to Analysis. If there is already exting customization, please tell it. If it's already in a module that's great, If you can export it with sudio, do it and push it on github. If it's in the database the developer will export it for you
+Once all the information are present, change the stage to Analysis. If there is already exting customization, please tell it. If it's already in a module that's great, If you can export it with sudio, do it and push it on github. If it's in the database the developer will export it for you.
+
+**Warning: As we are getting more and more tasks, tasks that do not have the correct information will be put back in New. Once corrected you will need to put it back in Analysis. This means the task will go back to the end of the queue, so please make sure all the fields are correctly set**
 <!-- Done -->
 
 ## 2. Analysis 
