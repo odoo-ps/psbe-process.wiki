@@ -11,6 +11,11 @@ _**Mandatory output:**_
 * _Parent Task (with SO line) and client_
 * _Subscription_
 
+_**Fields that must be empty:**_ 
+
+* _Assigned to_
+* _Reviewer_
+
 _**Description:**_
 This stage should be use by the functional consultant as stage to set all the needed information. Once it's done, he can move the task to the stage analysis.
 
