@@ -8,6 +8,8 @@
         * [Presale/support](Estimation)
     * Migration Plateform
         * [Maintenance & Migration](Maintenance)
+    * Presales
+        * [GAP/RFQ/RFI/RFP & POC](Gap)
     * Process ask mva
 
 * Dev
