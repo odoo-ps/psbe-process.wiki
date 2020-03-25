@@ -13,7 +13,7 @@ dag, jnc, bga, nsc, ise, lop
 * Fri:
 
 ## Goal: 
-Manage all the estimation + help Functionnal + billable support
+- answer question of partners
 
 ## Task: 
-- Partner Request (if new dev create a new task in saas custo)
+- Partner Request
