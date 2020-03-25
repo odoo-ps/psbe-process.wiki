@@ -14,8 +14,8 @@ Manage ALL the task cover by a maintenance fee except for big project.
 * migrate saas --> odoo.sh
 
 ## Rotation Maintenance
-Mon : Mau
-Tue : Ros
-Wed : Csc
-Thu : Pda
-Fri : Mgr
+* Mon : Mau
+* Tue : Ros
+* Wed : Csc
+* Thu : Pda
+* Fri : Mgr
