@@ -6,14 +6,24 @@
         * create a task in the project saas custo direct in Planning stage
         * [Saas Custo Process](Process)
     * Functional
-        * support/Presale
-        * [Estimation - Gap - RFQ - Presale - Analysis](Estimation)
+        * help a functional
+        * Billable Support
+        * [Presale/support](Estimation)
+    * Migration Plateform
+        * [Maintenance & Migration](Maintenance)
 
+* Dev
+    * New
+
+    * Existing
+        * Maintenance ?
+            * Yes : [Maintenance & Migration](Maintenance)
+            * No : [Saas Custo Process](Process) in planning stage
 
 
 # Internal Process
 * [Saas Custo Process](Process)
-* [Maintenance & Migration](Maintenance )
+* [Maintenance & Migration](Maintenance)
 * [Estimation - Gap - RFQ - Presale - Analysis](Estimation)
 * [Partner Request](Partner)
 * [[Perf & infra]]
