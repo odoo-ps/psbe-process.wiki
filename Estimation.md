@@ -6,11 +6,11 @@ NBE
 JJE, TRI, CRO, BOA, AVS, LCO, HDE
 
 ## Rotation
-* Mon: ---
+* Mon: HDE
 * Tue: NBE - JJE
 * Wed: TRI - CRO
 * Thu: BOA - AVS
-* Fri: LCO - HDE
+* Fri: LCO
 
 ## Goal: 
 Manage all the estimation + help Functionnal + billable support
