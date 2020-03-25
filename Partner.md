@@ -6,10 +6,10 @@ MVA
 jnc, bga, nsc, ise, lop
 
 ## Rotation
-* Mon: ---
-* Tue:
-* Wed:
-* Thu:
+* Mon: bga
+* Tue: lop
+* Wed: jun
+* Thu: nsc
 * Fri: ise
 
 ## Goal: 
