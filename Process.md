@@ -63,7 +63,9 @@ _**Description:**_
 
 First of all the technical consultant should check that all the information required are present. Based on that information, he write a technical analysis, add the new section at the task's description.
 
-Add the estimation in the chatter. **Your estimation should take into account the time already spend for the technical analysis.**
+Add the estimation and reliability in the chatter. 
+
+Add the estimation and reliability in the fields "Initially planned hours" and "Reliability" in the "Timesheets" tab. **Your estimation should take into account the time already spend for the technical analysis.**
 
 If there is anychange in the functional analysis, update the description accordingly.
 If there is change in the estimation, add as not the new estimation. The complete estimation, we don't want to read many message and sum the number of hour to get the final estimation. 
