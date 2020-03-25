@@ -27,6 +27,7 @@
             * Yes : [Maintenance & Migration](Maintenance)
             * No : [Saas Custo Process](Process) in planning stage
 
+* Detailed articles
 
 # Internal Process
 * [Saas Custo Process](Process)
