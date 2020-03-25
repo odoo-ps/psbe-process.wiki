@@ -8,7 +8,8 @@ _**Mandatory output:**_
 * _Functional Specification and required information_
 * _Meaningful Name_
 * _Task Owner_
-* _Parent Task and client_
+* _Parent Task (with SO line) and client_
+* _Subscription_
 
 _**Description:**_
 This stage should be use by the functional consultant as stage to set all the needed information. Once it's done, he can move the task to the stage analysis.
@@ -42,10 +43,9 @@ Existing Customization:
 
 Once all the information are present, change the stage to Analysis. If there is already exting customization, please tell it. If it's already in a module that's great, If you can export it with sudio, do it and push it on github. If it's in the database the developer will export it for you
 <!-- Done -->
-## 2. Analysis 
-_**Responsible:** Technical Team, Support Responsible_  
 
-_**Switch to:** Waiting for client GO_
+## 2. Analysis 
+_**Responsible:** Technical Team(check rotation), Support Responsible_  
 
 _**Mandatory output:**_ 
 
@@ -68,8 +68,6 @@ The time spent by the technical consultant should be logged on the task and thus
 ## 3. Waiting for client GO 
 _**Responsible:** Functional consultant, task owner_  
 
-_**Switch to:** Planning or Cancelled_
-
 _**Mandatory output:**_ 
 
 * _Client approbation to start the development_
@@ -89,8 +87,6 @@ Once the client decide to go for the development, put the estimation in the fiel
 ## 4. Planning 
 _**Responsible:** TFR or CVI by interim_  
 
-_**Switch to:** Nothing, just "Ready for next stage", it's a pull process here_
-
 _**Mandatory output:**_ 
 
 * _Assigned to a technical consultant_
@@ -99,11 +95,10 @@ _**Mandatory output:**_
 * _Green Light_
 
 _**Description:**_
-The responsible of the technical team (or it's backup the responsible of the functional team) assigne a technical consultant and set a deadline. The deadline is the day when the first version should be available for testing (at the end of the day).
+The responsible of the technical team (nfl)(or it's backup the responsible of the functional team) assign a technical consultant and set a deadline. The deadline is the day when the first version should be available for testing (at the end of the day).
 
 The initially planned hours is set in order to reserved the hour needed on the pack. The initially planned hour will take into account the time spend on the analysis. For example, if the estimation is 8h and 30 minutes have been spent for the analysis, the initially planned hour will be set to 8h30. 
 
-TODO: 4 Week planning methodology (see with CVI)
 
 <!-- Done -->
 ## 5. Development
