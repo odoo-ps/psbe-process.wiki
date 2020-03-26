@@ -17,7 +17,7 @@ Manage ALL the tasks covered by a maintenance fee (except for big project).
 
 ## Task: 
 * Migration 
-* task with maintenance fee
+* [Bugfix](bugfix)
 * [From Saas to Odoo.sh](from-saas-to-sh)
 
 
