@@ -1,8 +1,8 @@
 # Estimation and support
-## Elder:
+## Elder
 NBE
 
-## Team: 
+## Team
 JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 
 ## Rotation
@@ -12,10 +12,10 @@ JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 * Thu: BOA - AVS
 * Fri: LCO
 
-## Goal: 
+## Goal
 Manage all the estimation + help Functionnal + billable support
 
-## Tasks: 
+## Tasks
 **Billed to customer:**
 * Saas custo analysis
 * Billable support: bug fix for customers without maintenance
