@@ -14,6 +14,7 @@ Make sure you have all the infos you need to give correct estimate.
 
 Do not make a full estimation as for saas custo, it should be a wider estimation.
 
-If you feel uncomfortable giving an estimation because of technical challenges, and other technical consultants feel the same, we can offer to make a mini POC. It will be a billable task so the functional must validate with the customer first. We do this case by case so you can contact NBE or MVA if you have this case
-
 Remember when requests are in presales they are usually poorly detailed. Once they become a SaaS custo, new information might come to light and make the development heavier. So don't hesitate to add a little margin to your estimation to take this into account. Like this we avoid tasks doubling in estimation time when going from presales to saas custo.
+
+**SPECIAL CASE :**
+If you feel uncomfortable giving an estimation because of technical challenges, and other technical consultants feel the same, we can offer to make a mini POC. It will be a billable task so the functional must validate with the customer first. We do this case by case so you can contact NBE or MVA if you have this case
