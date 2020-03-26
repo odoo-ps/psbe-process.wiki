@@ -16,7 +16,7 @@ PDA, CSC, MAU, ROS, MGR
 Manage ALL the tasks covered by a maintenance fee (except for big project).
 
 ## Task: 
-* Migration 
+* [Migration](migration-upgrade) 
 * [Bugfix](bugfix)
 * [From Saas to Odoo.sh](from-saas-to-sh)
 
