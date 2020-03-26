@@ -1,5 +1,6 @@
 ### Bugfix
 Maintenance only takes care of issues related to a bug linked to a dev we made.
+Not sure it's linked to a dev? Create a ticket in Help. It will be redirected if necessary.  
 + Create a **task in Ps maintenance stage New**
 + Star if urgent
 + Be complete : detailed steps, version number, customer, database, credentials if required, existing customisations
