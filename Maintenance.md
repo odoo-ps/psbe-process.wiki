@@ -13,7 +13,7 @@ PDA, CSC, MAU, ROS, MGR
 * Fri: Mgr
 
 ## Goal: 
-Manage ALL the tasks covered by a maintenance fee except for big project.
+Manage ALL the tasks covered by a maintenance fee (except for big project).
 
 ## Task: 
 * Migration 
