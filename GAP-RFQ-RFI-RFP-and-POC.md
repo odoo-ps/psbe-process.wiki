@@ -9,8 +9,14 @@ During home working use conference calls to do the analysis together.
 
 Please remember this kind of Presales is not billable. We must avoid time loss as much as possible so be sure to have all the infos.
 
+**SPECIAL CASE :**
+If you feel uncomfortable giving an estimation on a point because of technical challenges, contact NBE or MVA.
+
 ## GAP
 Follow the same process as for RFI/RFP/RFQ. The difference is that GAP are billable and usually have more details. The analysis should be more precise than for RFI/RFP/RFQ. Do not necessarly write a technical analysis for each point. If you have to do research for the point you are analyzing, mark those information and any other relevant information regarding this point in the Technical comments section.
+
+**SPECIAL CASE :**
+If you feel uncomfortable giving an estimation on a point because of technical challenges, contact NBE or MVA.
 
 ## Estimations and analysis
 Do the analysis in the same was as for presales. If you are not sure of the feasibility of a point, offer to make a POC. It should be validated with the customer as it is a billable process.
