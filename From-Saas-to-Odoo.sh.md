@@ -1,0 +1,9 @@
+### From Saas to Odoo.sh
+
++ Customer must have Odoo.sh on his subscription
++ Create a **task in Ps maintenance state New**
+  + Add the subscription and your Github account, complete the customer field
++ We create the Odoo.sh project
++ You test
++ The customer test
++ We schedule a day for the change of plateform 
