@@ -2,7 +2,7 @@
 * Question
     * Partner
         * [Partner Request](Partner)
-    * Client
+    * Client (new project odoo.sh)
         * [Saas Custo Process](Process) in planning stage
     * Functional (help or Billable Support)
         * [Presale/support](Estimation)
