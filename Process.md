@@ -61,8 +61,10 @@ _**Mandatory output:**_
 
 * _Technical Analysis in description_
 * _Estimate time in description_
-* _Timesheet Tab->Initially planned hours = time spent on estimation + time estimated_
-* _Timesheet Tab->Reliability_
+* _Timesheet Tab-> Initially planned hours = time spent on estimation + time estimated_
+* _Timesheet Tab-> Reliability_
+* _Status -> Waiting for client go_
+
 
 _**Description:**_
 
