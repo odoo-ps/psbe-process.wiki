@@ -17,4 +17,4 @@ Do not make a full estimation as for saas custo, it should be a wider estimation
 Remember when requests are in presales they are usually poorly detailed. Once they become a SaaS custo, new information might come to light and make the development heavier. So don't hesitate to add a little margin to your estimation to take this into account. Like this we avoid tasks doubling in estimation time when going from presales to saas custo.
 
 **SPECIAL CASE :**
-If you feel uncomfortable giving an estimation on a point because of technical challenges, contact NBE or MVA.
+If you feel uncomfortable giving an estimation on a point because of technical challenges, and "experts" don't seem to have a solution, contact NBE or MVA.
