@@ -82,17 +82,15 @@ While doing the analysis, ask yourself if this can become a [[standard ps-tech m
 
 Add the estimation and reliability in the chatter. 
 
-Add the estimation and reliability in the fields "Initially planned hours" and "Reliability" in the "Timesheets" tab. **In the field "Initially planned hours", the time should take into account the time already spend for the technical analysis.**
+Add the estimation and reliability in the fields "Initially planned hours" and "Reliability" in the "Timesheets" tab. **In the field "Initially planned hours", the time should take into account the time already spent for the technical analysis.**
 
 If there is any change in the functional analysis, update the description accordingly. The chatter is not made for that. This is the functional consultant responsibility.
 
 Once the analysis is done, the technical consultant puts the task in _Waiting for client go_.
 
-If there is change in the estimation, add as a note the new estimation in the description and update the fields according to these change (Initially planned hours and reliability). We do not want people having to go though the chatter and do additions to get the final time. This is the Technical consultant responsibility.
+If there is change in the estimation, add as a note the new estimation in the description and update the fields according to these change (Initially planned hours and reliability). We do not want people having to go though the chatter and do additions to get the final time.
 
 The entire time spent by the technical consultants must be logged on the task in the timesheets and thus will be counted for the recurring price (analysis, development, feedback, change requests, meeting about the task, etc.)
-
-
 
 <!-- Done -->
 ## 3. Waiting for client GO 
