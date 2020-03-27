@@ -4,10 +4,10 @@
         * Team [Partner Request](Partner)
     * Client (new project odoo.sh)
         * Team [Presale/support](Estimation)
-        * [Saas Custo Process](Ps-Saas-Customisation-process) 
+        * [Process](Ps-Saas-Customisation-process) 
     * Technical (help or Billable Support)
         * Team [Presale/support](Estimation)
-        * [Technical Issues Process](PS-Technical-Issues-Process)
+        * [Process](PS-Technical-Issues-Process)
     * Migration Plateform
         * Team [Maintenance & Migration](Maintenance)
     * Presales
