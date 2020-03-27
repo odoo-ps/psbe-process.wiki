@@ -84,6 +84,8 @@ Add the estimation and reliability in the fields "Initially planned hours" and "
 
 If there is any change in the functional analysis, update the description accordingly. The chatter is not made for that. This is the functional consultant responsibility.
 
+Once the analysis is done, the technical consultant puts the task in waiting for client go.
+
 If there is change in the estimation, add as a note the new estimation in the description and update the fields according to these change (Initially planned hours and reliability). We do not want people having to go though the chatter and do additions to get the final time. This is the Technical consultant responsibility.
 
 The entire time spent by the technical consultants must be logged on the task in the timesheets and thus will be counted for the recurring price (analysis, development, feedback, change requests, meeting about the task, etc.)
