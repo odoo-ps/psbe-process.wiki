@@ -1,14 +1,17 @@
 # Process
 * Question
     * Partner
-        * [Partner Request](Partner)
+        * Team [Partner Request](Partner)
     * Client (new project odoo.sh)
-        * [Saas Custo Process](Process) in planning stage
-    * Functional (help or Billable Support)
-        * [Presale/support](Estimation)
+        * Team [Presale/support](Estimation)
+        * [Saas Custo Process](Process) 
+    * Technical (help or Billable Support)
+        * Team [Presale/support](Estimation)
+        * Process
     * Migration Plateform
-        * [Maintenance & Migration](Maintenance)
+        * Team [Maintenance & Migration](Maintenance)
     * Presales
+        * Team [Presale/support](Estimation)
         * [[Presales tickets]]
         * [[GAP RFQ RFI RFP and POC]]
     * Process ask mva
