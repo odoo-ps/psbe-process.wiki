@@ -20,7 +20,7 @@ _**Description:**_
 
 First the functional consultant needs to determine [[is it a development?]]
 
-This stage should be use by the functional consultant as stage to set all the needed information. Once it's done, he can move the task to the stage analysis.
+This stage should be use by the functional consultant as stage to set all the needed information. Once it's done, he can move the task to the stage _Analysis_.
 
 The task should be create from the button "Sub-tasks", you reach the kanban view. Click on create.
 
@@ -49,9 +49,9 @@ Existing Customization:
 
 ```
 
-Once all the information are present, change the stage to Analysis. If there is already exting customization, please tell it. If it's already in a module that's great, If you can export it with sudio, do it and push it on github. If it's in the database the developer will export it for you.
+Once all the information are present, change the stage to _Analysis_. If there is already exting customization, please tell it. If it's already in a module that's great, If you can export it with sudio, do it and push it on github. If it's in the database the developer will export it for you.
 
-**Warning: As we are getting more and more tasks, tasks that do not have the correct information will be put back in New. Once corrected you will need to put it back in Analysis. This means the task will go back to the end of the queue, so please make sure all the fields are correctly set**
+**Warning: As we are getting more and more tasks, tasks that do not have the correct information will be put back in _New_. Once corrected you will need to put it back in _Analysis_. This means the task will go back to the end of the queue, so please make sure all the fields are correctly set**
 <!-- Done -->
 
 ## 2. Analysis 
@@ -68,9 +68,9 @@ _**Mandatory output:**_
 
 _**Description:**_
 
-First of all the technical consultant should check that all the information required are present. Based on that information, he write a technical analysis, add the new section at the task's description.
+First of all the technical consultant should check that all the information required are present. Based on that information, he write a technical analysis and adds it as a new section in the task's description.
 
-If you find that the task was not correctly written, put it bask as New and ping the consultant on the missing information so that they can correct it. Keep in mind the point of this is not to "punish" people, but to have processes respected. So try to be discerning, everyone makes mistakes.
+If you find that the task was not correctly written, put it back as _New_ and ping the consultant on the missing information so that they can correct it. Keep in mind the point of this is not to "punish" people, but to have processes respected. So try to be discerning, everyone makes mistakes.
 
 First you must determine if it's SaaS or sh. Here are the [[general rules for choosing sh or SaaS]].
 
@@ -86,7 +86,7 @@ Add the estimation and reliability in the fields "Initially planned hours" and "
 
 If there is any change in the functional analysis, update the description accordingly. The chatter is not made for that. This is the functional consultant responsibility.
 
-Once the analysis is done, the technical consultant puts the task in waiting for client go.
+Once the analysis is done, the technical consultant puts the task in _Waiting for client go_.
 
 If there is change in the estimation, add as a note the new estimation in the description and update the fields according to these change (Initially planned hours and reliability). We do not want people having to go though the chatter and do additions to get the final time. This is the Technical consultant responsibility.
 
@@ -110,7 +110,7 @@ If the client want to change the scope, make the change accordingly in the descr
 
 if the client don't want to make de development move the task in Cancelled. After a certain amount of times (few month) without news the task can be moved to Backlog
 
-Once the client decide to go for the development, put the estimation in the field "Initially Planned Hours" in order to reserve the hour on the pack of the client and finally change the stage to planning. (should be done in analysis stage)
+Once the client decide to go for the development, put the estimation in the field "Initially Planned Hours" in order to reserve the hour on the pack of the client and finally change the stage to _Planning_. (should be done in _Analysis_ stage)
 
 
 <!-- Done -->
@@ -142,7 +142,7 @@ _**Mandatory output:**_
 
 _**Description:**_
 
-The task is pull by the assigned developer from planning to development when he really start to work on it.
+The task is pulled by the assigned developer from _Planning_ to _Development_ when he really start to work on it.
 If the specification are not clear enough ask the task owner and write down the details in the task to keep track of your discussion
 
 1. The dev take a backup of the test database
@@ -190,7 +190,7 @@ _**Description:**_
 
 Once the code review happen and the functional consultant has validated the feature, the client need to sign off in order to consider the task done and deploy the module on the client production.  
 - The functional consultant has to make the client test
-- once the client agreed on the feature he can deploy on client's production or ask the assigned developer to deploy it.
+- once the client agreed on the feature he can deploy on client's production or ask the assigned developer to deploy it. The task can be moved to _Merge_ but the functional consultant
 - If the client does not agreed with the feature, then the stage of the task is change in fail validation, the functional consultant has to write a comment that explain the change(s) required or describe the scenario to reproduce the bug(s) found. 
 
 <!-- Done -->
@@ -204,7 +204,7 @@ _**Description:**_
 **The task in fail validation should be the priority**
 - Check that the feedback is clear and feasible otherwise block the task and check with the task owner for more details.
 - If the feedback will take a lot of time (A lot has to be compare with the time already spend. 2h for a 3h task it's a lot, 2h for 20h task it's ok) check with the task owner to see if you need the approbation of the client. 
-- Once you start to work on the feedback, pull the task in development stage.
+- Once you start to work on the feedback, pull the task in _Development_ stage.
 - Work on the same feature branch
 
 - [[Planning Fail Validation]] : TODO
@@ -220,7 +220,7 @@ _**Mandatory output:**_
 * _The branch merge in the main branch of the client if needed_
 
 _**Description:**_ If the development has not been done in the main client branch (version-CLIENT_NAME), the developer responsible should merge the branch into the main one in order to keep the main branch up to date. 
-and then the task will be finally done
+and then the task will be finally done. Move the task to stage _Done_.
 
 <!-- Done -->
 ## 10. Done 
@@ -257,7 +257,7 @@ It's done, yippee! The maintenance Fee of 4€ per hour will be add automaticall
 
 
 ### Peer Check 
-Most of the process is a push process which mean that the responsible of a stage change the task to the next stage. Only the task in planning and Fail validation need a pull from the developer to change the stage in development. 
+Most of the process is a push process which mean that the responsible of a stage change the task to the next stage. Only the task in _Planning_ and _Fail validation_ need a pull from the developer to change the stage in _Development_. 
 
 Since it's a push process, before starting the task related to a stage you should check that the mandatory output of the previous stage is present, if it's not the case you should send back the task to the previous stage with a note explaining why. 
 
