@@ -5,5 +5,6 @@ Not sure it's linked to a dev? Create a ticket in Help. It will be redirected if
 
 + Create a **task in Ps maintenance stage New**
 + Star if urgent
++ Put yourself as reviewer
 + Be complete : detailed steps, version number, customer, database, credentials if required, existing customisations
   + The more precise you are, the quicker we'll fix the bug
