@@ -1,5 +1,3 @@
-# Ps - Saas Customisation process
-
 ## 1. New
 _**Responsible:** Functional Team, Functional consultant that write the specification_  
 
