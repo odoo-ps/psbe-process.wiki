@@ -12,8 +12,10 @@
         * Team [Maintenance & Migration](Maintenance)
     * Presales
         * Team [Presale/support](Estimation)
-        * [[Presales Tickets Process]]
-        * [[GAP RFQ RFI RFP and POC Process]]
+        * [Process](Presales-Tickets-Process)
+    * GAP RFQ RFI RFP and POC
+        * Team [Presale/support](Estimation)
+        * [Process](GAP-RFQ-RFI-RFP-and-POC-Process)
     * Process ask mva
 
 * Dev
