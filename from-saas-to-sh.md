@@ -10,6 +10,6 @@
 + We schedule a day for the change of plateform 
 
 -----------
-##### FAQ
+###### FAQ
 + How many does it takes? 
-1-2 weeks everyone to test.
+-> 1-2 weeks everyone to test.
