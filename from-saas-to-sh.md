@@ -7,7 +7,7 @@
 + We create the Odoo.sh project
 + You test
 + The customer test
-+ We schedule a day for the change of plateform 
++ We schedule a day for the change of platform 
 
 -----------
 ###### FAQ
