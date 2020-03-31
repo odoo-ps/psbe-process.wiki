@@ -8,3 +8,8 @@
 + You test
 + The customer test
 + We schedule a day for the change of plateform 
+
+
+##### FAQ
++ How many does it takes? 
+1-2 weeks is necessary for everyone to test.
