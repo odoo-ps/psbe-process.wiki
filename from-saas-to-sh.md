@@ -4,6 +4,7 @@
 + Create a **task in Ps maintenance stage New**
   + Add the subscription and your Github account, complete the customer field
   + Put yourself as reviewer
+  + DO NOT complete Sales Order Item and Parent Task ($$)
 + We create the Odoo.sh project
 + You test
 + The customer test
