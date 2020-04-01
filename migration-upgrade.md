@@ -1,7 +1,7 @@
 ### Migration / Upgrade
 An upgrade / migration refers to a change of version (ex from 12 to 13)
 
-+ Create a **migration request at upgrade.odoo.com**
++ Create a **migration request at http://upgrade.odoo.com**
   + For an estimation of time required for standard part : http://migration-test.odoo.com:5013 
 + A ticket will be automatically created in Ps maintenance (if dev > 25h or Sh projects)
   + We're here to migrate the custom code or to help you with Odoo.sh projects
