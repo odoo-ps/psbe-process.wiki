@@ -11,4 +11,4 @@
 
 
 ###### FAQ
-+ **How many time does it takes?** 1-2 weeks for everyone to test.
++ **How long does it take?** 1-2 weeks for everyone to test.
