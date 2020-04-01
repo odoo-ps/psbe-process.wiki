@@ -9,5 +9,6 @@ An upgrade / migration refers to a change of version (ex from 12 to 13)
   + Create a task in Ps maintenance stage Migration Queue
   + Be complete : customer, from/to versions, change of plateform if required, existing customisations
   + Put yourself as reviewer
+  + DO NOT complete Sales Order Item and Parent Task ($$)
 + Only 1 task by migration in Ps maintenance
   + Create a subtask for additional requests or bug fixes
