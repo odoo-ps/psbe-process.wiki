@@ -9,7 +9,6 @@
 + The customer test
 + We schedule a day for the change of platform 
 
------------
+
 ###### FAQ
-+ How many time does it takes? 
-  1-2 weeks for everyone to test.
++ **How many time does it takes?** 1-2 weeks for everyone to test.
