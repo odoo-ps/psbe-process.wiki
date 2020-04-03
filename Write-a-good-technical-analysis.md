@@ -1,10 +1,3 @@
-### Purpose
-
-* Highlight the key aspects of a good specification
-* Explain the purpose of each specification level
-* Learn how and what to challenge in the functional specification
-* Make the best technical analysis possible 
-
 ### What’s a good specification?
 * **WARNING : The perfect specification doesn’t exist!**
 * It’s impossible to spot all the details corner case
@@ -19,3 +12,13 @@
 * [Functional analysis](Functional-analysis)
 * [Technical analysis](Technical-analysis)
 
+### Reliability Definition
+* The estimation will not be the real time spent
+    * It depends on many factor we don’t know: code complexity, client, BA, developer, luck , ...
+    * It gives you only the mean of the gauss distribution
+* The reliability is an indicator for the standard deviation
+    * Lower is the reliability bigger is the standard deviation
+
+The LOWER is the reliability...             ...the BIGGER is the standard deviation 
+
+We can only give a confidence interval
