@@ -15,7 +15,7 @@
 ### 3 Levels of specification
 
 * [Structure](Structure)
-* [Business need](Business need)
-* [Functional analysis](Functional analysis)
-* [Technical analysis](Technical analysis)
+* [Business need](Business-need)
+* [Functional analysis](Functional-analysis)
+* [Technical analysis](Technical-analysis)
 
