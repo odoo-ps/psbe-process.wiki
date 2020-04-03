@@ -36,6 +36,7 @@
             * No : [Saas Custo Process](Process) in planning stage
 
 * Detailed articles
+    * [[Write a good technical analysis]]
     * [[Guidelines]].
     * [[Is it a development?]]
     * [[General rules for choosing sh or SaaS]]
