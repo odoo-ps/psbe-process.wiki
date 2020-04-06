@@ -2,7 +2,7 @@
 
 ## Introduction
 This page explains the process for saas custo tasks, for functional and technical consultants.
-If you need a training on writing these, check this page : [[Technical analysis]].
+If you need a training on writing these, check this page : [[Write a good technical analysis]].
 
 ## 1. New
 _**Responsible:** Functional Team, Functional consultant that write the specification_  
