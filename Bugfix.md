@@ -22,6 +22,6 @@ How to handle your support day.
 + Stage New, take starred tickets first, then oldest ones
 + Check before starting the task : 
   + Is there **maintenance fees** on the client's subscription? 
-  + Is it linked to a dev ? (Neither Studio nor Standard).
+  + Is it **linked to a dev** ? (Neither Studio nor Standard).
 + Assign to the ticket and move it to Analysis/Development
 + Ask for help if needed but remain responsible until the task is Done
