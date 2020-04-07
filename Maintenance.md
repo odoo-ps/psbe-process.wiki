@@ -15,7 +15,7 @@ PDA, CSC, MAU, ROS, MGR
 ## Goal: 
 Manage ALL the tasks covered by a maintenance fee (except for big project).
 
-## Task: 
+## Tasks: 
 * [Migration](migration-upgrade) 
 * [Bugfix](bugfix)
 * [From Saas to Odoo.sh](from-saas-to-sh)
