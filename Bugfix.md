@@ -19,7 +19,7 @@ Not sure it's linked to a dev? Create a ticket in Help. It will be redirected if
 ### Bugfix for Techs
 How to handle your support day.
 
-+ In stage New, take starred tickets first, then oldest ones
++ Stage New, take starred tickets first, then oldest ones
 + Check before starting the task : 
   + Is there **maintenance fees** on the client's subscription? 
   + Is it linked to a dev ? (Neither Studio nor Standard).
