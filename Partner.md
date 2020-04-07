@@ -8,7 +8,7 @@ jnc, bga, nsc, ise, lop
 ## Rotation
 * Mon: bga
 * Tue: lop
-* Wed: jun
+* Wed: jnc
 * Thu: nsc
 * Fri: ise
 
