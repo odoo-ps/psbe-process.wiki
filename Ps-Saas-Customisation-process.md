@@ -11,7 +11,7 @@ _**Mandatory output:**_
 
 * _Functional Specification and required information_
 * _Meaningful Name_
-* _Task Owner_
+* _Task Owner_ -> **Functional consultant**
 * _Parent Task (with SO line) and client_
 * _Subscription_
 
@@ -68,9 +68,11 @@ _**Mandatory output:**_
 * _Timesheet Tab-> Initially planned hours = time spent on estimation + time estimated_
 * _Timesheet Tab-> Reliability_
 * _Status -> Waiting for client go_
-
+* _Assigned to_ -> **Technical consultant**
 
 _**Description:**_
+
+The technical immediately saves himself as reviewer on the task when he starts to study it. This way we avoid 2 people working one same task
 
 First of all the technical consultant should check that all the information required are present. Based on that information, he write a technical analysis and adds it as a new section in the task's description.
 
