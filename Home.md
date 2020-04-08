@@ -1,13 +1,18 @@
 # Process
-* Question
-    * Partner
+* Topic
+    * Partner requests
         * Team [Partner Request](Partner)
-    * Client (new project odoo.sh)
+    * Client development request
         * Team [Presale/support](Estimation)
         * [Process](Ps-Saas-Customisation-process) 
-    * Technical (help or Billable Support)
+    * Technical question: 
         * Team [Presale/support](Estimation)
         * [Process](PS-Technical-Issues-Process)
+    * Maintenance for customers who **don't** pay maintenance fees 
+        * Team [Presale/support](Estimation)
+        * [Process](PS-maintenance-Process)
+    * Maintenance for customers who pay maintenance fees
+        * Team [Maintenance & Migration](Maintenance)
     * Migration Plateform
         * Team [Maintenance & Migration](Maintenance)
     * Presales
