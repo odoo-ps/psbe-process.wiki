@@ -1,4 +1,5 @@
 ### From Saas to Odoo.sh
+Only the platform change.
 
 + Customer must have Odoo.sh on his subscription
 + Create a **task in Ps maintenance stage New**
