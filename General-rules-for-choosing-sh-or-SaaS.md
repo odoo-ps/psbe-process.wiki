@@ -13,5 +13,5 @@
 
 ### Estimation for SaaS to sh
 If you decided the customer has to go on sh there can be consequences on the estimation. Here are the guidelines for each case:
-* your analysis requires some elements (models, fields, views, etc.) from a studio customization => you need to rewrite all the studio parts in python. You need to add the estimation for this rewriting in your analysis
-* your analysis requires some code or elements from a SaaS module => you need to rewrite the components that you need (server actions, etc). You need to add the estimation for this rewriting in your analysis
+* your analysis requires some elements (models, fields, views, etc.) from a studio customization => you need to rewrite the studio components **needed for your development** in python. You need to add the estimation for this rewriting in your analysis
+* your analysis requires some code or elements from a SaaS module => you need to rewrite the components **needed for your development** (server actions, etc). You need to add the estimation for this rewriting in your analysis
