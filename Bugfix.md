@@ -1,5 +1,5 @@
 ### Bugfix
-Maintenance only takes care of issues related to a bug linked to a dev we made AND for customers who pay maintenance fees. 
+Maintenance only takes care of issues related to a bug linked to a dev we made AND for customers who pays maintenance fees. 
 
 Not sure it's linked to a dev? Create a ticket in Help. It will be redirected if necessary.  
 
