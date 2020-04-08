@@ -28,4 +28,4 @@ Manage all the estimation + help Functionnal + billable support
 * RFI/RFP/RFQ
 
 ## Reserved for the presales team
-Please find here the way your [mission description](Presales-routine) (Daily routine for techs) 
+Please find here your [mission description](Presales-routine) (Daily routine for techs) 
