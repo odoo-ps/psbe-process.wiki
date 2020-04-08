@@ -27,3 +27,5 @@ Manage all the estimation + help Functionnal + billable support
 * Presales analysis (with the consultant present the entire time of the analysis)
 * RFI/RFP/RFQ
 
+## Reserved for the presales team
+Please find here the way your [mission description](Presales-routine) (Daily routine for techs) 
