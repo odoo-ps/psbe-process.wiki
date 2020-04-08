@@ -1,4 +1,7 @@
 # Process
+
+Please select the correct team for your request depending on the issue you need to solve.
+
 * Topic
     * Partner requests
         * Team [Partner Request](Partner)
