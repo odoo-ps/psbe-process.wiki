@@ -6,7 +6,7 @@ NBE
 JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 
 ## Rotation
-* Mon: HDE
+* Mon: HDE - MVA
 * Tue: NBE - DAG
 * Wed: TRI - CRO
 * Thu: BOA - AVS
