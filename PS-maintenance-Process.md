@@ -19,3 +19,5 @@ If you have to process this kind of tickets :
     * description of the issue, way to reproduce it
 2. assign yourself
 3. Timesheet directly on the task
+
+In case you have too much to do that day, don't assign yourself on the ticket and ask NFL to assign it to someone else. Only exception is for emergencies. Emergencies are hard to define except when someone's life is at stake. Most of the time an emergency is when a bug is preventing the customer from working (ex: crashed database, traceback on basic operations for the customer, etc.)
