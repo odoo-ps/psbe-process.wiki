@@ -25,3 +25,6 @@ An upgrade / migration refers to a change of version (ex from 12 to 13)
 + Tests
 
 More details on every steps on [wiki/Migration-Process](https://github.com/odoo/ps-custom/wiki/Migration-Process)
+
+###### FAQ
++ Where should I check for existing devs? In Ps Saas Customisation project, check all Done tasks with subscription same as client's one.
