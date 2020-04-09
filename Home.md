@@ -8,6 +8,7 @@ Please select the correct team for your request depending on the issue you need 
     * Client development request (Saas custo)
         * Team [Presale/support](Estimation)
         * [Process](Ps-Saas-Customisation-process) 
+        * [Who changes what stage?](Stages-Saas-custo)
     * Technical question: 
         * Team [Presale/support](Estimation)
         * [Process](PS-Technical-Issues-Process)
