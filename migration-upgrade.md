@@ -17,7 +17,6 @@ An upgrade / migration refers to a change of version (ex from 12 to 13)
 
 ### Migration / Upgrade for Techs
 
-+ Stop the developments
 + Follow-up with the functional
 + Ask for a migrated database (if not done already)
 + Install your modules on an empty database
