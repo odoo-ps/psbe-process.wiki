@@ -14,3 +14,6 @@ Here is described who is in charge of the change of stage for a Saas custo task:
 
 
 ![Stages changes](https://user-images.githubusercontent.com/42338102/78891897-a4e6d480-7a68-11ea-95ed-f859d61c9810.png)
+
+* **From any stage to _Canceled_** : Usually Functional consultant as he is responsible for the task
+* **From any stage to _Parking lot_** : Usually Functional consultant as he is responsible for the task
