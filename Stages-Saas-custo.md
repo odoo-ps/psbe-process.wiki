@@ -1,0 +1,13 @@
+### Stages change responsibilities
+
+Here is described who is in charge of the change of stage for a Saas custo task:
+
+* **_New_ -> _Analysis_** : Functional consultant
+* **_Analysis_ -> _Waiting for client go_** : Technical consultant
+* **_Waiting for client go_ -> _Planning_** : Functional consultant
+* **_Planning_ -> _Development_** : Technical consultant
+* **_Development_ -> _Functional testing_** : Technical consultant
+* **_Functional testing_ -> _Client validation_ or _Fail validation_** : Functional consultant
+* **_Client validation_ -> _Merge_ or _Fail validation_** : Functional consultant
+* **_Fail validation_ -> _Development_** : Technical consultant
+* **_Merge_ -> _Done_** : Technical consultant
