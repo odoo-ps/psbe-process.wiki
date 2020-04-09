@@ -19,8 +19,8 @@ An upgrade / migration refers to a change of version (ex from 12 to 13)
 
 + Follow-up with the functional
 + Ask for a migrated database (if not done already)
-+ Install your modules on an empty database
-+ Install your modules on the upgraded database
++ Install your modules on an empty database (locally then on Sh)
++ Install your modules on the upgraded database (locally then on Sh)
 + Migrate the data
 + Tests
 
