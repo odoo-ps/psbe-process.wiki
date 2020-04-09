@@ -17,6 +17,7 @@ Please select the correct team for your request depending on the issue you need 
         * [Process](PS-maintenance-Process)
     * Maintenance for customers who pay maintenance fees
         * Team [Maintenance & Migration](Maintenance)
+        * [Process](Bugfix) 
     * Migration Plateform
         * Team [Maintenance & Migration](Maintenance)
     * Presales
