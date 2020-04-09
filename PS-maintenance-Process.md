@@ -1,7 +1,7 @@
 ### For functional consultants
 If you have a bug for a customer that doesn't pay maintenance follow these steps:
 1. create a ticket in Saas Custo project. Make sure to complete everything necessary: customer, parent task, Sales Order Item, subscription
-2. put it in stage 
+2. put it in stage _Planning_
 3. check the box _No Maintenance Cost_ in _Extra info_
 4. Describe the error, explain how to reproduce it
 5. the technical consultant that processes it will assign himself. Don't assign him
