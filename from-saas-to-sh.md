@@ -13,4 +13,5 @@ Only the platform change.
 
 
 ###### FAQ
-+ **How long does it take?** 1-2 weeks for everyone to test.
++ **How long does it take?** 
+  + 1-2 weeks for everyone to test.
