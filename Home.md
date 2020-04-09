@@ -20,10 +20,10 @@ Please select the correct team for your request depending on the issue you need 
         * [Process](Bugfix) 
     * Migration Plateform
         * Team [Maintenance & Migration](Maintenance)
-        * [Process](from saas to sh)
+        * [Process](from-saas-to-sh)
     * Upgrades
         * Team [Maintenance & Migration](Maintenance)
-        * [Process](migration upgrade)
+        * [Process](migration-upgrade)
     * Presales
         * Team [Presale/support](Estimation)
         * [Process](Presales-Tickets-Process)
