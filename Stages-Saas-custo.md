@@ -13,4 +13,4 @@ Here is described who is in charge of the change of stage for a Saas custo task:
 * **_Merge_ -> _Done_** : Technical consultant
 
 
-![Stages changes](https://user-images.githubusercontent.com/42338102/78891519-022e5600-7a68-11ea-9ef8-c263652fc9b6.png)
+![Stages changes](https://user-images.githubusercontent.com/42338102/78891897-a4e6d480-7a68-11ea-95ed-f859d61c9810.png)
