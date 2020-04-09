@@ -12,3 +12,17 @@ An upgrade / migration refers to a change of version (ex from 12 to 13)
   + DO NOT complete Sales Order Item and Parent Task ($$)
 + Only 1 task by migration in Ps maintenance
   + Create a subtask for additional requests or bug fixes
+
+--------
+
+### Migration / Upgrade for Techs
+
++ Stop the developments
++ Follow-up with the functional
++ Ask for a migrated database (if not done already)
++ Install your modules on an empty database
++ Install your modules on the upgraded database
++ Migrate the data
++ Tests
+
+More details on every steps on [wiki/Migration-Process](https://github.com/odoo/ps-custom/wiki/Migration-Process)
