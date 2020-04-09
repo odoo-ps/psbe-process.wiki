@@ -13,7 +13,8 @@ The customer doesn't pay maintenance fee? Create a ticket in Saas Customisation.
 
 
 ###### FAQ
-+ **Can you help me fix my Studio view?** No. Either create a task in Help (for deactivating the view) or Saas Customisations (for adapting the view to your customer's need). 
++ **Can you help me fix my Studio view?** 
+  + No. Either create a task in Help (for deactivating the view) or Saas Customisations (for adapting the view to your customer's need). 
 
 
 ----
