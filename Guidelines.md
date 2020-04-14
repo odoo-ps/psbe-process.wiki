@@ -9,7 +9,7 @@ There is a template on github here: https://github.com/odoo/ps-custom/wiki/Pres
 Please follow this template as uniformisation will make everyone's life easier, and even though it might take a bit more time at first, eventually it will make doing the estimations faster. Especially for estimating the time.
 
 ## Estimation reliability
-As a reminder, please find TFR's wonderful slideshow here on how to make good estimation reliability. Mostly, remember that for these cases, the reliability will be of 50%:
+As a reminder, please find [here TFR's wonderful slideshow](https://github.com/odoo-ps/psbe-process/files/4476685/TTC.1.-.Write.a.good.technical.analysis.1.pptx) here on how to make good estimation reliability. Mostly, remember that for these cases, the reliability will be of 50%:
 * Website
 * Integration
 * JS
