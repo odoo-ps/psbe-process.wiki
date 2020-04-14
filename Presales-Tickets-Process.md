@@ -10,6 +10,8 @@ The functional consultant is responsible to have all the functional information 
 Please remember Presales is not billable. We must avoid time loss as much as possible so be sure to have all the infos.
 
 ## Technical consultant
+Mark yourself as reviewer on the task.
+
 Make sure you have all the infos you need to give correct estimate.
 
 Do not make a full estimation as for saas custo, it should be a wider estimation.
