@@ -34,5 +34,5 @@ It will be less than 70% if:
 * Website
 * Integration
 * JS
-* Complex Access right
+* Complex Access right (record rules for example can trigger a lot of unwanted behaviors, you won't know until you try to implement it, time can easily double)
 
