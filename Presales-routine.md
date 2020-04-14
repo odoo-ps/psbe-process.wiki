@@ -18,8 +18,9 @@ Our days are limited. Try to organise yourself with the requests you get. If you
 3. Use the filter called **Tasks to analyse**. If you want to create your own filter, simply make a search for pipe **Analysis**, reviewer=odoobot or reviewer is not set
 4. Sort the rows by _Last stage update_,
 5. Pick the tasks from the oldest to the newest
-6. Do the analysis following the standard [process](Ps-Saas-Customisation-process) 
-7. Timesheet on the task
+6. Put yourself immediately as reviewer so that no one else works on the same task
+7. Do the analysis following the standard [process](Ps-Saas-Customisation-process) 
+8. Timesheet on the task
 
 ### Analyse Presales tasks
 The functional consultant will contact you. Do the task with them and timesheet on the the presales task.
