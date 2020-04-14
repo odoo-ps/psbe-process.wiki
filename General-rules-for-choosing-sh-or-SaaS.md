@@ -6,6 +6,7 @@
 * If you anticipate (or the sales or consultant does) that the customer will need many customization in the future and/or will need customization for which only sh will work
 
 ### Based on the customization
+* Some modifications of existing fields (remove a compute for example)
 * Modification of the webshop's business logic. For cosmetic modifications, we can still do it in Saas if it is validated by the expert Nicolas Wisniewski (NWI)
 * If there are on_change methods on a field and you need to modify these on_change, the only way is with sh as the methods need to be overridden
 * Modification on controllers (even though it's possible in SaaS, it's painstakingly long)
