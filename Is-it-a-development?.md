@@ -13,4 +13,4 @@
 ### A consistent development task has always element of customization
 * Don’t try to save time by using Studio, it’s messy and useless!
 * Especially on Odoo.sh
-* Please don’t use the merge feature, it mess up the history
+* Please don’t use the merge feature in odoo.sh, it messes up the history
