@@ -30,7 +30,7 @@ The task should be create from the button "Sub-tasks", you reach the kanban view
 
 Change the task name, remove useless information like the SO and the number of pack hour. Keep the client name and add a meaningful name that give a small idea on the needed customization. 
 
-Change the task owner to the functional consultant who wrote the specification. DO NOT USE the reviewer to put the functional consultant name, we will use it for something else. 
+Change the task owner to the functional consultant who wrote the specification. DO NOT USE the reviewer to put the functional consultant name, we will use it for something else. DO NOT FILL _assigned to_ as well
 
 For the description please fill this template
 
@@ -68,11 +68,15 @@ _**Mandatory output:**_
 * _Timesheet Tab-> Initially planned hours = time spent on estimation + time estimated_
 * _Timesheet Tab-> Reliability_
 * _Status -> Waiting for client go_
-* _Assigned to_ -> **Technical consultant**
+* _Reviewer_ -> **Technical consultant**
+
+_**Fields that must be empty:**_ 
+
+* _Assigned to_
 
 _**Description:**_
 
-The technical immediately saves himself as reviewer on the task when he starts to study it. This way we avoid 2 people working one same task
+The technical consultant immediately puts himself as reviewer on the task when he starts to study it. This way we avoid 2 people working one same task
 
 First of all the technical consultant should check that all the information required are present. Based on that information, he write a technical analysis and adds it as a new section in the task's description.
 
@@ -105,7 +109,11 @@ _**Responsible:** Functional consultant, task owner_
 _**Mandatory output:**_ 
 
 * _Client approbation to start the development_
-* _Set the estimation in the field initial planned hour_
+* _Set the estimation in the field initial planned hour if not done before_
+
+_**Fields that must be empty:**_ 
+
+* _Assigned to_
 
 _**Description:**_
 The task wait in this stage until the client decide to go for the development or not to do it. 
@@ -114,7 +122,7 @@ If the client want to change the scope, make the change accordingly in the descr
 
 if the client don't want to make de development move the task in Cancelled. After a certain amount of times (few month) without news the task can be moved to Backlog
 
-Once the client decide to go for the development, put the estimation in the field "Initially Planned Hours" in order to reserve the hour on the pack of the client and finally change the stage to _Planning_. (should be done in _Analysis_ stage)
+Once the client decide to go for the development, if it wasn't done before (especially in cases where there a change requests), put the estimation in the field "Initially Planned Hours" in order to reserve the hour on the pack of the client and finally change the stage to _Planning_. (should be done in _Analysis_ stage)
 
 
 <!-- Done -->
