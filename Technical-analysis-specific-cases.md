@@ -38,3 +38,4 @@ JS          862 lines => 1.7 days
 XML        5785 lines => 2.9 days
 Total                   11.1 days
 ```
+5. For maintenance cost, we apply the rule 16 euros/100 lines of code/month
