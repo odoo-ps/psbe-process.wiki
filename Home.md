@@ -52,6 +52,7 @@ Please select the correct team for your request depending on the issue you need 
 * Detailed articles
     * [[Technical analysis]]
     * [General guidelines](Guidelines)
+    * [Technical analysis for specific cases](Technical-analysis-specific-cases)
     * [[Is it a development?]]
     * [[General rules for choosing sh or SaaS]]
     * [[Saas Custo template]]
