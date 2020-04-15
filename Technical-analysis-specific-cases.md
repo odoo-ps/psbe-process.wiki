@@ -39,3 +39,6 @@ XML        5785 lines => 2.9 days
 Total                   11.1 days
 ```
 5. For maintenance cost, we apply the rule 16 euros/100 lines of code/month
+```
+Total 9879 lines
+Maintenance fees : 1581€/month
