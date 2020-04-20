@@ -7,10 +7,13 @@ JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 
 ## Rotation
 * Mon: HDE - MVA
-* Tue: NBE - DAG
-* Wed: TRI - CRO
-* Thu: BOA - AVS
+* Tue: NBE - DAG => GAP/RFQ
+* Wed: TRI - CRO => GAP/RFQ
+* Thu: BOA - AVS => GAP/RFQ
 * Fri: LCO
+
+## GAP/RFQ
+For GAP/RFQ/RFI/RFP, please contact the people available on Tuesday, Wednesday and Thrusday. If you really have no choice and need to do it on a Monday or Friday, please contact NBE or MVA.
 
 ## Goal
 Manage all the estimation + help Functionnal + billable support
