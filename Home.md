@@ -7,6 +7,7 @@ Please select the correct team for your request depending on the issue you need 
         * Team [Partner Request](Partner)
     * Client development request (Saas custo)
         * Team [Presale/support](Estimation)
+        * [Specific cases analysis](Technical-analysis-specific-cases)
         * [Process](Ps-Saas-Customisation-process) 
         * [Who changes what stage?](Stages-Saas-custo)
     * Technical question: 
