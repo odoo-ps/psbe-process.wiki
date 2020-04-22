@@ -25,7 +25,7 @@ SUM:                            92           1496           1334           9950
 
 3. Use the last column (code). Only keep Python, XML and Javascript
 
-4. The estimation is done as follow:
+4. Code review is estimated as follow:
 ```
 python files       500 lines/per day
 javascript files   500 lines/per day
