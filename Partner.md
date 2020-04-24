@@ -1,6 +1,6 @@
 # Partner Request
 ## Elder:
-MVA
+BGA
 
 ## Team: 
 jnc, bga, nsc, ise, lop
