@@ -19,3 +19,10 @@ Only the platform change.
 --------
 
 ### From Saas to Odoo.sh for Techs
+
++ Create the repository and Odoo.sh project
++ Transfer existing devs from ps-custom
++ Make sure the client has tested
++ Schedule a go live date
+
+Follow the step-by-step guide. 
