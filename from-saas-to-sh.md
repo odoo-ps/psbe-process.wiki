@@ -25,4 +25,4 @@ Only the platform change.
 + Make sure the client has tested
 + Schedule a go live date
 
-Follow the step-by-step guide. 
+Follow the step-by-step [guide](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh). 
