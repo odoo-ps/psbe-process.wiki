@@ -13,6 +13,10 @@ An upgrade / migration refers to a change of version (ex from 12 to 13)
 + Only 1 task by migration in Ps maintenance
   + Create a subtask for additional requests or bug fixes
 
+###### FAQ
++ Do you handle upgrades for client on their own repository or in Time and Materials ? 
+  + No. The client has to be hosted by Odoo and pay maintenance fees.
+
 --------
 
 ### Migration / Upgrade for Techs
