@@ -6,10 +6,10 @@ NBE
 JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 
 ## Rotation
-* Mon: HDE - MVA
+* Mon: MVA - BOA
 * Tue: NBE - DAG => GAP/RFQ
 * Wed: TRI - CRO => GAP/RFQ
-* Thu: BOA - AVS => GAP/RFQ
+* Thu: AVS - LOP => GAP/RFQ
 * Fri: LCO
 
 ## GAP/RFQ
