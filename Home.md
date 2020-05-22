@@ -9,7 +9,7 @@ Please select the correct team for your request depending on the issue you need 
         * Team [Presale/support](Estimation)
         * [Process](Ps-Saas-Customisation-process) 
         * [Specific cases analysis](Technical-analysis-specific-cases)
-        * [Integrations]
+        * [[Integrations]]
         * [Who changes what stage?](Stages-Saas-custo)
     * Technical question: 
         * Team [Presale/support](Estimation)
