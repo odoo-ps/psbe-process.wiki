@@ -61,3 +61,9 @@ https://github.com/odoo-ps/psbe-internal/tree/13.0/webshop_price_visibility
 * partner_firstname: This module adds a field first name to res.partner
 
 https://github.com/odoo-ps/psbe-internal/tree/13.0/partner_firstname
+***
+* Database Anonymization: This module allows you to keep your data confidential for a given database.
+This process is useful, if you want to use the migration process and protect
+your own or your customer’s confidential data
+
+https://github.com/odoo-ps/psbe-internal/tree/13.0/anonymization
