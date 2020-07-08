@@ -67,6 +67,7 @@ Back-end view change (View, Menu, Action):
 
 Business Flow change (Python code in model, compute fields explanation):
     - Method to overwrite
+    - Compute
     - Explain the behavior
     - Use external library.. 
     - New button: new method
@@ -76,9 +77,9 @@ Business Flow change (Python code in model, compute fields explanation):
     - Automated actions
     - Scheduled actions
 
-Access Rights (required if new model):
+Security :
     - Groups
-    - ACL
+    - ACL (required if new model)
          name, model, group, read, write, create, unlink
     - Record rules
 
