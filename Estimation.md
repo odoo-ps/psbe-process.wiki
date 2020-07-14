@@ -6,11 +6,11 @@ NBE
 JJE, TRI, CRO, BOA, AVS, LCO, HDE, DAG
 
 ## Rotation
-* Mon: BOA
-* Tue: NBE - DAG => GAP/RFQ
-* Wed: TRI - CRO => GAP/RFQ
-* Thu: AVS - LOP => GAP/RFQ
-* Fri: LCO
+* Mon: LOP - MAR
+* Tue: NBE - DAG
+* Wed: CRO - JNC
+* Thu: AVS - SEA 
+* Fri: BOA - MGR
 
 ## GAP/RFQ
 For GAP/RFQ/RFI/RFP, please contact the people available on Tuesday, Wednesday and Thrusday. If you really have no choice and need to do it on a Monday or Friday, please contact NBE or MVA.
