@@ -3,14 +3,14 @@
 BGA
 
 ## Team: 
-jnc, bga, nsc, ise, lop
+bga, ehm, jje, nil, nsc, sua, tri
 
 ## Rotation
 * Mon: bga
-* Tue: -
-* Wed: jnc
+* Tue: ehm & nil
+* Wed: tri
 * Thu: nsc
-* Fri: ise
+* Fri: jje & sua
 
 ## Goal: 
 - answer question of partners
