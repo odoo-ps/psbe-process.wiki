@@ -44,6 +44,6 @@ When a consultant has a technical question follow these steps:
 ### Resolve bugs for customers who don't pay maintenance fees
 When a consultant contacts you for a bug fix, make sure the customer doesn't pay maintenance fees. If they do pay, the task should go to the [maintenance team](Maintenance)
 
-The work done will be timesheeted on the TDB
+The work done will be timesheeted on the customer pack.
 
 Follow the [process](PS-maintenance-Process) here.
