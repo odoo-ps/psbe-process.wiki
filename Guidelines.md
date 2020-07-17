@@ -5,7 +5,7 @@ https://drive.google.com/open?id=1evaZuBGFQP-S1y_LflYKZmO4cQLnWeCC9L8_8M7Wj28
 On the **timesheet** tabs, in the **Initially Planned Hours** field, put the sum of the dev estimation PLUS the time spent for the analysis, BUT the reliability will only be applied to the dev part of the time, not the total time. You can reinsure your functional consultant on that.
 
 ## Template
-There is a template on github here: https://github.com/odoo/ps-custom/wiki/Presales
+There is a template on github here: https://github.com/odoo-ps/psbe-process/wiki/Saas-Custo-template
 Please follow this template as uniformisation will make everyone's life easier, and even though it might take a bit more time at first, eventually it will make doing the estimations faster. Especially for estimating the time.
 
 ## Estimation reliability
