@@ -7,9 +7,9 @@ bga, ehm, jje, nil, nsc, sua, tri
 
 ## Rotation
 * Mon: bga
-* Tue: ehm & nil
+* Tue: nil
 * Wed: tri
-* Thu: nsc
+* Thu: ehm
 * Fri: jje & sua
 
 ## Goal: 
