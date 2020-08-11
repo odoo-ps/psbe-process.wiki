@@ -202,7 +202,7 @@ _**Description:**_
 
 Once the code review happen and the functional consultant has validated the feature, the client need to sign off in order to consider the task done and deploy the module on the client production.  
 - The functional consultant has to make the client test
-- once the client agreed on the feature he can deploy on client's production or ask the assigned developer to deploy it. The task can be moved to _Merge_ but the functional consultant
+- once the client agreed on the feature he can deploy on client's production or ask the assigned developer to deploy it. The task can be moved to _Merge_ by the functional consultant
 - If the client does not agreed with the feature, then the stage of the task is change in fail validation, the functional consultant has to write a comment that explain the change(s) required or describe the scenario to reproduce the bug(s) found. 
 
 <!-- Done -->
