@@ -1,14 +1,14 @@
 ### Backport of module from new versions
 
-1. Challenge the ba/customer to migrate. It is Odoo policy to push for staying standard and migrating. Why pay 50 hours of dev that will be thrown away after migration, and potentially make migration very difficult? Bad idea, as much as possible, push to migrate to the new version
+1. Challenge the Business Analyst/Sales/Customer to migrate. It is Odoo policy to push for staying standard and migrating. Why pay 50 hours of dev that will be thrown away after migration, and potentially make migration very difficult? Bad idea, as much as possible, push to migrate to the new version
 
 2. Check what has to be backported, is it a very small thing, are you very confident it's easy to backport. In that case you can estimate (those will probably be very very rare cases)
 
-3. Spend one hour trying the backport. Install it on a db, try to correct traceback. After one hour if it's still not working stop
+3. Spend one hour trying to backport. Install it on a db, try to correct tracebacks. If you succeed, well the work is pretty much done. If after one hour if it's still not working stop and ..
 
-4. Tell the customer we will not backport, we can only start from scratch. 
+4. ..tell the customer we will not backport, we can only start from scratch. 
 
-5. If they agree ask for specifications of what they need and analyse as a normal task.
+5. If they agree, ask the BA for specifications of what they need and analyse it as a normal task.
 
 6. If they refuse all of the above, contact your superior.
 
