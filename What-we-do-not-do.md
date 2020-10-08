@@ -1,3 +1,5 @@
+## Integration and code review of third party apps of functionalities already offered by Odoo
+
 Odoo has a lot of existing apps, and therefore we do not accept all integrations and code review.
 
 For now we do not do integrations and code review of third party apps for:
