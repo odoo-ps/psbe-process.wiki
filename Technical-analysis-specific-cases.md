@@ -20,7 +20,7 @@ The process has changed so please read carefully:
 
 1. First look at what the module does, check with the Business Analyst that it does what the customer needs. If not, the module is refused
 
-2. Start reading thought the code. You can immediately see if you find enormities that would disqualify this code. Bad code is easy to spot, or you might just something that you know will be a problem. Ask yourself this: Would I maintain this code? If the answer is no, the module is refused
+2. Start reading thought the code. You can immediately see if you find enormities that would disqualify this code. Bad code is easy to spot, or you might just notice something that you know will be a problem. Ask yourself this: Would I maintain this code? If the answer is no, the module is refused
 
 3. Based on the customer's need ask yourself this other question: Would I use and mofiy this code or start from scratch? If you would start from scratch, the module is refused
 
