@@ -16,7 +16,23 @@
 ### Code review
 For code review, you need to get ahold of the module code. If it's a free module you can download it off the Odoo App Store. If it's not free, ask MVA to send you the module.
 
-Here is the estimation process:
+The process has changed so please read carefully:
+
+1. First look at what the module does, check with the Business Analyst that it does what the customer needs. If not, the module is refused
+
+2. Start reading thought the code. You can immediately see if you find enormities that would disqualify this code. Bad code is easy to spot, or you might just something that you know will be a problem. Ask yourself this: Would I maintain this code? If the answer is no, the module is refused
+
+3. Based on the customer's need ask yourself this other question: Would I use and mofiy this code or start from scratch? If you would start from scratch, the module is refused
+
+4. Install it on a branch of the customer sh project. If the customer is not yet on sh, use the project psbe-partner-requests. Check if everything seems ok
+
+5. If the module is not too big, and you did all these steps and feel like this is maintanable code, the review is done. Use cloc to give an estimate for the maintenance (see below). If you feel the module is too large to be validated in the hour, hour and a half you spent, use cloc to estimate the time for a full review
+
+6. If you validated or refused the module task goes in "functional testing" 
+
+If there needs to be a full review, it goes in "waiting for client go" 
+
+### Cloc Tool
 
 1. use the tool 'cloc' on the module. It will return the number of lines and files types.
 
