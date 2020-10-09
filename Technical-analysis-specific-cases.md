@@ -26,9 +26,14 @@ The process has changed so please read carefully:
 
 4. Install it on a branch of the customer sh project. If the customer is not yet on sh, use the project psbe-partner-requests. Check if everything seems ok
 
-5. If the module is not too big, and you did all these steps and feel like this is maintanable code, the review is done. Use cloc to give an estimate for the maintenance (see below). If you feel the module is too large to be validated in the hour, hour and a half you spent, use cloc to estimate the time for a full review
+5. If the module is not too big, and you did all these steps and feel like this is maintainable code, the review is done. Use cloc to give an estimate for the maintenance (see below). If you feel the module is too large to be validated in the hour, hour and a half you spent, use cloc to estimate the time for a full review
 
 6. If you validated or refused the module task goes in "functional testing" 
+
+### Project psbe-partner-requests
+
+This project is for us at PS tech to do some tests without having to waste time creating a trial project. If you use it for something, put your trigram in your branch so people don't mess with it. If you use to test third party apps, name the branch with the tech name of the module. Use commits to give your feedback on the module. For instance if you commit that the module is bad and will not be maintained or reused, it saves time for someone else the would have to analyse this module and it will be displayed on the branch in odoo.sh and github.
+
 
 If there needs to be a full review, it goes in "waiting for client go" 
 
