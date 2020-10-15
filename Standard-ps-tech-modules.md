@@ -1,6 +1,6 @@
 Here is a list of modules that have been standardized. The goal is to recycle code so that we don't constantly reinvent the wheel. 
 
-WARNING : If a module is set as 'installable' = False, it means it is not migrated to the version of the branch. Don't forget to take this into account if doing an estimation
+**WARNING : If a module is set as 'installable' = False, it means it is not migrated to the version of the branch. Don't forget to take this into account if doing an estimation**
 
 Come see me if you need to do such a thing as there is a process, especially for the maintenance costs. 
 
