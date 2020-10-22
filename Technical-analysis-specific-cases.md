@@ -26,7 +26,7 @@ The process has changed so please read carefully:
 
 4. Install it on a branch of the customer sh project. If the customer is not yet on sh, use the project psbe-partner-requests. Check if everything seems ok
 
-5. If the module is not too big, and you did all these steps and feel like this is maintainable code, the review is done. Use cloc to give an estimate for the maintenance (see below). If you feel the module is too large to be validated in the hour, hour and a half you spent, use cloc to estimate the time for a full review
+5. If the module is not too big, and you did all these steps and feel like this is maintainable code, the review is done. The number.of lines and maintenance cost are visible on the app page on the app store. If you feel the module is too large to be validated in the hour, hour and a half you spent, use cloc to estimate the time for a full review as app page doesn't discriminate between python, xml, etc.
 
 6. If you validated or refused the module task goes in "functional testing" 
 
