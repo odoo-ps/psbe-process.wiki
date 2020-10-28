@@ -86,5 +86,3 @@ Total                   11.1 days
 5. For maintenance cost, we apply the rule 16 euros/100 lines of code/month. You can find the maintenance cost on the app page.See picture below:
 ![](https://user-images.githubusercontent.com/42338102/97451655-40239680-1934-11eb-8126-64b4c50b28d2.png)
 ```
-Total 9879 lines
-Maintenance fees : 1581€/month
