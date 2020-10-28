@@ -32,6 +32,9 @@ The process has changed so please read carefully:
 
 6. If you validated or refused the module task goes in "functional testing" 
 
+7. On the partner-project, add a commit to specify the result of your test as so:
+![](https://user-images.githubusercontent.com/42338102/97451235-d73c1e80-1933-11eb-845f-6ca8d2f24af0.png)
+
 ### Project psbe-partner-requests
 
 This project is for us at PS tech to do some tests without having to waste time creating a trial project. If you use it for something, put your trigram in your branch so people don't mess with it. If you use to test third party apps, name the branch with the tech name of the module. Use commits to give your feedback on the module. For instance if you commit that the module is bad and will not be maintained or reused, it saves time for someone else the would have to analyse this module and it will be displayed on the branch in odoo.sh and github.
@@ -80,7 +83,8 @@ JS          862 lines => 1.7 days
 XML        5785 lines => 2.9 days
 Total                   11.1 days
 ```
-5. For maintenance cost, we apply the rule 16 euros/100 lines of code/month. You can find the maintenance cost on the app page.
+5. For maintenance cost, we apply the rule 16 euros/100 lines of code/month. You can find the maintenance cost on the app page.See picture below:
+![](https://user-images.githubusercontent.com/42338102/97451655-40239680-1934-11eb-8126-64b4c50b28d2.png)
 ```
 Total 9879 lines
 Maintenance fees : 1581€/month
