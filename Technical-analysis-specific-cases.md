@@ -47,7 +47,7 @@ If there needs to be a full review, it goes in "waiting for client go"
 1. use the tool 'cloc' from odoo on the module. It will return the number of lines and files types.
 
 ```
-$ odoo cloc -v -p my_module
+$ ./odoo-bin cloc -v -p my_module
 ```
 
 2. you will get a result with the number of lines per file like so:
