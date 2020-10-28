@@ -39,29 +39,33 @@ This project is for us at PS tech to do some tests without having to waste time 
 
 If there needs to be a full review, it goes in "waiting for client go" 
 
-### Cloc Tool
+### Cloc Tool from odoo-bin
 
-1. use the tool 'cloc' on the module. It will return the number of lines and files types.
+1. use the tool 'cloc' from odoo on the module. It will return the number of lines and files types.
 
 ```
-$ cloc my_module
+$ odoo cloc -v -p my_module
 ```
 
-2. you will get a result like this:
+2. you will get a result with the number of lines per file like so:
 ```
--------------------------------------------------------------------------------
-Language                     files          blank        comment           code
--------------------------------------------------------------------------------
-XML                             50            487            433           5785
-Python                          34            855            887           3232
-JavaScript                       5            144             14            862
-LESS                             3             10              0             71
--------------------------------------------------------------------------------
-SUM:                            92           1496           1334           9950
--------------------------------------------------------------------------------
+Odoo cloc                                                                 Line   Other    Code
+----------------------------------------------------------------------------------------------
+user_recent_log                                                            217      30     187
+    user_recent_log/models/user_log.py                                      63      11      52
+    user_recent_log/views/user_activity_view.xml                            54       5      49
+    user_recent_log/static/src/js/user_menu_custom.js                       29       4      25
+    user_recent_log/static/src/js/custom_rpc.js                             30       6      24
+    user_recent_log/security/user_log_security.xml                          18       0      18
+    user_recent_log/views/custom_xml.xml                                     9       0       9
+    user_recent_log/static/src/xml/user_menu_template.xml                    8       0       8
+    user_recent_log/__init__.py                                              3       2       1
+    user_recent_log/models/__init__.py                                       3       2       1
+----------------------------------------------------------------------------------------------
+                                                                           217      30     187
 ```
 
-3. Use the last column (code). Only keep Python, XML and Javascript
+3. You will need to add the number if lines based on the extensions: .py, .xml, .js
 
 4. Code review is estimated as follow:
 ```
@@ -76,7 +80,7 @@ JS          862 lines => 1.7 days
 XML        5785 lines => 2.9 days
 Total                   11.1 days
 ```
-5. For maintenance cost, we apply the rule 16 euros/100 lines of code/month
+5. For maintenance cost, we apply the rule 16 euros/100 lines of code/month. You can find the maintenance cost on the app page.
 ```
 Total 9879 lines
 Maintenance fees : 1581€/month
