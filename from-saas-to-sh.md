@@ -4,7 +4,7 @@ Only the platform change.
 + Customer must have Odoo.sh on his subscription
 + Create a **task in "Ps - BE Saas Customization" stage Planning**
   + Add the subscription and your Github account, complete the customer field
-  + Set Sales Order Item and Parent Task
+  + **Set Sales Order Item and Parent Task**
   + Check the "No Maintenance Cost" and "No Count As Dev Hour" boxes on Extra Info tab 
   + DO NOT assign yourself
 + We create the Odoo.sh project
