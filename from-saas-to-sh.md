@@ -2,10 +2,9 @@
 Only the platform change.
 
 + Customer must have Odoo.sh on his subscription
-+ Create a **task in Ps maintenance stage New**
++ Create a **task in Ps Saas Customisation stage Planning**
   + Add the subscription and your Github account, complete the customer field
-  + Put yourself as reviewer
-  + DO NOT complete Sales Order Item and Parent Task ($$)
+  + Set Sales Order Item and Parent Task
 + We create the Odoo.sh project
 + You test
 + The customer test
