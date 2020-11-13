@@ -1,5 +1,6 @@
 ### From Saas to Odoo.sh
 Only the platform change.
+Also valid if it a database creation from scratch.
 
 + Customer must have Odoo.sh on his subscription
 + Create a **task in "Ps - BE Saas Customization" stage Planning**
