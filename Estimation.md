@@ -9,7 +9,7 @@ LOP, SEA, JNC, MGR, CRO, BOA, AVS, DAG, MAR
 * Mon: LOP - MAR
 * Tue: NBE - DAG
 * Wed: CRO - JNC
-* Thu: AVS - SEA 
+* Thu: SEA 
 * Fri: BOA - MGR
 
 ## GAP/RFQ
