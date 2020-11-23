@@ -3,7 +3,7 @@
 NBE
 
 ## Team
-SEA, JNC, MGR, CRO, BOA, AVS, DAG, MAR
+SEA, JNC, MGR, CRO, BOA, DAG, MAR
 
 ## Rotation
 * Mon: MAR
