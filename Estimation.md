@@ -3,10 +3,10 @@
 NBE
 
 ## Team
-LOP, SEA, JNC, MGR, CRO, BOA, AVS, DAG, MAR
+SEA, JNC, MGR, CRO, BOA, AVS, DAG, MAR
 
 ## Rotation
-* Mon: LOP - MAR
+* Mon: MAR
 * Tue: NBE - DAG
 * Wed: CRO - JNC
 * Thu: SEA 
