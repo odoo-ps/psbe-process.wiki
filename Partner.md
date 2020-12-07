@@ -3,7 +3,7 @@
 BGA
 
 ## Team: 
-bga, ehm, jje, nil, nsc, sua, tri
+ehm, jje, nil, ipb, sua, tri, jwi
 
 ## Rotation
 * Mon: bga
