@@ -6,7 +6,7 @@ ehm
 ehm, jje, nil, ipb, sua, tri, jwi
 
 ## Rotation
-* Mon: bga
+* Mon: 
 * Tue: nil
 * Wed: tri
 * Thu: ehm
