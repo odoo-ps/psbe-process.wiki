@@ -6,10 +6,10 @@ ehm
 ehm, jje, nil, ipb, sua, tri, jwi
 
 ## Rotation
-* Mon: 
+* Mon: jwi
 * Tue: nil
 * Wed: tri
-* Thu: ehm
+* Thu: ipb
 * Fri: jje & sua
 
 ## Goal: 
