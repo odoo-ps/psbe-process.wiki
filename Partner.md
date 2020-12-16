@@ -3,12 +3,12 @@
 ehm
 
 ## Team: 
-ehm, jje, nil, ipb, sua, tri, jwi
+ehm, jje, nil, ipb, sua, jwi
 
 ## Rotation
 * Mon: jwi
 * Tue: nil
-* Wed: tri
+* Wed: ehm
 * Thu: ipb
 * Fri: jje & sua
 
