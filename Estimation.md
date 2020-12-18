@@ -7,7 +7,7 @@ As Odoo is growing very really rapidly we need more techs as you all know. There
 NBE
 
 ## Team
-SEA, JNC, MGR, CRO, BOA, DAG, MAR, AVS
+SEA, (JNC), MGR, CRO, BOA, DAG, MAR, (AVS)
 
 ## Rotation
 * Mon: MAR
