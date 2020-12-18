@@ -7,13 +7,13 @@ As Odoo is growing very really rapidly we need more techs as you all know. There
 NBE
 
 ## Team
-SEA, JNC, MGR, CRO, BOA, DAG, MAR
+SEA, JNC, MGR, CRO, BOA, DAG, MAR, AVS
 
 ## Rotation
 * Mon: MAR
 * Tue: NBE - DAG
-* Wed: CRO - JNC
-* Thu: SEA 
+* Wed: CRO - (JNC not available for the time being)
+* Thu: SEA - (AVS not available for the time being)
 * Fri: BOA - MGR
 
 ## GAP/RFQ
