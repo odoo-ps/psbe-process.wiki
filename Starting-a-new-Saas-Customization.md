@@ -14,9 +14,10 @@ We use SH when development time >10h (report customization excluded) or when usi
 <br>
 
 - SaaS <br>
-Instances/databases are managed by Odoo in a single codebase (for historical reasons). The idea there is to do as little customization as possible. The only customizations possible are the ones that can be achieved entirely in the database. This is done via the “zip” import functionality of the modules. SaaS modules **cannot** contain Python code as it will not be loaded into the client's DB.
+Instances/databases are managed by Odoo in a single codebase (for historical reasons). The idea there is to do as little customization as possible. The only customizations possible are the ones that can be achieved entirely in the database. This is done via the “zip” import functionality of the modules. SaaS modules **cannot** contain Python code (except for the <em>__init\__.py</em> and <em>__manifest\__.py</em> files) as it will not be loaded into the client's DB. If the <em>base_module_import</em> standard module is not present in the DB, it must be installed on the DB in order to allow the modules to be imported from the interface.
 For tracking purposes, all developments are saved on https://github.com/odoo-ps/psbe-custom (which is the successor of https://github.com/odoo/ps-custom)
 
+Note that the database might be hosted on the customers' server, by them. In this case, they don't pay maintenace fees and if they need support after the developement, they need to pay for it. Redirect them (or the BA) to the maintenance team.
 
 ## Login to the client's database and set up your environment
 
@@ -31,6 +32,7 @@ Generate a DB dump by going to the staging branch > Backups > Create Backup and 
 - SaaS <br>
 Locate the DB's URL and add one of the following to it:
 <em>/saas_worker/dump.dump</em> (to be used with pg_dump) or
+<em>/saas_worker/dump.sql</em> (retreives only the .sql file) or
 <em>/saas_worker/dump.zip</em> (provides a filestore)
 Here is an example: https://ict-pro-group.odoo.com/saas_worker/dump.zip <br>
 Then create a database and load the dump located inside the zip folder. There are two ways of doing this.
@@ -41,7 +43,8 @@ Then create a database and load the dump located inside the zip folder. There ar
         <li>
         With the psql commands <br>
         <code>createdb $db_name</code><br>
-        <code>psql -d $db_name < dump.sql </code>
+        <code>psql -d $db_name < dump.sql</code> or
+        <code>pg_dump -d $db_name dump.dump</code> if you have the dump.dump
         </code>
         </li>
     </ol><br>
@@ -69,15 +72,26 @@ When using the scaffold, make sure to clean the files as a lot of code is not ne
 Start the server and add <code>-i client_name_module_functionality</code> to install the module. If it's already installed, use <code>-u</code> instead of <code>-i</code> to update it.
 For example: <code>./odoo-bin --addons-path=addons,<em>path to the enterprise</em>,<em>path to the module</em> -d db_name -i client_name_module_functionality</code>
 
+You are developping but you don't know where to find the information you seek? I'll meet you [here](Find-information.md)
+
 ## When your development is done
 
-First thing to do is to **squash** your commit. Do **not** push all your commits, squash them and push only one. This will be easier to review and merge.
+First thing to do is to **squash** your commit. Do **not** push all your commits, squash them and push only one (per functionality). This will be easier to review and merge.
 
 Push your code to your remote Github branch, this will trigger an automatic build (for SH projects). Tests will run, it usually takes about 15 minutes so be patient and do something else while waiting.
 
-Create a pull request on Github and add the <em>psbe-reviewers</em> to the list of reviewers. They will review your code and come back to you as soon as possible. In the meantime, notify the Business Analyst (BA) that the development is ready to be tested.
+When the branch is green (i.e. all tests passed), create a pull request on Github and add the <em>psbe-reviewers</em> to the list of reviewers. They will review your code and come back to you as soon as possible. In the meantime, notify the Business Analyst (BA) that the development is ready to be tested. If the branch is red, fix the tests until they are green. If you struggle with them, seek help from your colleagues.
 
-For Saas projects, you must provide them a .zip folder with the module in it as they don't have access to the Github repository.
+For Saas projects, start by running the following command in order to determine if there are no bugs with your module. Attention, a server must be running when this command is executed.
+
+<code>./odoo-bin deploy --login admin --password admin <em>path_to_your_module</em></code>
+
+When this is done and everything works, you must provide the BA with a .zip folder with the module in it as they don't have access to the Github repository.
+The hierarchy of the zip folder must be:
+
+<em>zipfoldername</em>.zip
+\-------- <em>module</em>
+\-------------<em>files</em>
 
 ## Change requests
 
