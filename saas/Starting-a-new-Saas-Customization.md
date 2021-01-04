@@ -72,7 +72,7 @@ When using the scaffold, make sure to clean the files as a lot of code is not ne
 Start the server and add <code>-i client_name_module_functionality</code> to install the module. If it's already installed, use <code>-u</code> instead of <code>-i</code> to update it.
 For example: <code>./odoo-bin --addons-path=addons,<em>path to the enterprise</em>,<em>path to the module</em> -d db_name -i client_name_module_functionality</code>
 
-You are developping but you don't know where to find the information you seek? I'll meet you [here](Find-information.md)
+You are developping but you don't know where to find the information you seek? I'll meet you [here](../developers/Find-information.md)
 
 ## When your development is done
 
