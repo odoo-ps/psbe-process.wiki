@@ -2,7 +2,7 @@
 
 ## What's a good commit?
 
-A good commit is one that provides a lot of information is very few words. The information we are looking to share are: Author, type of change, task id, module and a (very) brief description of what was done
+A good commit is one that provides a lot of information in very few words. The information we are looking to share are: Author, type of change, task id, module and a (very) brief description of what was done
 
 ## Template
 

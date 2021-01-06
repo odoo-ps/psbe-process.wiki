@@ -31,7 +31,21 @@ Some developers might not be in any team and be assigned to a big project. These
 
 ## Timesheets!
 
-Complete your timesheets, **everyday**! This is how we keep track of what the clients have to pay, so make sure your timesheets are perfect so that they are worthy of being called timesheet and not time-shit.
+Complete your timesheets, **everyday**! This is how we keep track of what the clients have to pay, so make sure your timesheets are perfect. All timesheets for a task must be completed **before** the task is set to <em>Done</em>, otherwise you cannot timesheet anymore.
+
+## Person of references
+
+Migration/Maintenance: PDA
+Saas Customizations: SEA
+Partner Requests: EHM
+Presales: NBE
+Javascript: VTA, AVS
+Website: NWI
+Inventory: NFL
+Infrastructure/Performance: JAD
+Manager: MVA
+
+**Note** that these people may be extremely busy, you must contact them only in case of last resort. If you are stuck on something refer to the <em>Find information while coding</em> link down below.
 
 ## Useful links
 
@@ -40,7 +54,8 @@ Trust me, these are the most useful links you will ever encounter!
 #### Make your life easier
 
 ###### Chrome addons
-[Odoo debug](https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi?utm_source=chrome-ntp-icon)
+[Odoo Debug](https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi?utm_source=chrome-ntp-icon)
+[Odoo Runbot](https://chrome.google.com/webstore/detail/odoo-runbot/jllbemjkkabaohnjcnajhflahlkehmlf)
 
 ###### VS Code addons
 
@@ -48,6 +63,12 @@ Trust me, these are the most useful links you will ever encounter!
 [XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
 [HTML Snippets](https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets)
 [Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+[Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+[Indent-Rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
+[JSON](https://marketplace.visualstudio.com/items?itemName=ZainChen.json)
+[Odoo Code Snippets](https://marketplace.visualstudio.com/items?itemName=mstuttgart.odoo-snippets)
+[Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)
+[Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 
 #### Development
 
@@ -55,6 +76,7 @@ Trust me, these are the most useful links you will ever encounter!
 [Common practices](../developers/Development-common-practices.md)
 [Commits guidelines](../developers/Commits-message-guidelines.md)
 [Tips and tricks](../developers/Tips-and-tricks.md)
+[Recurrent bugs]('../../../developers/List-of-bugs.md)
 
 #### Saas Customization
 
@@ -63,3 +85,7 @@ Trust me, these are the most useful links you will ever encounter!
 #### Migration
 
 [Migrate database from Saas to SH](https://github.com/odoo/ps-custom/wiki/Platform-change-%3A-from-SaaS-to-Sh)
+
+#### Editing this wiki file
+
+[Edit this wiki](../wiki/Edit-this-wiki.md)

@@ -1,5 +1,7 @@
 # Development common practices
 
+Here are listed the most important development practices. For a complete list of guidelines, you can look [here](https://www.odoo.com/documentation/14.0/reference/guidelines.html)
+
 ## EOF
 
 You files must always end with an <em>Enter</em> to have one less line to edit during the next development. Why? To have one less conflict if someone has to extend your development and add code.

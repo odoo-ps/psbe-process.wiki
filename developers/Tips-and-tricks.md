@@ -36,11 +36,13 @@ The second way is to search through the Odoo interface by typing <em>Models</em>
 
 ##### Python
 
-Adding <code>import ipdb; ipdb.set_trace()</code> at the line where you want the debugging to start will launch the debugger in the terminal when the system reaches this line.
+Adding <code>import ipdb; ipdb.set_trace()</code> at the line where you want the debugging to start will launch the debugger in the terminal when the system reaches this line. If you installed the Python addon suggested [here](../ps_tech/PS-Tech-Presentation.md), you should be able to just type <code>ipdb</code> and a code snippet should be shown, just press enter and the whole line will be automatically added.
+
+When running the <code>ipdb</code>, make sure to add <code>--limit-time-cpu 999999999 --limit-time-real 999999999</code> if you will spend some time inside the <code>ipdb</code>. Otherwise, the terminal will break and you will have to kill it.
 
 ##### XML
 
-Use <code>raise Warning()</code> in order to display information on your screen, a bit like a <code>print</code> in Python or <code>console.log</code> in Javascript but in a Warning popup. You don't need to import anything.
+Use <code>raise Warning()</code> in order to display information on your screen, a bit like a <code>print</code> in Python or <code>console.log</code> in Javascript but in a Warning popup. You don't need to import anything. Note that this is only useful for crons (i.e. ir.cron), server actions (i.e. ir.actions.server) and base automation (i.e. base.automation)
 
 
 ##### Javascript
