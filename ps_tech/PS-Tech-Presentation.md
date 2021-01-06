@@ -81,6 +81,7 @@ Trust me, these are the most useful links you will ever encounter!
 #### Saas Customization
 
 [Start a new Saas Customization Development](../saas/Starting-a-new-Saas-Customization.md)
+[Differences between Saas & SH](../saas/Starting-a-new-Saas-Customization.md)
 
 #### Migration
 
