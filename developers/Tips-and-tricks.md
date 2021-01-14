@@ -40,10 +40,13 @@ Adding <code>import ipdb; ipdb.set_trace()</code> at the line where you want the
 
 When running the <code>ipdb</code>, make sure to add <code>--limit-time-cpu 999999999 --limit-time-real 999999999</code> if you will spend some time inside the <code>ipdb</code>. Otherwise, the terminal will break and you will have to kill it.
 
+For more information on how to use the <code>ipdb</code>, you can visit this [link](https://xxx-cook-book.gitbooks.io/python-cook-book/content/Debug/ipdb.html)
+
 ##### XML
 
 Use <code>raise Warning()</code> in order to display information on your screen, a bit like a <code>print</code> in Python or <code>console.log</code> in Javascript but in a Warning popup. You don't need to import anything. Note that this is only useful for crons (i.e. ir.cron), server actions (i.e. ir.actions.server) and base automation (i.e. base.automation)
 
+You could also edit the <code>def safe_eval</code> method by adding an <code>ipdb</code> in order to debug locally. Or you could use <code>log(message, level='info')</code> in the XML records to records the debug information inside the <code>ir.logging</code> table.
 
 ##### Javascript
 

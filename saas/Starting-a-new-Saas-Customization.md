@@ -76,9 +76,9 @@ You are developping but you don't know where to find the information you seek? I
 
 ## When your development is done
 
-First thing to do is to **squash** your commit. Do **not** push all your commits, squash them and push only one (per functionality). This will be easier to review and merge.
+First thing to do is to **squash** your commit. Do **not** push all your commits, squash them and push only one (per functionality). This will be easier to review and merge. You can find the [Commits guidelines here](../developers/Commits-message-guidelines.md) Second thing to do is make sure you following the [Development common practices](../developers/Development-common-practices.md) before pushing.
 
-Push your code to your remote Github branch, this will trigger an automatic build (for SH projects). Tests will run, it usually takes about 15 minutes so be patient and do something else while waiting.
+When all of that is done, push your code to your remote Github branch, this will trigger an automatic build (for SH projects). Tests will run, it usually takes about 15 minutes so be patient and do something else while waiting.
 
 When the branch is green (i.e. all tests passed), create a pull request on Github and add the <em>psbe-reviewers</em> to the list of reviewers. They will review your code and come back to you as soon as possible. In the meantime, notify the Business Analyst (BA) that the development is ready to be tested. If the branch is red, fix the tests until they are green. If you struggle with them, seek help from your colleagues.
 

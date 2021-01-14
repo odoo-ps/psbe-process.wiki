@@ -47,6 +47,13 @@ Manager: MVA
 
 **Note** that these people may be extremely busy, you must contact them only in case of last resort. If you are stuck on something refer to the <em>Find information while coding</em> link down below.
 
+## Teams' members
+
+Migration/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP
+Presales: NBE, AVS, MGR, CRO, DAG, BOA, MAR
+Saas Customizations: SEA, ROS, NIL, SUA, DET, WSA, JWI, ASD, EMI
+Partner Requests: EHM, NIL, IPB, SUA, JWI
+
 ## Useful links
 
 Trust me, these are the most useful links you will ever encounter!

@@ -1,6 +1,6 @@
 # Development common practices
 
-Here are listed the most important development practices. For a complete list of guidelines, you can look [here](https://www.odoo.com/documentation/14.0/reference/guidelines.html)
+Here are listed the most important development practices. For a complete list of guidelines, you can look [here](https://www.odoo.com/documentation/14.0/reference/guidelines.html). If you follow them, you will most probably have a lot less to fix after your review and the reviewer will save precious time.
 
 ## EOF
 
@@ -12,7 +12,7 @@ Each class must be preceeded with two <em>Enters</em>, to ensure clarity of your
 
 ## Maximum of 100 chars
 
-Each line should not be longer than 100 characters. This might be the less important rule in this least, it is not really enforced and nothing bad would happen if your line is 101 chars long or even 200 as long as it's clear. 
+Each line should not be longer than 100 characters. This might be the less important rule in this list, it is not really enforced and nothing bad would happen if your line is 101 chars long or even 200 as long as it's clear. 
 
 ## Many2one
 
@@ -26,3 +26,29 @@ Like the previous points, fields of type Many2many should finish with <em>..._id
 
 Your commits must respect a precise format in order to better understand what has been done. <em>Make sure to squash your commits! One commit per feature added</em>
 [Here](Commits-message-guidelines.md) is the documentation on how to format them.
+
+## Module name
+
+The modules should be named following a precise format, they should start with the client's name and be followed by the module they alter. Usually, it would look like this: <em>clientname_module</em>. For example: <em>extensa_sale</em>. However, there might be multiple module you alter, in this case the best thing to do is to replace the <em>module</em> part of the name with a short explanation of what the customization does. For example: <em>lesechos_license_management</em>
+
+## Module version
+
+The version of the module is located in the <em>__manifest\__.py</em> file and should follow this precise format: <em>ODOO_MAJOR.ODOO_MINOR.MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. It has to look like this: 14.0.1.0.0 where 14.0 describe the full odoo version and 1.0.0 describe the module version.
+
+## For rec in self
+
+Most of the time, people forget about adding <code>for rec in self:</code> in their methods. This is not required all the time but it's required for many methods that might be called on multiple instances of the model at the same time. For example, a compute method might be called on all instances of the method because when the records are loaded, the compute method is triggered (note: it is also triggered when it's <em>depends</em> variables are changed)
+
+## Conditions
+
+Most of the time, people tend to write <code>var = False if condition else True</code> instead of just typing <code>var = condition</code>. So, make sure you don't write uselesss code and make sure to minimize it as much as possible.
+
+## Quotes consistency
+
+Stay consistent, if you use single quotes, use them everywhere, if you use double quotes, use them everywhere. 
+
+For example, do not do this:
+<code>var = 'hello'</code>
+<code>var_2 = "hey"</code>
+
+The only time where you could mix them is if you need another kind of quotes inside current quotes. For example, this is fine <code>"form\[id='id_one']"</code> in order to avoid this kind of situation: <code>'Hello, I\\' am a developer'</code>.
