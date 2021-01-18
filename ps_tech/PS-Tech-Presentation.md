@@ -77,6 +77,13 @@ Trust me, these are the most useful links you will ever encounter!
 [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)
 [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 
+###### Linux tools
+
+[htop](https://man7.org/linux/man-pages/man1/htop.1.html)
+[gitg](https://www.unix.com/man-page/debian/1/GITG/)
+[mailcatcher](https://mailcatcher.me/)
+[psql](http://www.skrenta.com/rt/man/psql.1.html)
+
 #### Development
 
 [Find information while coding](../developers/Find-information.md)
@@ -85,8 +92,13 @@ Trust me, these are the most useful links you will ever encounter!
 [Tips and tricks](../developers/Tips-and-tricks.md)
 [Recurrent bugs]('../../../developers/List-of-bugs.md)
 
+#### General
+
+[PS Tech Knowledge](https://knowledge.odoo.com/web/login)
+
 #### Saas Customization
 
+[Saas Customization processes](../saas/Ps-Saas-Customisation-process.md)
 [Start a new Saas Customization Development](../saas/Starting-a-new-Saas-Customization.md)
 [Differences between Saas & SH](../saas/Starting-a-new-Saas-Customization.md)
 

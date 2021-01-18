@@ -26,6 +26,7 @@ Like the previous points, fields of type Many2many should finish with <em>..._id
 
 Your commits must respect a precise format in order to better understand what has been done. <em>Make sure to squash your commits! One commit per feature added</em>
 [Here](Commits-message-guidelines.md) is the documentation on how to format them.
+Commits can be preceeded with a pre-commit, this is explained a bit further down in the document.
 
 ## Module name
 
@@ -52,3 +53,9 @@ For example, do not do this:
 <code>var_2 = "hey"</code>
 
 The only time where you could mix them is if you need another kind of quotes inside current quotes. For example, this is fine <code>"form\[id='id_one']"</code> in order to avoid this kind of situation: <code>'Hello, I\\' am a developer'</code>.
+
+## Pre-commit
+
+A pre-commit is a sequence of checks that run before committing your work. An exemple of checks would be that the length of each line does not exceed a precise number of characters, adding the E.O.F (End of File) line, restructuring pieces of codes, etc... To install and configure your pre-commit, please refer to this [link](https://pre-commit.com/).
+
+An example of goof pre-commit configuration can be downloaded [here](../files/pre-commit-example.yaml.zip)

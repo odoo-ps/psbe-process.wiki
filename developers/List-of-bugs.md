@@ -69,6 +69,10 @@ This is most probably due to the XML files being update but not the Python ones.
 
 Whenever you merge your development branch with the staging one and the module was not already present, chances are that you do not see the it in the app list. To make it show, you must be in debug mode. If you don't already have the Odoo Extensions, you can find them [here](../ps_tech/PS-Tech-Presentation.md). Once in debug mode, go to the <em>Applications</em> module and you will find <em>Update the App list</em> in the navigation bar on the top. Use it to refresh the list. Now search for your module and it will show up!
 
+#### I still cannot see my module on SH
+
+If you have done what is explained in the last point and you still cannot see your module in the app list: are you sure you development is available on the branch you are working on? If you are unsure, you can check on the shell interface available from the branches' navigation bars.
+
 #### I cannot see my branch on SH
 
 Have you pushed your branch from your local to your remote? If so, does it appear on Github? If yes, this is most probably due to the branch not being delivered to SH. To fix this issue, go to <code>Github repo > settings > webhooks</code> and deliver the last one.
