@@ -96,9 +96,9 @@ Trust me, these are the most useful links you will ever encounter!
 
 [PS Tech Knowledge](https://knowledge.odoo.com/web/login)
 
-#### Saas Customization
+#### Quickstart
 
-[Saas Customization processes](../saas/Ps-Saas-Customisation-process.md)
+[Qucikstart processes](../saas/Ps-Saas-Customisation-process.md)
 [Start a new Saas Customization Development](../saas/Starting-a-new-Saas-Customization.md)
 [Differences between Saas & SH](../saas/Starting-a-new-Saas-Customization.md)
 

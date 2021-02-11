@@ -1,4 +1,4 @@
-# Ps - Saas Customisation Process
+# Ps - Quickstart Process
 
 ## IMPORTANT INFORMATION
 As Odoo is growing very really rapidly we need more techs as you all know. Therefore the Support at ps tech is currently overwhelmed. Therefore we ask you not to contact the support for any question that are not technical, and/or that can be answered by a fellow BA. A tech that has to spend 30 min to answer a functional standard question is not working on saas custo, therefore customers become unhappy because they don't get the estimate for their dev. There can be sometimes 2 full day where not a single estimation is made. We are working really hard to solve this issue, but we need your help in the mean time to keep things going well. Thank you all.
