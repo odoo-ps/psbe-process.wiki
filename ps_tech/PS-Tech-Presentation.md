@@ -1,0 +1,111 @@
+# PS Tech - Who are we?
+
+## Introduction
+
+PS Tech is Odoo's best department, if you are in the team, you are among the luckiest humans on the planet! We are a team of about 40 developers, the number moves a lot, so it will probably be outdated by next month. We are located in the Louvain-La-Neuve offices with the Business Analysts' department. Our manager is Michaël (MVA), he supervises our work and makes sure everything is running smoothly. 
+
+## What do we do?
+
+The PS Tech team is part of the <em>Service</em> department, we make sure our clients are feeling comfortable with their version of Odoo by providing them with the customizations and support they need. We do a lot of different things: we analyze projects, estimate developments, help clients with their questions, provide training calls, review each other's code, write documentation (it was my turn today) and of course, write code.
+
+## Why does PS Tech even exist
+
+Let say you are a client, you use Odoo to manage your company but you are not fully happy with the product, you are feeling that something is missing. You figure out that Odoo could be better suited to your needs if changes to the logic and the views were done. This is where we come in. You let us know what you wish to change, we analyze it, estimate it and we do it. Now, what would happen if PS Tech did not exist? Well... Take the product as is or leave it! We don't want that, we want everyone to feel at peace with their version of Odoo.
+
+## Different teams inside the team
+
+Teams inside a team? Yeah, why not? The PS Tech team is composed of four teams: Maintenance/Migration (PDA), Presales (NBE), Saas Customization (SEA), Partner Request (EHM).
+
+Managers of the different teams are stated between parenthesis.
+
+<ol>
+    <li>Maintenace/Migration: In this team, you do two things. You either maintain or you migrate the client's database. What does that even mean? Well, let say you are a client of Odoo and you asked for a customization to be done. At first glance and after a lot of tests, everything seemed all right. The customization is pushed to the production database, you use it, everything is fine. But, after two months, you get a traceback error! What does that mean? What do you do? You contact the maintenance team and they will fix the issues for you. Ok, great, the maintenace team maintain but what about the migrations? Migrations are we you either change the platform on which the Odoo database is running or the Odoo version</li>
+    <li>Presales: This team is who the clients contact to have their customizations analyzed. They discuss with the Business Analysts (BA) and try to fulfill the needs of the clients. They provide a technical analysis and an estimation of the time the whole development might take</li>
+    <li>Saas Customization: This team is the one entering the battlefield right after the presales team. When the technical analysis and the estimations have been done and the client agreed to proceed with the development, this team of warriors enters the field and take down each development one by one. They ensure the clients' needs are fulfilled by typing on their keyboard and doing code magic. When they have developed and tested the customization development, they make it available to the BA who will then test it and provide it to the client.</li>
+    <li>Partner Requests: This team is in charge of helping clients with their technical questions. Some clients prefer to develop their customization by themselves and they do not go through our services but, if they have technical diffuclties, they can contact this team. </li>
+</ol>
+
+## Outliers
+
+Some developers might not be in any team and be assigned to a big project. These developers help (usually big) clients who have a lot of customization requests get what they need.
+
+## Timesheets!
+
+Complete your timesheets, **everyday**! This is how we keep track of what the clients have to pay, so make sure your timesheets are perfect. All timesheets for a task must be completed **before** the task is set to <em>Done</em>, otherwise you cannot timesheet anymore.
+
+## Person of references
+
+Migration/Maintenance: PDA
+Saas Customizations: SEA
+Partner Requests: EHM
+Presales: NBE
+Javascript: VTA, AVS
+Website: NWI
+Inventory: NFL
+Infrastructure/Performance: JAD
+Manager: MVA
+
+**Note** that these people may be extremely busy, you must contact them only in case of last resort. If you are stuck on something refer to the <em>Find information while coding</em> link down below.
+
+## Teams' members
+
+Migration/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP
+Presales: NBE, AVS, MGR, CRO, DAG, BOA, MAR
+Saas Customizations: SEA, ROS, NIL, SUA, DET, WSA, JWI, ASD, EMI
+Partner Requests: EHM, NIL, IPB, SUA, JWI
+
+## Useful links
+
+Trust me, these are the most useful links you will ever encounter!
+
+#### Make your life easier
+
+###### Chrome addons
+[Odoo Debug](https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi?utm_source=chrome-ntp-icon)
+[Odoo Runbot](https://chrome.google.com/webstore/detail/odoo-runbot/jllbemjkkabaohnjcnajhflahlkehmlf)
+
+###### VS Code addons
+
+[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+[XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
+[HTML Snippets](https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets)
+[Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
+[Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+[Indent-Rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
+[JSON](https://marketplace.visualstudio.com/items?itemName=ZainChen.json)
+[Odoo Code Snippets](https://marketplace.visualstudio.com/items?itemName=mstuttgart.odoo-snippets)
+[Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)
+[Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
+
+###### Linux tools
+
+[htop](https://man7.org/linux/man-pages/man1/htop.1.html)
+[gitg](https://www.unix.com/man-page/debian/1/GITG/)
+[mailcatcher](https://mailcatcher.me/)
+[psql](http://www.skrenta.com/rt/man/psql.1.html)
+
+#### Development
+
+[Find information while coding](../developers/Find-information.md)
+[Common practices](../developers/Development-common-practices.md)
+[Commits guidelines](../developers/Commits-message-guidelines.md)
+[Tips and tricks](../developers/Tips-and-tricks.md)
+[Recurrent bugs]('../../../developers/List-of-bugs.md)
+
+#### General
+
+[PS Tech Knowledge](https://knowledge.odoo.com/web/login)
+
+#### Saas Customization
+
+[Saas Customization processes](../saas/Ps-Saas-Customisation-process.md)
+[Start a new Saas Customization Development](../saas/Starting-a-new-Saas-Customization.md)
+[Differences between Saas & SH](../saas/Starting-a-new-Saas-Customization.md)
+
+#### Migration
+
+[Migrate database from Saas to SH](https://github.com/odoo/ps-custom/wiki/Platform-change-%3A-from-SaaS-to-Sh)
+
+#### Editing this wiki file
+
+[Edit this wiki](../wiki/Edit-this-wiki.md)
