@@ -1,33 +1,28 @@
 # Estimation and support
 
-## IMPORTANT INFORMATION
-As Odoo is growing very really rapidly we need more techs as you all know. Therefore the Support at ps tech is currently overwhelmed. Therefore we ask you not to contact the support for any question that are not technical, and/or that can be answered by a fellow BA. A tech that has to spend 30 min to answer a functional standard question is not working on saas custo, therefore customers become unhappy because they don't get the estimate for their dev. There can be sometimes 2 full day where not a single estimation is made. We are working really hard to solve this issue, but we need your help in the mean time to keep things going well. Thank you all.
-
 ## Elder
 NBE
 
 ## Team
-SEA, (JNC), MGR, CRO, BOA, DAG, MAR, (AVS)
+JNC, CRO, BOA, DAG, AVS
+
+## Trainees
+ASD, DET
 
 ## Rotation
-* Mon: MAR
-* Tue: NBE - DAG
-* Wed: CRO - (JNC not available for the time being)
-* Thu: SEA - (AVS not available for the time being)
-* Fri: BOA - MGR
+![image](https://user-images.githubusercontent.com/42338102/107940566-71ad8580-6f56-11eb-9e15-d5c4cf6feefe.png)
+
+NBE will replace someone each week in a circular rotation:
+
 
 ## GAP/RFQ
-For GAP/RFQ/RFI/RFP, please contact the people available on Tuesday, Wednesday and Thrusday. If you really have no choice and need to do it on a Monday or Friday, please contact NBE or MVA.
+For GAP/RFQ/RFI/RFP, please contact NBE for scheduling and assignment.
 
 ## Goal
-Manage all the estimation + help Functionnal + billable support
+Manage all prospecting customers
 
 ## Tasks
 **Billed to customer:**
-* Saas custo analysis
-* Billable support: bug fix for customers without maintenance
-* Billable support : technical help with a database (studio issues, etc.)
-* BA support : technical questions for an existing customer
 * GAP/POC
 
 **Not billed to customer:**
