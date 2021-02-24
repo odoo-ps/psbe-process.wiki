@@ -1,39 +1,40 @@
-# Process
+# PS Tech processes
 
 Please select the correct team for your request depending on the issue you need to solve.
 
-* Topic
-    * Partner requests
-        * Team [Partner Request](Partner)
-    * Client development request (Saas custo)
-        * Team [Presale/support](Estimation)
-        * [Process](Ps-Saas-Customisation-process) 
-        * [What we do not do!](What-we-do-not-do) 
+[Team rotation ( Presale / Support / Partner / Maintenance )](http://eupst.odoo.com:3030/odoo)
+
+### Topics
+* **Prospecting customers and customers with no pack**
+    * Team [Presales (NBE)](Presales)
+    * [Presales tickets](Presales-Tickets-Process)
+        * [Developments that are no longer accepted](What-we-do-not-do) 
+    * [GAP RFQ RFI RFP and POC](GAP-RFQ-RFI-RFP-and-POC-Process)
+    * [Technical question](PS-Technical-Issues-Process)
+
+* **Existing customers with pack**
+    * Team [Quickstart (SEA)](Quickstart)
+    * [Client development request (Saas custo)](Ps-Saas-Customisation-process) 
+        * [Developments that are no longer accepted](What-we-do-not-do) 
         * [Specific cases analysis](Technical-analysis-specific-cases)
         * [[Integrations]]
         * [Who changes what stage?](Stages-Saas-custo)
-    * Technical question: 
-        * Team [Presale/support](Estimation)
-        * [Process](PS-Technical-Issues-Process)
-    * Maintenance for customers who **don't** pay maintenance fees 
-        * Team [Presale/support](Estimation)
-        * [Process](PS-maintenance-Process)
-    * Maintenance for customers who pay maintenance fees
-        * Team [Maintenance & Migration](Maintenance)
-        * [Process](Bugfix) 
-    * Migration Plateform
-        * Team [Presale/support](Estimation)
-        * [Process](from-saas-to-sh)
-    * Upgrades
-        * Team [Maintenance & Migration](Maintenance)
-        * [Process](migration-upgrade)
-    * Presales
-        * Team [Presale/support](Estimation)
-        * [Process](Presales-Tickets-Process)
-    * GAP RFQ RFI RFP and POC
-        * Team [Presale/support](Estimation)
-        * [Process](GAP-RFQ-RFI-RFP-and-POC-Process)
-    * Not sure? Ask MVA, NBE or PDA
+    * [Technical question](QS-Technical-Issues-Process)
+    * [Maintenance for customers who **don't** pay maintenance fees](PS-maintenance-Process)
+    * [Platform Migration](from-saas-to-sh)
+
+* **Maintenance**
+    * Team [Maintenance (CSC)](Maintenance)
+    * [Maintenance for customers who pay maintenance fees](Bugfix) 
+
+* **Upgrades**
+    * Team [Upgrades (PDA)](Upgrades)
+    * [Upgrades](migration-upgrade)
+
+* **Partners requests**
+    * Team [Partner Request (EHM)](Partner)
+
+* **Not sure? Ask MVA, NBE, SEA, CSC or PDA**
 
 * Dev
     * New

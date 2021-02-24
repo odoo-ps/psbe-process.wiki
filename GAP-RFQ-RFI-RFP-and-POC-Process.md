@@ -1,9 +1,7 @@
 ## RFI RFP RFQ
 **Functional consultants:**
 
-If you have an RFI/RFP/RFQ, go to the support room and check with the people of the presales team on duty that day if they are available for you ticket. If they are not immediately available you can arrange a later time that day. 
-
-You can also make a meeting for a later date, with one of the people on duty that day.
+If you have an RFI/RFP/RFQ, contact NBE to discuss it and get someone assigned to it. Make sure to include the technical consultant at the first meeting/kick off for the project. Tech consultants don't need to be present for every meeting but at the absolute minimum the kickoff meeting and any meeting regarding developments and technical issues. 
 
 The functional and technical consultants do the analysis together. Do not simply leave technical consultants alone. 
 
@@ -19,7 +17,7 @@ If you feel uncomfortable giving an estimation on a point because of technical c
 ## GAP
 **Functional and technical consultant:**
 
-Follow the same process as for RFI/RFP/RFQ. The difference is that GAP are billable and usually have more details. The analysis should be more precise than for RFI/RFP/RFQ. Do not necessarly write a technical analysis for each point. If you have to do research for the point you are analyzing, mark those information and any other relevant information regarding this point in the Technical comments section.
+Follow the same process as for RFI/RFP/RFQ. The difference is that GAP are billable and usually have more details. The analysis should be more precise than for RFI/RFP/RFQ. Do not necessarily write a technical analysis for each point. If you have to do research for the point you are analyzing, mark those information and any other relevant information regarding this point in the Technical comments section.
 
 **SPECIAL CASE :**
 If you feel uncomfortable giving an estimation on a point because of technical challenges, and "experts" don't seem to have a solution, contact NBE or MVA.
