@@ -50,7 +50,7 @@ Manager: MVA
 ## Teams' members
 
 Migration/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP <br/>
-Presales: NBE, AVS, MGR, CRO, DAG, BOA, MAR <br/>
+Presales: NBE, AVS, JNC, CRO, DAG, BOA, DET, ASD <br/>
 Saas Customizations: SEA, ROS, NIL, SUA, DET, WSA, JWI, ASD, EMI <br/>
 Partner Requests: EHM, NIL, IPB, SUA, JWI
 
