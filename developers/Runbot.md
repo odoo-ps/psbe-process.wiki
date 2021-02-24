@@ -2,7 +2,7 @@
 
 ### Access the runbots
 
-The list of runbots cas be accessed from <code>https://runbot.odoo.com/</code> or by downloading the addon listed on the presentation [page](../ps_tech/PS-Tech-Presentation.md).
+The list of runbots cas be accessed from <code>https://runbot.odoo.com/</code> or by downloading the addon listed on the presentation [page](PS-Tech-Presentation).
 
 ### What are these rectangles?
 

@@ -58,4 +58,4 @@ The only time where you could mix them is if you need another kind of quotes ins
 
 A pre-commit is a sequence of checks that run before committing your work. An exemple of checks would be that the length of each line does not exceed a precise number of characters, adding the E.O.F (End of File) line, restructuring pieces of codes, etc... To install and configure your pre-commit, please refer to this [link](https://pre-commit.com/).
 
-An example of goof pre-commit configuration can be downloaded [here](../files/pre-commit-example.yaml.zip)
+An example of goof pre-commit configuration can be downloaded [here](pre-commit-example.yaml.zip)
