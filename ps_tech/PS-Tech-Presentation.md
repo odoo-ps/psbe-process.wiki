@@ -35,23 +35,23 @@ Complete your timesheets, **everyday**! This is how we keep track of what the cl
 
 ## Person of references
 
-Migration/Maintenance: PDA
-Saas Customizations: SEA
-Partner Requests: EHM
-Presales: NBE
-Javascript: VTA, AVS
-Website: NWI
-Inventory: NFL
-Infrastructure/Performance: JAD
+Migration/Maintenance: PDA <br/>
+Saas Customizations: SEA <br/>
+Partner Requests: EHM <br/>
+Presales: NBE <br/>
+Javascript: VTA, AVS <br/>
+Website: NWI <br/>
+Inventory: NFL <br/>
+Infrastructure/Performance: JAD <br/>
 Manager: MVA
 
 **Note** that these people may be extremely busy, you must contact them only in case of last resort. If you are stuck on something refer to the <em>Find information while coding</em> link down below.
 
 ## Teams' members
 
-Migration/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP
-Presales: NBE, AVS, MGR, CRO, DAG, BOA, MAR
-Saas Customizations: SEA, ROS, NIL, SUA, DET, WSA, JWI, ASD, EMI
+Migration/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP <br/>
+Presales: NBE, AVS, MGR, CRO, DAG, BOA, MAR <br/>
+Saas Customizations: SEA, ROS, NIL, SUA, DET, WSA, JWI, ASD, EMI <br/>
 Partner Requests: EHM, NIL, IPB, SUA, JWI
 
 ## Useful links
@@ -61,35 +61,35 @@ Trust me, these are the most useful links you will ever encounter!
 #### Make your life easier
 
 ###### Chrome addons
-[Odoo Debug](https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi?utm_source=chrome-ntp-icon)
-[Odoo Runbot](https://chrome.google.com/webstore/detail/odoo-runbot/jllbemjkkabaohnjcnajhflahlkehmlf)
+[Odoo Debug](https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi?utm_source=chrome-ntp-icon) <br/>
+[Odoo Runbot](https://chrome.google.com/webstore/detail/odoo-runbot/jllbemjkkabaohnjcnajhflahlkehmlf) 
 
 ###### VS Code addons
 
-[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-[XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml)
-[HTML Snippets](https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets)
-[Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag)
-[Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
-[Indent-Rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
-[JSON](https://marketplace.visualstudio.com/items?itemName=ZainChen.json)
-[Odoo Code Snippets](https://marketplace.visualstudio.com/items?itemName=mstuttgart.odoo-snippets)
-[Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)
+[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) <br/>
+[XML Tools](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml) <br/>
+[HTML Snippets](https://marketplace.visualstudio.com/items?itemName=abusaidm.html-snippets) <br/>
+[Auto Close Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-close-tag) <br/>
+[Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) <br/>
+[Indent-Rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow) <br/>
+[JSON](https://marketplace.visualstudio.com/items?itemName=ZainChen.json) <br/>
+[Odoo Code Snippets](https://marketplace.visualstudio.com/items?itemName=mstuttgart.odoo-snippets) <br/>
+[Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) <br/>
 [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 
 ###### Linux tools
 
-[htop](https://man7.org/linux/man-pages/man1/htop.1.html)
-[gitg](https://www.unix.com/man-page/debian/1/GITG/)
-[mailcatcher](https://mailcatcher.me/)
+[htop](https://man7.org/linux/man-pages/man1/htop.1.html) <br/>
+[gitg](https://www.unix.com/man-page/debian/1/GITG/) <br/>
+[mailcatcher](https://mailcatcher.me/) <br/>
 [psql](http://www.skrenta.com/rt/man/psql.1.html)
 
 #### Development
 
-[Find information while coding](Find-information)
-[Common practices](Development-common-practices)
-[Commits guidelines](Commits-message-guidelines)
-[Tips and tricks](Tips-and-tricks)
+[Find information while coding](Find-information) <br/>
+[Common practices](Development-common-practices) <br/>
+[Commits guidelines](Commits-message-guidelines) <br/>
+[Tips and tricks](Tips-and-tricks) <br/>
 [Recurrent bugs](List-of-bugs)
 
 #### General
@@ -98,8 +98,8 @@ Trust me, these are the most useful links you will ever encounter!
 
 #### Quickstart
 
-[Qucikstart processes](Ps-Saas-Customisation-process)
-[Start a new Saas Customization Development](Starting-a-new-Saas-Customization)
+[Qucikstart processes](Ps-Saas-Customisation-process) <br/>
+[Start a new Saas Customization Development](Starting-a-new-Saas-Customization) <br/>
 [Differences between Saas & SH](Starting-a-new-Saas-Customization)
 
 #### Migration
