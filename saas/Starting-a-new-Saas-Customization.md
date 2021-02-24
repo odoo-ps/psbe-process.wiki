@@ -72,11 +72,11 @@ When using the scaffold, make sure to clean the files as a lot of code is not ne
 Start the server and add <code>-i client_name_module_functionality</code> to install the module. If it's already installed, use <code>-u</code> instead of <code>-i</code> to update it.
 For example: <code>./odoo-bin --addons-path=addons,<em>path to the enterprise</em>,<em>path to the module</em> -d db_name -i client_name_module_functionality</code>
 
-You are developping but you don't know where to find the information you seek? I'll meet you [here](../developers/Find-information.md)
+You are developping but you don't know where to find the information you seek? I'll meet you [here](Find-information)
 
 ## When your development is done
 
-First thing to do is to **squash** your commit. Do **not** push all your commits, squash them and push only one (per functionality). This will be easier to review and merge. You can find the [Commits guidelines here](../developers/Commits-message-guidelines.md) Second thing to do is make sure you following the [Development common practices](../developers/Development-common-practices.md) before pushing.
+First thing to do is to **squash** your commit. Do **not** push all your commits, squash them and push only one (per functionality). This will be easier to review and merge. You can find the [Commits guidelines here](Commits-message-guidelines) Second thing to do is make sure you following the [Development common practices](Development-common-practices) before pushing.
 
 When all of that is done, push your code to your remote Github branch, this will trigger an automatic build (for SH projects). Tests will run, it usually takes about 15 minutes so be patient and do something else while waiting.
 

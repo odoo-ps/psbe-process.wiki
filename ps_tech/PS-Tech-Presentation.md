@@ -86,11 +86,11 @@ Trust me, these are the most useful links you will ever encounter!
 
 #### Development
 
-[Find information while coding](../developers/Find-information.md)
-[Common practices](../developers/Development-common-practices.md)
-[Commits guidelines](../developers/Commits-message-guidelines.md)
-[Tips and tricks](../developers/Tips-and-tricks.md)
-[Recurrent bugs]('../../../developers/List-of-bugs.md)
+[Find information while coding](Find-information)
+[Common practices](Development-common-practices)
+[Commits guidelines](Commits-message-guidelines)
+[Tips and tricks](Tips-and-tricks)
+[Recurrent bugs](List-of-bugs)
 
 #### General
 
@@ -98,9 +98,9 @@ Trust me, these are the most useful links you will ever encounter!
 
 #### Quickstart
 
-[Qucikstart processes](../saas/Ps-Saas-Customisation-process.md)
-[Start a new Saas Customization Development](../saas/Starting-a-new-Saas-Customization.md)
-[Differences between Saas & SH](../saas/Starting-a-new-Saas-Customization.md)
+[Qucikstart processes](Ps-Saas-Customisation-process)
+[Start a new Saas Customization Development](Starting-a-new-Saas-Customization)
+[Differences between Saas & SH](Starting-a-new-Saas-Customization)
 
 #### Migration
 
@@ -108,4 +108,4 @@ Trust me, these are the most useful links you will ever encounter!
 
 #### Editing this wiki file
 
-[Edit this wiki](../wiki/Edit-this-wiki.md)
+[Edit this wiki](Edit-this-wiki)

@@ -8,15 +8,15 @@ In order to develop more efficiently and not waste time, here are a few tips and
 
 The fastest and easiest way to find a view's xml id is to navigate to it and access the little bug on the top right.
 
-![bug logo](../imgs/bug.png)
+![bug logo](bug.png)
 
 If it is a view, find the <em>Edit view</em> button. It is in French here, but you get the idea.
 
-![edit view button](../imgs/edit_view.png)
+![edit view button](edit_view.png)
 
 and then you will find the external xml id in the wizard that pops up
 
-![xml id](../imgs/external_id.png)
+![xml id](external_id.png)
 
 If it is **not a view**, you can access the XML-id by looking inside the <em>Metadata</em> section instead of the <em>Edit view</em> section. This should be located above the <em>Edit view</em> section.
 
@@ -24,7 +24,7 @@ If it is **not a view**, you can access the XML-id by looking inside the <em>Met
 
 The easiest way to find the model of a record is to look in the url when you are on a view linked to the model you are looking for.
 
-![model](../imgs/model.png)
+![model](model.png)
 
 ##### Find fields in a model
 
@@ -36,7 +36,7 @@ The second way is to search through the Odoo interface by typing <em>Models</em>
 
 ##### Python
 
-Adding <code>import ipdb; ipdb.set_trace()</code> at the line where you want the debugging to start will launch the debugger in the terminal when the system reaches this line. If you installed the Python addon suggested [here](../ps_tech/PS-Tech-Presentation.md), you should be able to just type <code>ipdb</code> and a code snippet should be shown, just press enter and the whole line will be automatically added.
+Adding <code>import ipdb; ipdb.set_trace()</code> at the line where you want the debugging to start will launch the debugger in the terminal when the system reaches this line. If you installed the Python addon suggested [here](PS-Tech-Presentation), you should be able to just type <code>ipdb</code> and a code snippet should be shown, just press enter and the whole line will be automatically added.
 
 When running the <code>ipdb</code>, make sure to add <code>--limit-time-cpu 999999999 --limit-time-real 999999999</code> if you will spend some time inside the <code>ipdb</code>. Otherwise, the terminal will break and you will have to kill it.
 
