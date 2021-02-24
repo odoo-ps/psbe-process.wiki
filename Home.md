@@ -1,8 +1,8 @@
 # Professional services department
 Welcome, this wiki is dedicated to the professionnal services department
 
-## <i class="fa fa-laptop"></i> Technical informations
+## <i class="fa fa-laptop"></i> Technical information
 If you are a developper, [this is the way](PS-Tech-Presentation)
 
-## <i class="fa fa-user"></i> Functional informations
+## <i class="fa fa-user"></i> Functional information
 If you are a business analyst, [this is the way](Functional-Home)
