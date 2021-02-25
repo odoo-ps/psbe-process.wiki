@@ -98,7 +98,7 @@ Trust me, these are the most useful links you will ever encounter!
 
 #### Quickstart
 
-[Qucikstart processes](Ps-Saas-Customisation-process) <br/>
+[Quickstart processes](Ps-Saas-Customisation-process) <br/>
 [Start a new Saas Customization Development](Starting-a-new-Saas-Customization) <br/>
 [Differences between Saas & SH](Starting-a-new-Saas-Customization)
 

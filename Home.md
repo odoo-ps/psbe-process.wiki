@@ -1,6 +1,6 @@
 # Professional services department
 Welcome, this wiki is dedicated to the professionnal services department
-
+If you have a question regarding this wiki, contact NIL
 
 ## <i class="fa fa-laptop"></i> Technical information
 If you are a developper, [this is the way](PS-Tech-Presentation)
