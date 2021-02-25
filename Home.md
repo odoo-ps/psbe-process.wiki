@@ -1,5 +1,5 @@
 # Professional services department
-Welcome, this wiki is dedicated to the professionnal services department
+Welcome, this wiki is dedicated to the professionnal services department <br/>
 If you have a question regarding this wiki, contact NIL
 
 ## <i class="fa fa-laptop"></i> Technical information
