@@ -18,8 +18,8 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
       + Be careful, **custom code is never automatically upgraded**. Get back to point i and open a ticket.
 
 + Custom BE Upgrades are dispatched between teams in Belgium and India. 
-   + The project "Upgrade Projects" (coming soon) will help you know who handles your customer's upgrade. All issues tickets will be automatically set as sub-tasks of the upgrade project.
-   + Issues for Standard Databases will stay in "Upgrade Issues" project. Issues for Custom Databases will be transferred to "PSBE Custom Upgrades" project.    
+   + The project "**Upgrade Projects**" (coming soon) will help you know who handles your customer's upgrade. All issues tickets will be automatically set as sub-tasks of the upgrade project.
+   + Issues for Standard Databases will stay in "**Upgrade Issues**" project. Issues for Custom Databases will be transferred to "**PSBE Custom Upgrades**" project.    
 
 
 #### FAQ
