@@ -7,7 +7,7 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 
 + You will receive an email if the upgrade succeeded or failed
    1. **Fail** : create a ticket 
-      + Go on http:/odoo.com/help and choose option "An issue related to my upgrade (test phase)"
+      + Go on [http://odoo.com/help](http://odoo.com/help) and choose option "An issue related to my upgrade (test phase)"
       + Add the subscription 
       + 1 issue by ticket 
       + (Not choosing the right option means additional delay of treatment for your ticket)
