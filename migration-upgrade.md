@@ -2,8 +2,8 @@
 An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 
 ### Request your Upgrade
-+ SH: Create an upgrade request at http://upgrade.odoo.com
-+ SaaS: Create an upgrade request with Admin account, from page My databases
++ SH: Create an upgrade request at http://upgrade.odoo.com <br/>
+  SaaS: Create an upgrade request with Admin account, from page My databases
 
 + You will receive an email if the upgrade succeeded or failed
    1. **Fail** : create a ticket 
