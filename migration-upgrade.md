@@ -1,7 +1,7 @@
 # Upgrades
 An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 
-##### Request your Upgrade
+### Request your Upgrade
 + SH Databases : Create an upgrade request at http://upgrade.odoo.com
 + SaaS Databases : Create an upgrade request with Admin account, from page My databases
 
@@ -19,7 +19,7 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 + Issues for Standard Databases will stay in "Upgrade Issues" project. Issues for Custom Databases will be transferred to "PSBE Custom Upgrades" project.    
 
 
-###### FAQ
+#### FAQ
 + Do you handle upgrades for client on their own repository or in Time and Materials ? 
    + No. The client has to be hosted by Odoo and pay maintenance fees.
 
