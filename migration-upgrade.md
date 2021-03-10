@@ -22,16 +22,16 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
    + Issues for Standard Databases will stay in "**Upgrade Issues**" project. Issues for Custom Databases will be transferred to "**PSBE Custom Upgrades**" project.    
 
 
-#### FAQ
-+ Do you handle upgrades for client on their own repository or in Time and Materials ? 
+### FAQ
++ Do you handle upgrades for client on their **own repository** or in Time and Materials ? 
    + No. The client has to be hosted by Odoo and pay maintenance fees.
 
-+ What about the upgrades for sensitive data? 
++ What about the upgrades for **sensitive data**? 
    + If the customer doesn't want to send us his database for the upgrade, we can do upgrades on the customer's server (online). But, be careful, it's billed in Time and Materials and we cannot estimate the time required for the upgrade. 
 
 --------
 
-### Migration / Upgrade for Techs
+### Upgrade for Techs
 
 + Follow-up with the functional
 + Ask for a migrated database (if not done already)
@@ -42,6 +42,6 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 
 More details on every steps on [wiki/Migration-Process](https://github.com/odoo/ps-custom/wiki/Migration-Process)
 
-###### FAQ
+### FAQ
 + Where should I check for **existing devs**? 
   + In Ps Saas Customisation project, check all Done tasks with subscription same as client's one.
