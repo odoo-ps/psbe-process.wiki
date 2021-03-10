@@ -35,7 +35,8 @@ Complete your timesheets, **everyday**! This is how we keep track of what the cl
 
 ## Person of references
 
-Migration/Maintenance: PDA <br/>
+Upgrade : PDA <br/>
+Maintenance: CSC <br/>
 Saas Customizations: SEA <br/>
 Partner Requests: EHM <br/>
 Presales: NBE <br/>
@@ -49,7 +50,7 @@ Manager: MVA
 
 ## Teams' members
 
-Migration/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP <br/>
+Upgrade/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP, DAG <br/>
 Presales: NBE, AVS, JNC, CRO, DAG, BOA, DET, ASD <br/>
 Saas Customizations: SEA, ROS, NIL, SUA, DET, WSA, JWI, ASD, EMI <br/>
 Partner Requests: EHM, NIL, IPB, SUA, JWI
