@@ -6,12 +6,12 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 + SaaS Databases : Create an upgrade request with Admin account, from page My databases
 
 + You will receive an email if the upgrade succeeded or failed
-   0. Fail : create a ticket 
+0. Fail : create a ticket 
       + Go on http:/odoo.com/help and choose option "An issue related to my upgrade (test phase)"
       + Add the subscription 
       + 1 issue by ticket 
       + (Not choosing the right option means additional delay of treatment for your ticket)
-   1. Success : download the upgraded db, upload it on a staging branch and begin your tests 
+1. Success : download the upgraded db, upload it on a staging branch and begin your tests 
       + Issues? Get back to point 0 and open a ticket.
       + Be careful, custom code is never automatically upgraded. Get back to point 0, open a ticket.
 
