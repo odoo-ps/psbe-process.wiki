@@ -1,0 +1,44 @@
+### Upgrades
+An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
+
+##### Request your Upgrade
++ SH Databases : Create an upgrade request at http://upgrade.odoo.com
++ SaaS Databases : Create an upgrade request with Admin account, from page My databases
+
++ You will receive an email if the upgrade succeeded or failed
+   0. Fail : create a ticket 
+      + Go on http:/odoo.com/help and choose option "An issue related to my upgrade (test phase)"
+      + Add the subscription 
+      + 1 issue by ticket 
+      + (Not choosing the right option means additional delay of treatment for your ticket)
+   1. Success : download the upgraded db, upload it on a staging branch and begin your tests 
+      + Issues? Get back to point 0 and open a ticket.
+      + Be careful, custom code is never automatically upgraded. Get back to point 0, open a ticket.
+
++ Custom BE Upgrades are dispatched between teams in Belgium and India. The project "Upgrade Projects" (coming soon) will help you know who handles your customer's upgrade. All issues tickets will be automatically set as sub-tasks of the upgrade project.
++ Issues for Standard Databases will stay in "Upgrade Issues" project. Issues for Custom Databases will be transferred to "PSBE Custom Upgrades" project.    
+
+
+###### FAQ
++ Do you handle upgrades for client on their own repository or in Time and Materials ? 
+   + No. The client has to be hosted by Odoo and pay maintenance fees.
+
++ What about the upgrades for sensitive data? 
+   + If the customer doesn't want to send us his database for the upgrade, we can do upgrades on the customer's server (online). But, be careful, it's billed in Time and Materials and we cannot estimate the time required for the upgrade. 
+
+--------
+
+### Migration / Upgrade for Techs
+
++ Follow-up with the functional
++ Ask for a migrated database (if not done already)
++ Install your modules on an empty database (locally then on Sh)
++ Install your modules on the upgraded database (locally then on Sh)
++ Migrate the data
++ Tests
+
+More details on every steps on [wiki/Migration-Process](https://github.com/odoo/ps-custom/wiki/Migration-Process)
+
+###### FAQ
++ Where should I check for **existing devs**? 
+  + In Ps Saas Customisation project, check all Done tasks with subscription same as client's one.
