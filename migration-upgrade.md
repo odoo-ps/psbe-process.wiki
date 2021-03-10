@@ -1,4 +1,4 @@
-### Upgrades
+## Upgrades
 An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 
 ##### Request your Upgrade
