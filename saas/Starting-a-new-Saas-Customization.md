@@ -51,7 +51,7 @@ Then create a database and load the dump located inside the zip folder. There ar
 
 - Both <br>
 In both cases, the DB must be sanitized in order to disable functionnalities that we don't want (e.g. emails, crons, etc...). To do that, you can run the following script <br>
-<code>DELETE FROM ir_config_parameter WHERE key = 'report.url';<br/><br/>
+<code>DELETE FROM ir_config_parameter WHERE key = 'report.url';<br/>
 DELETE FROM ir_config_parameter WHERE key = 'database. enterprise_code';<br/>
 UPDATE ir_cron SET active = 'f';<br/>
 UPDATE ir_config_parameter SET value='2050-01-01' WHERE key = 'database.expiration_date';<br/>
