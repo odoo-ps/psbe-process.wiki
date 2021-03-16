@@ -51,14 +51,14 @@ Then create a database and load the dump located inside the zip folder. There ar
 
 - Both <br>
 In both cases, the DB must be sanitized in order to disable functionnalities that we don't want (e.g. emails, crons, etc...). To do that, you can run the following script <br>
-<code>DELETE FROM ir_config_parameter WHERE key = 'report.url';<br/>
-DELETE FROM ir_config_parameter WHERE key = 'database. enterprise_code';<br/>
-UPDATE ir_cron SET active = 'f';<br/>
-UPDATE ir_config_parameter SET value='2050-01-01' WHERE key = 'database.expiration_date';<br/>
-UPDATE ir_mail_server SET active = 'f';<br/>
-DELETE FROM ir_config_parameter WHERE key IN ('ocn.ocn_push_notification','odoo_ocn.project_id', 'ocn.uuid');<br/>
-UPDATE ir_module_module SET state='uninstalled' WHERE name ilike '%saas%';<br/>
-DELETE FROM ir_ui_view WHERE name ilike '%saas%';</code><br/>
+<code>DELETE FROM ir_config_parameter WHERE key = 'report.url';</code>
+<code>DELETE FROM ir_config_parameter WHERE key = 'database. enterprise_code';</code>
+<code>UPDATE ir_cron SET active = 'f';</code>
+<code>UPDATE ir_config_parameter SET value='2050-01-01' WHERE key = 'database.expiration_date';</code>
+<code>UPDATE ir_mail_server SET active = 'f';</code>
+<code>DELETE FROM ir_config_parameter WHERE key IN ('ocn.ocn_push_notification','odoo_ocn.project_id', 'ocn.uuid');</code>
+<code>UPDATE ir_module_module SET state='uninstalled' WHERE name ilike '%saas%';</code>
+<code>DELETE FROM ir_ui_view WHERE name ilike '%saas%';</code>
 
 Run the following command to change the login details to admin/admin
 <code>update res_users set password='admin', login='admin' where id=2</code>
