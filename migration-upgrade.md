@@ -45,3 +45,5 @@ More details on every steps on [wiki/Migration-Process](https://github.com/odoo/
 ##### FAQ
 + Where should I check for **existing devs**? 
   + In Ps Saas Customisation project, check all Done tasks with subscription same as client's one.
++ What the kanban state means? 
+  + Green = Opened sub tasks, still work to be done / Red = No openend sub tasks, pending 
