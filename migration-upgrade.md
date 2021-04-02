@@ -29,6 +29,10 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 + What about the upgrades for **sensitive data**? 
    + If the customer doesn't want to send us his database for the upgrade, we can do upgrades on the customer's server (online). But, be careful, it's billed in Time and Materials and we cannot estimate the time required for the upgrade. 
 
++ What's the meaning of the **kanban state**? 
+  + Green = Opened sub tasks, still work to be done
+  + Red = No opened sub tasks, pending 
+
 --------
 
 ### Upgrade for Techs
@@ -45,5 +49,3 @@ More details on every steps on [wiki/Migration-Process](https://github.com/odoo/
 ##### FAQ
 + Where should I check for **existing devs**? 
   + In Ps Saas Customisation project, check all Done tasks with subscription same as client's one.
-+ What the kanban state means? 
-  + Green = Opened sub tasks, still work to be done / Red = No openend sub tasks, pending 
