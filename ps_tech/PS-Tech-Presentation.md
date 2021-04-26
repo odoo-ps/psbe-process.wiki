@@ -91,7 +91,8 @@ Trust me, these are the most useful links you will ever encounter!
 [Common practices](Development-common-practices) <br/>
 [Commits guidelines](Commits-message-guidelines) <br/>
 [Tips and tricks](Tips-and-tricks) <br/>
-[Recurrent bugs](List-of-bugs)
+[Recurrent bugs](List-of-bugs) <br/>
+[Move from Saas to SH](Move-from-SaaS-to-SH)
 
 #### General
 
