@@ -1,4 +1,4 @@
-# Ps - Saas Customisation Process
+# Ps - Quickstart Process
 
 ## IMPORTANT INFORMATION
 As Odoo is growing very really rapidly we need more techs as you all know. Therefore the Support at ps tech is currently overwhelmed. Therefore we ask you not to contact the support for any question that are not technical, and/or that can be answered by a fellow BA. A tech that has to spend 30 min to answer a functional standard question is not working on saas custo, therefore customers become unhappy because they don't get the estimate for their dev. There can be sometimes 2 full day where not a single estimation is made. We are working really hard to solve this issue, but we need your help in the mean time to keep things going well. Thank you all.
@@ -208,8 +208,27 @@ Once the code review happen and the functional consultant has validated the feat
 - once the client agreed on the feature he can deploy on client's production or ask the assigned developer to deploy it. The task can be moved to _Merge_ by the functional consultant
 - If the client does not agreed with the feature, then the stage of the task is change in fail validation, the functional consultant has to write a comment that explain the change(s) required or describe the scenario to reproduce the bug(s) found. 
 
+## 8. Help & Training
+
+_**Responsible:**_ Technical Team, Functional Team
+
+_**Mandatory output:**_ Client must be happy and should not have any other question
+
+_**Description:**_
+
+This is where all non-development tasks are located. The tasks are focused on helping the client and giving them proper training when they ask for it. Of course, they need to go through the "Planning" stage first.
+
+This stage gathers multiple kind of tasks:
+
+- Meetings - Sometimes, to answer the client's question, you need to call them as you can't always explain everything to an email. Or, sometimes, you need the client to do some kind of action
+- Questions - easy or hard ones, it depends on the topic
+- Training - Short or long ones
+- All of the above combined (Good luck, we believe in you)
+
+ There a few things you should do for this kind of tasks: you should have one or multiple meeting(s) with the client if needed, you should be patient and nice to them. If they ask for your help, it means they are still learning about Odoo, be patient. There are also things that you should not do: don't develop for them, don't hesitate to ask a BA if you have questions on how to handle the client and don't be afraid to tell the client that you don't know the answer to their questions but that you'll get back to them with answers (note the questions down or you'll forget them)
+
 <!-- Done -->
-## 8. Fail Validation
+## 9. Fail Validation
 _**Responsible:** Technical Team, Support Responsible_  
 
 _**Mandatory output:**_ 
@@ -227,7 +246,7 @@ _**Description:**_
 
 
 <!-- Done -->
-## 9. Merge
+## 10. Merge
 _**Responsible:** Technical Team, Consultant assigned_  
 
 _**Mandatory output:**_ 
@@ -238,7 +257,7 @@ _**Description:**_ If the development has not been done in the main client branc
 and then the task will be finally done. Move the task to stage _Done_.
 
 <!-- Done -->
-## 10. Done 
+## 11. Done 
 _**Responsible:** No one, it's done_  
 
 _**Switch to:** It's the end of the process_

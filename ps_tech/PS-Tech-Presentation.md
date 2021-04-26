@@ -91,7 +91,9 @@ Trust me, these are the most useful links you will ever encounter!
 [Common practices](Development-common-practices) <br/>
 [Commits guidelines](Commits-message-guidelines) <br/>
 [Tips and tricks](Tips-and-tricks) <br/>
-[Recurrent bugs](List-of-bugs)
+[Recurrent bugs](List-of-bugs) <br/>
+[Move from Saas to SH](Move-from-SaaS-to-SH) <br/>
+[Test credentials for Integrations & IAP Services (Payment methods)](https://pad.odoo.com/p/openerp-note.note-5XITBFPMC1)
 
 #### General
 
