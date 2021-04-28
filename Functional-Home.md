@@ -21,7 +21,7 @@ Please select the correct team for your request depending on the issue you need 
         * [Who changes what stage?](Stages-Saas-custo)
     * [Technical question](QS-Technical-Issues-Process)
     * [Maintenance for customers who **don't** pay maintenance fees](PS-maintenance-Process)
-    * [Platform Migration](from-saas-to-sh)
+    * [Migration Saas to sh](from-saas-to-sh)
 
 * **Maintenance**
     * Team [Maintenance (CSC)](Maintenance)
