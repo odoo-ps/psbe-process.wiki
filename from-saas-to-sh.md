@@ -8,7 +8,7 @@ Also valid if it's a database creation from scratch.
   + Add the subscription and your Github account, complete the customer field
   + **Set Sales Order Item and Parent Task**
   + Check the "No Maintenance Cost" and "No Count As Dev Hour" boxes on Extra Info tab 
-  + / ! \ Specify if the customer had a custom domaine name linked to their Saas database
+  + / ! \ Specify if the customer had a custom domain name linked to their Saas database
   + DO NOT assign yourself
 + We create the Odoo.sh project
 + You test
