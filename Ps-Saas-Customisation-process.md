@@ -130,7 +130,7 @@ Once the client decide to go for the development, if it wasn't done before (espe
 
 <!-- Done -->
 ## 4. Planning 
-_**Responsible:** TFR or CVI by interim_  
+_**Responsible:** SEA or MVA by interim_  
 
 _**Mandatory output:**_ 
 
