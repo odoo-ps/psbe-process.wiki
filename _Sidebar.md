@@ -14,6 +14,10 @@
 [Migrate DB from Saas to SH](https://github.com/odoo/ps-custom/wiki/Platform-change-%3A-from-SaaS-to-Sh) <br/>
 [Edit this wiki](Edit-this-wiki)
 
+## Upgrade team
+
+[Code review guidelines](Code-review-guidelines)
+
 # Functional team
 
 [Functional Home](Functional-Home) <br/>
