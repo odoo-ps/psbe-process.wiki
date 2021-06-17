@@ -45,7 +45,7 @@ For more information on how to use the <code>ipdb</code>, you can visit this [li
 
 #### Debugging in a GUI: VSCode debugger
 Add a `launch.json` with the following content to the root of local clone of the repository your working on: 
-<code>
+```javascript
 {
     // Use IntelliSense to learn about possible attributes.
     // Hover to view descriptions of existing attributes.
@@ -76,7 +76,7 @@ Add a `launch.json` with the following content to the root of local clone of the
         }
     ]
 }
-</code>
+```
 
 All fields inside square brackets (`<>`) need to be filled according to your local setup. After that you can use the VSCode debugger. First, you choose one of the profiles. You can set breakpoints directly in your code by clicking directly left of the line number. After choosing one of the profiles (`Odoo: Empty DB` or `Odoo: Production Data` if the template from above was used), you can start the debugger by pressing `F5`. When the debugger is running it can be stopped by pressing `Shift` + `F5`. After a code change, the debugger can be restarted by pressing `Ctrl` + `Shift` + `F5`.
 
