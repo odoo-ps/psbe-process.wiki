@@ -2,7 +2,7 @@
 CSC
 
 ## Team: 
-CSC, MAU, NSC, AUP, ABT
+CSC, MAU, NSC, AUP, ABT, BBR, MSC
 
 ## Rotation:
 The rotation of who's in charge of new maintenance tickets is by week now.  
