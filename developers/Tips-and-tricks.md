@@ -68,7 +68,7 @@ Add a `launch.json` with the following content to the root of local clone of the
             "type": "python",
             "request": "launch",
             "program": "<$ODOO_ROOT>/odoo/odoo-bin",
-            "args": [""--addons-path=${workspaceFolder}/,<$ODOO_ROOT>/odoo/addons,<$ODOO_ROOT>/enterprise,/<$ODOO_ROOT>/design-themes",
+            "args": ["--addons-path=${workspaceFolder}/,<$ODOO_ROOT>/odoo/addons,<$ODOO_ROOT>/enterprise,/<$ODOO_ROOT>/design-themes",
                      "--upgrade-path=<$ODOO_ROOT>/upgrade/migrations",
                      "-u", "<$CUSTOM_ADDONS>",
                      "-d", "<$DEV_DBNAME>"],
