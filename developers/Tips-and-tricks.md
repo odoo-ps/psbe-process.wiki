@@ -44,7 +44,7 @@ When running the <code>ipdb</code>, make sure to add <code>--limit-time-cpu 9999
 For more information on how to use the <code>ipdb</code>, you can visit this [link](https://xxx-cook-book.gitbooks.io/python-cook-book/content/Debug/ipdb.html)
 
 #### Debugging in a GUI: VSCode debugger
-Add a `launch.json` with the following content to the root of local clone of the repository your working on: 
+Add a `launch.json` with the following content to the folder `.vscode` in the root of local clone of the repository your working on: 
 ```javascript
 {
     // Use IntelliSense to learn about possible attributes.
