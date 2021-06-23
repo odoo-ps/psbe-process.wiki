@@ -3,7 +3,7 @@
 2. If there is maintenance fee on the subscription, add tags "Maintenance of Customisations" and Team AB 
    with AB = salesteam office (BE, IN, US, HK, DU, LU)
 3. Move the task to the dedicated project (for customized db) if no one is assigned to the task
-4. Create or link the parent to the task
+4. Create or link the parent to the task (based on subscription)
 5. Complete the "Assigned to" field with the parent's reviewer (BE only) or the the parent's "Assigned to" field
 6. Close parents with same subscription if the version is different AND all subtasks are closed
 
