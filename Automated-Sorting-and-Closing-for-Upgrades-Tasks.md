@@ -8,6 +8,7 @@
 6. Close parents with same subscription if the version is different AND all subtasks are closed
 
 ## Closing Parents
-1. Can be called from Action menu on Upgrade Projects tasks only
-2. Compare the version in the field "name" with the version on the database form page
+0. Automatically called by Sorting Tasks on parents with same subscription
+1. Can be called manually from Action menu on Upgrade Projects tasks only
+2. Compare the version in the field "name" with the version on the database form page (Don't adapt source version "[XX.X" in the name!)
 3. If different and ALL subtasks closed, the parent is set to Done
