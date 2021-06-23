@@ -1,5 +1,5 @@
 ## Sorting Tasks
-0. Triggered automatically at creation and when writing on mnt_subscription_id or project_id or display_project_id
+0. Triggered automatically at creation and when writing on mnt_subscription_id, project_id or display_project_id
 1. Based on the subscription field
 2. If there is maintenance fee on the subscription, add tags "Maintenance of Customisations" and Team AB
  with AB = salesteam office (BE, IN, US, HK, DU, LU)
