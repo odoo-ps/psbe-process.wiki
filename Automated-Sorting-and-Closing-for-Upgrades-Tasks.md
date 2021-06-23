@@ -1,6 +1,6 @@
 ## Sorting Tasks
 0. Triggered automatically at creation and when writing on mnt_subscription_id, project_id or display_project_id
-2. If there is maintenance fee on the subscription, add tags "Maintenance of Customisations" and Team AB
+2. If there is maintenance fee on the subscription, add tags "Maintenance of Customisations" and Team AB <br\>
  with AB = salesteam office (BE, IN, US, HK, DU, LU)
 3. Move the task to the dedicated project (for customized db) if no one is assigned
 4. Create or link the parent to the task
