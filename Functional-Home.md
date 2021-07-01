@@ -24,11 +24,11 @@ Please select the correct team for your request depending on the issue you need 
     * [Migration Saas to sh](from-saas-to-sh)
 
 * **Maintenance**
-    * Team [Maintenance (CSC)](Maintenance)
+    * Team [Maintenance (CSC)](Maintenance-team)
     * [Maintenance for customers who pay maintenance fees](Bugfix) 
 
 * **Upgrades**
-    * Team [Upgrades (PDA)](Upgrades)
+    * Team [Upgrades (PDA)](Upgrades-team)
     * [Upgrades](migration-upgrade)
 
 * **Partners requests**
@@ -50,7 +50,7 @@ Please select the correct team for your request depending on the issue you need 
 
     * Existing and already Done (execption big project is manage by big project team)
         * Maintenance ?
-            * Yes : [Maintenance & Migration](Maintenance)
+            * Yes : [Maintenance & Migration](Maintenance-team)
             * No : [Saas Custo Process](Process) in planning stage
 
 * Detailed articles
@@ -65,7 +65,7 @@ Please select the correct team for your request depending on the issue you need 
 
 # Internal Process
 * [Saas Custo Process](Process)
-* [Maintenance & Migration](Maintenance)
+* [Maintenance & Migration](Maintenance-team)
 * [Gap - RFQ](BigEstimation)
 * [Estimation - Presale - Analysis](Estimation)
 * [Partner Request](Partner)

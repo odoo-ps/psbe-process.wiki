@@ -14,9 +14,11 @@
 [Migrate DB from Saas to SH](https://github.com/odoo/ps-custom/wiki/Platform-change-%3A-from-SaaS-to-Sh) <br/>
 [Edit this wiki](Edit-this-wiki)
 
-## Upgrade team
+## Upgrade - Maintenance team
 
 [Code review guidelines](Code-review-guidelines)
+[Migration Process](Migration-Process)
+[Maintenance Process](Maintenance-process)
 
 # Functional team
 
@@ -26,7 +28,7 @@
 [SH Survival guide](https://docs.google.com/document/d/1ykTLIcOwE-_2XUbmXnYjuzSaaKUAUyaKyPP1cPLpNh4/edit#heading=h.tc4ydxi8feep) <br/>
 [Quickstart processes](Ps-Saas-Customisation-process) <br/>
 [Presales](Presales) <br/>
-[Maintenance](Maintenance) <br/>
-[Upgrades](Upgrades) <br/>
+[Maintenance](Maintenance-team) <br/>
+[Upgrades](Upgrades-team) <br/>
 [Partner Request](Partner) <br/>
 [Timesheets](Timesheet)

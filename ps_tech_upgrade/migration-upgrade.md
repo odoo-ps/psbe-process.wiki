@@ -2,8 +2,8 @@
 An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 
 ### Request your Upgrade
-+ SH: Create an upgrade request at http://upgrade.odoo.com <br/>
-  SaaS: Create an upgrade request with Admin account, from page My databases
++ SH Databases : Create an upgrade request at http://upgrade.odoo.com
++ SaaS Databases : Create an upgrade request with Admin account, from page My databases
 
 + You will receive an email if the upgrade succeeded or failed
    1. **Fail** : create a ticket 
@@ -15,12 +15,12 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
       + SH: Download the upgraded db, upload it on a staging branch 
       + SaaS: Click on the given link
       + Issues? Get back to point i and open a ticket.
-      + Be careful, **custom code is never automatically upgraded**. Get back to point i and open a ticket.
+      + Be careful, **custom code is never automatically upgraded**. Get back to point 1 and open a ticket.
 
 + Custom BE Upgrades are dispatched between teams in Belgium and India. 
    + The project "**Upgrade Projects**" will help you know who handles your customer's upgrade. All issues tickets will be automatically set as sub-tasks of the upgrade project.
    + Issues for Standard Databases will stay in "**Upgrade Issues**" project. Issues for Custom Databases will be transferred to "**PSBE Custom Upgrade Issues**" project. 
-   + More info on the [Automated Actions](https://github.com/odoo-ps/psbe-process/wiki/Automated-Sorting-and-Closing-for-Upgrades-Tasks)   
+   + More info on the [Automated Actions](Automated-Sorting-and-Closing-for-Upgrades-Tasks)   
 
 
 ##### FAQ
@@ -41,7 +41,7 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
 + Migrate the data
 + Tests
 
-More details on every steps on [wiki/Migration-Process](https://github.com/odoo/ps-custom/wiki/Migration-Process)
+More details on every steps on [wiki/Migration-Process](Migration-Process)
 
 ##### FAQ
 + Where should I check for **existing devs**? 
