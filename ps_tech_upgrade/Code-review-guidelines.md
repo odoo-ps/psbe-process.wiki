@@ -57,7 +57,7 @@ Things to check when you start reviewing PRs... and to pay attention to when cod
     - Sometimes logic can be improved or done  in a different way, done be afraid of leaving comments about that.
     - Check for duplicate code, maybe if it can be reused.
     - Check commented code to remove.
-    - Xmlid reference from `\_\_export\_\_` module should be avoided. Instead, add the record to your module in a `data.xml` file. (Rename the xml_id in a migration script when necessary).
+    - Xmlid reference from `__export__` module should be avoided. Instead, add the record to your module in a `data.xml` file. (Rename the xml_id in a migration script when necessary).
 
 - Tests
     - Module *\_\_init\_\_.py* file doesn't need to import test.
