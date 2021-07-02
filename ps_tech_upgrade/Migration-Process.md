@@ -46,7 +46,7 @@
         - If reports/templates are declared in a single file, divide the file into separate files (one file for every model that it containes).
         - For inherited reports/templates, check if it's references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
         - Don't forget to rename *x_* models/fields [Case Saas to Sh].
-        - Check for bootstrap clases that changed in newer versions, you can find the most relevant [here](bootstrap). 
+        - Check for bootstrap clases that changed in newer versions, you can find the most relevant [here](Bootstrap-cheatsheet). 
     6. Clean code has much as possible:
         - Clean commented code (either migrate it or delete).
     7. Migrate every reference to *\_\_export\_\_* module xmlids, into the custom module in a *data.xml* file.
