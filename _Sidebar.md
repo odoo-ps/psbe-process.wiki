@@ -16,8 +16,8 @@
 
 ## Upgrade - Maintenance team
 
-[Code review guidelines](Code-review-guidelines)
-[Migration Process](Migration-Process)
+[Code review guidelines](Code-review-guidelines) <br/>
+[Migration Process](Migration-Process) <br/>
 [Maintenance Process](Maintenance-process)
 
 # Functional team
