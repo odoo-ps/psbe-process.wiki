@@ -1,13 +1,5 @@
 # Classes and CSS CHEATSHEET
 
-#### Table of contents
-1. [Bootstrap](#bootstrap)
-
-    1.1. [Changes in Bootstrap versions 4](#changes-in-bootstrap-versions-4)
-    
-    
----
-
 ## Bootstrap
 
 #### Changes in Bootstrap versions 4
