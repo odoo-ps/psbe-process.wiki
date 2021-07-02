@@ -6,4 +6,4 @@
     + Upload database on production branch (the later to prevent customer to pay when not needed)*
     + Execute clean sh script on production shell
 
-*Tell Sh team before uploading the database when prod + staging > 100Go
+*Tell Sh team before uploading the database when prod + staging > 100 GB
