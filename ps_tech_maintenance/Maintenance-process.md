@@ -6,6 +6,7 @@ Search for **Unassigned** tasks in stage **New (PS)**.
 ### Steps
 
 0. Before starting a ticket, check:
+    - if there is a Partner handling the client's database (Referrer in the subscription is different than the customer) and there is a Commission Plan. This means that Odoo is giving back the maintenance fee to the partner, which implies that the partner must handle the maintenance himself. In that case, ping the sale on the ticket to say that the partner should handle the ticket.
     - if the customer pays **maintenance fees**: check the customer's (or the customer's company) subscription for a Maintenance line.
     - if they are from our team (belgian sale team).
     - if the related development is in done status.
