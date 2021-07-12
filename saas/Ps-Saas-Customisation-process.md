@@ -1,11 +1,24 @@
 # Ps - Quickstart Process
 
 ## IMPORTANT INFORMATION
-As Odoo is growing very really rapidly we need more techs as you all know. Therefore the Support at ps tech is currently overwhelmed. Therefore we ask you not to contact the support for any question that are not technical, and/or that can be answered by a fellow BA. A tech that has to spend 30 min to answer a functional standard question is not working on saas custo, therefore customers become unhappy because they don't get the estimate for their dev. There can be sometimes 2 full day where not a single estimation is made. We are working really hard to solve this issue, but we need your help in the mean time to keep things going well. Thank you all.
+* As Odoo is growing very really rapidly we need more techs as you all know. The Support at PS Tech is currently overwhelmed. Therefore we ask you not to contact the support for any non-technical question, and/or that can be answered by a fellow BA. A tech spending 30 min to answer a functional standard question is not working on a customization, hence customers become unhappy because they don't get the estimation for their development. Sometimes, 2 days pass without a single estimation being made. We are working really hard to solve this issue, but we need your help to keep things going well.
+
+* SAAS-based databases requiring a customization must have Studio installed.
+* Developments of more than 10 hours (excluding reports) will have to be moved to SH.
 
 ## Introduction
 This page explains the process for saas custo tasks, for functional and technical consultants.
 If you need a training on writing these, check this page : [[Technical analysis]].
+
+## How to create a task
+
+* Create a new task under the Saas - Customization project
+* Make sure to set the Parent Task and the Sales order items
+* Complete the description, provide all the information you know, it must be as clear and complete as possible. This way, the task will be tackled a lot quicker.
+
+## Stages
+
+Here is a complete list of the different stages your task will go through.
 
 ## 1. New
 _**Responsible:** Functional Team, Functional consultant that write the specification_  
@@ -27,7 +40,7 @@ _**Description:**_
 
 First the functional consultant needs to determine [[is it a development?]]
 
-This stage should be use by the functional consultant as stage to set all the needed information. Once it's done, he can move the task to the stage _Analysis_.
+This stage should be used by the functional consultant as stage to set all the needed information. Once it's done, he can move the task to the stage _Analysis_.
 
 The task should be create from the button "Sub-tasks", you reach the kanban view. Click on create.
 
@@ -38,7 +51,7 @@ Change the task owner to the functional consultant who wrote the specification. 
 For the description please fill this template
 
 ```
-Odoo Version: v10.0 or v11.0 or saas-11.2 or ...
+Odoo Version: v12.0 or v13.0 or saas-13.2 or ...
 Platform: Saas or odoo.sh
 Production Database URL:
 Test Database URL:
@@ -59,6 +72,7 @@ Existing Customization:
 Once all the information are present, change the stage to _Analysis_. If there is already exting customization, please tell it. If it's already in a module that's great, If you can export it with sudio, do it and push it on github. If it's in the database the developer will export it for you.
 
 **Warning: As we are getting more and more tasks, tasks that do not have the correct information will be put back in _New_. Once corrected you will need to put it back in _Analysis_. This means the task will go back to the end of the queue, so please make sure all the fields are correctly set**
+
 <!-- Done -->
 
 ## 2. Analysis 
