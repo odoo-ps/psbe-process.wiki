@@ -2,7 +2,7 @@
 
 ## Introduction
 
-PS Tech is Odoo's best department, if you are in the team, you are among the luckiest humans on the planet! We are a team of about 40 developers, the number moves a lot, so it will probably be outdated by next month. We are located in the Louvain-La-Neuve offices with the Business Analysts' department. Our manager is Michaël (MVA), he supervises our work and makes sure everything is running smoothly. 
+PS Tech is Odoo's best department, if you are in the team, you are among the luckiest humans on the planet! We are a team of about 60 developers, the number moves a lot, so it will probably be outdated by next month. We are located in the Louvain-La-Neuve offices with the Business Analysts' department. Some of us work remotely so you might not see everybody in the office. Our manager is Michaël (MVA), he supervises our work and makes sure everything is running smoothly. 
 
 ## What do we do?
 
@@ -25,10 +25,6 @@ Managers of the different teams are stated between parenthesis.
     <li>Partner Requests: This team is in charge of helping clients with their technical questions. Some clients prefer to develop their customization by themselves and they do not go through our services but, if they have technical diffuclties, they can contact this team. </li>
 </ol>
 
-## Outliers
-
-Some developers might not be in any team and be assigned to a big project. These developers help (usually big) clients who have a lot of customization requests get what they need.
-
 ## Timesheets!
 
 Complete your timesheets, **everyday**! This is how we keep track of what the clients have to pay, so make sure your timesheets are perfect. All timesheets for a task must be completed **before** the task is set to <em>Done</em>, otherwise you cannot timesheet anymore.
@@ -46,14 +42,11 @@ Inventory: NFL <br/>
 Infrastructure/Performance: JAD <br/>
 Manager: MVA
 
-**Note** that these people may be extremely busy, you must contact them only in case of last resort. If you are stuck on something refer to the <em>Find information while coding</em> link down below.
+**Note**: these people may be extremely busy, you must contact them only in case of last resort. If you are stuck on something refer to the <em>Find information while coding</em> link down below.
 
 ## Teams' members
 
-Upgrade/Maintenance: PDA, CSC, VTA, MAU, NSC, AUP, DAG <br/>
-Presales: NBE, AVS, JNC, CRO, DAG, BOA, DET, ASD <br/>
-Saas Customizations: SEA, ROS, NIL, SUA, DET, WSA, JWI, ASD, EMI <br/>
-Partner Requests: EHM, NIL, IPB, SUA, JWI
+The entire list of teams can be found [here](https://docs.google.com/spreadsheets/d/1uhHltoJy9AYdJD15Rg20b_p4kpGfJ3fPH9epg3S2kRo/edit#gid=0)
 
 ## Useful links
 

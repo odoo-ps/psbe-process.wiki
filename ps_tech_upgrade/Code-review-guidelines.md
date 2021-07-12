@@ -50,12 +50,12 @@ Things to check when you start reviewing PRs... and to pay attention to when cod
 - XML files
     - Check use of *t-if="condition"* and *t-if="not condition"* is replaceable by *t-else=""*.
     - Check use of styles (could be a scss file).
-    - Use of *xml_id* references insted of *id*.
+    - Use of *xml_id* references instead of *id*.
 
 - Code in general
     - Check logic, analyse if it makes sense, if it could fail on some cases, etc.
     - Sometimes logic can be improved or done  in a different way, done be afraid of leaving comments about that.
-    - Check for duplicate code, maybe if it can be reused.
+    - Check for duplicate code, maybe it can be reused.
     - Check commented code to remove.
     - Xmlid reference from `__export__` module should be avoided. Instead, add the record to your module in a `data.xml` file. (Rename the xml_id in a migration script when necessary).
 
