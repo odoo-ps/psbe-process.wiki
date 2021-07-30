@@ -1,6 +1,6 @@
 I know, sounds crazy. But there might be a time when you are looking for *even more* work. 
 
-![](https://media.giphy.com/media/RETg1tippXtNm/giphy.gif)
+![](https://media.giphy.com/media/KiXiO1iR3fFhC/giphy.gif)
 
 This is your process:
 
