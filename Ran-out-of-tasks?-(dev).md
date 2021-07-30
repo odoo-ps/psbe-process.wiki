@@ -1,4 +1,8 @@
-I know, sounds crazy. But there might be a time when you are looking for *even more* work. This is your process:
+I know, sounds crazy. But there might be a time when you are looking for *even more* work. 
+
+![](https://media.giphy.com/media/RETg1tippXtNm/giphy.gif)
+
+This is your process:
 
 1. Focus on closing all your [Upgrade Projects](https://www.odoo.com/web#action=333&active_id=4429&model=project.task&view_type=kanban&cids=1&menu_id=4720) in progress
 2. Help on [Maintenance](https://www.odoo.com/web#action=333&active_id=1276&model=project.task&view_type=kanban&cids=1&menu_id=4720)
