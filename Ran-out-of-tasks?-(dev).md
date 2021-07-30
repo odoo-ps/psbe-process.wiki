@@ -1,6 +1,6 @@
 I know, sounds crazy. But there might be a time when you are looking for *even more* work. 
 
-![](https://media.giphy.com/media/KiXiO1iR3fFhC/giphy.gif)
+![Office monkey](https://media.giphy.com/media/ujvhLZGsTajgQ/giphy.gif)
 
 This is your process:
 
