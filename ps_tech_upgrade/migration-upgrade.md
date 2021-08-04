@@ -17,8 +17,9 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
       + Issues? Get back to point i and open a ticket.
       + Be careful, **custom code is never automatically upgraded**. Get back to point 1 and open a ticket.
 
-### 2-phases feedback
+### 2-steps feedback
 In order to shorten the time required by the customer for his upgrade (and to limit therefore the desertion and never-ending upgrades), we're currently testing feedback in 2 phases for customized db. 
+
    1. Provide an as ready as possible database to the customer and an Excel sheet of business flows to check.
    2. Schedule with the customer a deadline for his **first feedback batch**. 
       - They should commit and allocate around 1 day by key user
