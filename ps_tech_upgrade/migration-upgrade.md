@@ -17,6 +17,16 @@ An upgrade refers to a change of version (by e.g. from 13.0 to 14.0)
       + Issues? Get back to point i and open a ticket.
       + Be careful, **custom code is never automatically upgraded**. Get back to point 1 and open a ticket.
 
++ 2-phases feedback
+In order to shorten the time required by the customer for his upgrade (and to limit therefore the desertion and never-ending upgrades), we're currently testing feedback in 2 phases for customized db. 
+   1. Provide an as ready as possible database to the customer and an Excel sheet of business flows to check.
+   2. Schedule with the customer a deadline for his **first feedback batch**. (They should commit and allocate around 1 day by key user)
+   2. Once the first feedback batch has been provided, we'll handle the fixes and provide a newly ready to test database. (Fixes focused on business and main issues)
+   3. Schedule with the customer a deadline for his **second feedback batch**.
+   4. We'll handle the fixes and provide a newly ready to test database. (Fixes focused on aesthetic/fine tuning issues)
+   5. At this stage, the database should be ready to upgrade and a date should be planned with the customer. 
+   6. One week before the upgrade, a last upgraded db is provided for final check and the upgrade stays planned except for real blocking issues that cannot be handled post upgrade. 
+
 + Custom BE Upgrades are dispatched between teams in Belgium and India. 
    + The project "**Upgrade Projects**" will help you know who handles your customer's upgrade. All issues tickets will be automatically set as sub-tasks of the upgrade project.
    + Issues for Standard Databases will stay in "**Upgrade Issues**" project. Issues for Custom Databases will be transferred to "**PSBE Custom Upgrade Issues**" project. 
