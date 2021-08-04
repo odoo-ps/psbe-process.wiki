@@ -37,7 +37,7 @@ In order to shorten the time required by the customer for his upgrade (and to li
    + More info on the [Automated Actions](Automated-Sorting-and-Closing-for-Upgrades-Tasks)   
 
 
-##### FAQ
+### FAQ
 + Do you handle upgrades for client on their **own repository** or in Time and Materials ? 
    + No. The client has to be hosted by Odoo and pay maintenance fees.
 
