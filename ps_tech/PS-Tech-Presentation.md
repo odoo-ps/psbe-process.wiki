@@ -52,6 +52,10 @@ The entire list of teams can be found [here](https://docs.google.com/spreadsheet
 
 Trust me, these are the most useful links you will ever encounter!
 
+## Getting started
+
+We have created a page to help you getting started with your first development, from setting up your environment to pushing your first module on SH.
+
 #### Make your life easier
 
 ###### Chrome addons
