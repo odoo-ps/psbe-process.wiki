@@ -2,7 +2,7 @@
 Maintenance only takes care of issues related to a bug linked to a dev we made AND for customers who pays maintenance fees. 
 
 Not sure it's linked to a dev? Create a ticket in Help. It will be redirected if necessary.  
-The customer doesn't pay maintenance fee? Create a ticket in "Ps - BE Quickstart". 
+The customer doesn't pay maintenance fee? Create a ticket in Quickstart. 
 
 + Create a **task** in project **PSBE - Maintenance**, in stage **New (PS)**
   + Star if urgent
