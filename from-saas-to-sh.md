@@ -4,7 +4,7 @@ Only the platform change.
 Also valid if it's a database creation from scratch.
 
 + Customer must have Odoo.sh on his subscription
-+ Create a **task in "Ps - BE Saas Customization" stage Planning**
++ Create a **task in "Ps - BE Quickstart" stage Planning**
   + Add the subscription and your Github account, complete the customer field
   + **Set Sales Order Item and Parent Task**
   + Check the "No Maintenance Cost" and "No Count As Dev Hour" boxes on Extra Info tab 
