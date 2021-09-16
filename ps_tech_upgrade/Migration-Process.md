@@ -101,7 +101,7 @@
         - Use the migrations folder with pre/post/end prefixed Python files.
     - Migrations folder. How to use it : 
         - Add a folder "migrations" per module (when required).
-        - Add a folder per version of upgrade. (14.0.1.2 for Odoo version 14.0 and Manifest version 1.2 (this last one needs to be incremented)). 
+        - Add a folder per version of upgrade. (`14.0.1.2.0`for Odoo version `14.0` and Manifest version `1.2.0` (this last one needs to be incremented)). 
         - Make the version on the manifest higher than the current version.
         - Add Python files prefixed by :
             - pre for execution BEFORE the upgrade of the module.
