@@ -17,20 +17,21 @@
       - a few weeks (errors have been thrown, your db is queued for manual review) 
     - Waiting for your upgraded db, go on with points 3 and 4.  
     - At some point, you will receive your UPGRADED DB.
-     (Download the upgraded db from the migration request task. 
-      wget "db link" --tries=0 --continue -O upgraded_db.zip)
+      Download the upgraded db from the migration request task:
+ 
+      `wget "db link" --tries=0 --continue -O upgraded_db.zip`
 
 3. **Install your modules on an empty database**
     1. Make a template of your db with all required modules installed. (Will help you save time during numerous drop/create).
         - by e.g.: createdb mydb_template -T db_template
-    2. Check **manifest**, dependencies and version:.
+    2. Check `__manifest__`, dependencies and version:.
         - Sometimes dependencies can be cleaned.
-        - Upgrade the version, the new convention for manifest version is: <em>ODOO_MAJOR.ODOO_MINOR.MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. It has to look like this: 14.0.1.0.0 where 14.0 describe the full odoo version and 1.0.0 describe the module version. 
+        - Upgrade the version, the new convention for manifest version is: <em><b>ODOO_MAJOR.ODOO_MINOR.</b>MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. It has to look like this: <b>14.0.</b>1.0.0 where 14.0 describe the full odoo version and 1.0.0 describe the module version. 
     3. Case moving from Saas to Sh :
         1. Convert **fields** and **models** from XML to PY.
             - Create a *model.py* file for every new model or standard model that has fields added.
-            - Rename *x_* models by removing the *x_* prefix, and replacing *_* with *.*. (Except when model without *x_* already exists).
-            - Rename fields by removing the *x_* prefix. (Except when field without *x_* already exists).
+            - Rename `x_` models by removing the `x_` prefix, and replacing `_` with `.` (except when model without `x_` already exists).
+            - Rename fields by removing the `x_` prefix. (Except when field without `x_` already exists).
             - If the models/fields are not in English, you can translate them (it's recommendable to leave a comment next to the model/field with its previous name, so you can find it easily in case there are references to it).
         2. Everything that uses models/fields should be adapted to use the new name. (E.g.: domains, views, filters, ...).
         3. Convert **Server Action** from XML to PY with comment (E.g.: #SA756 for server action 756):
@@ -45,12 +46,12 @@
     5. Check **reports** and **templates**:
         - If reports/templates are declared in a single file, divide the file into separate files (one file for every model that it contains).
         - For inherited reports/templates, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
-        - Don't forget to rename *x_* models/fields [Case Saas to Sh].
+        - Don't forget to rename `x_` models/fields [Case Saas to Sh].
         - Check for bootstrap classes that changed in newer versions, you can find the most relevant [here](Bootstrap-cheatsheet). 
     6. Clean code as much as possible:
         - Clean commented code (either migrate it or delete it).
-    7. Migrate every reference to *\_\_export\_\_* module xmlids, into the custom module in a *data.xml* file.
-    8. Replace references to *ids* to *xmlids*. Migrate every reference without xmlid or whose xmlid belongs to *\_\_export\_\_* module, into the custom module in a *data.xml* file.
+    7. Migrate every reference to `__export__` module xmlids, into the custom module in a `data.xml` file.
+    8. Replace references to *ids* to *xmlids*. Migrate every reference without xmlid or whose xmlid belongs to `__export__` module, into the custom module in a `data.xml` file.
     9. Install your module in an empty db:
         - If everything is working at first time, try again. Are you sure you changed your Odoo version?
         - Not enough? Install with all non-Python files commented.
@@ -76,8 +77,8 @@
         - Is there new apps installed?  (Pay attention that extra apps means extra fees. If not necessary, contact Standard Migration Team for case-by-case solution)
     2. Make a template of the upgraded db. (Will help you save time during numerous drop/create).
     3. Migrate the data (More info in the [next point](#migrate-the-data)):
-        - Rename records xmlid from *\_\_export\_\_* module.
-        - Rename *x_* models/fields [Case Saas to Sh].
+        - Rename records xmlid from `__export__` module.
+        - Rename `x_` models/fields [Case Saas to Sh].
     4. Try to install and enjoy multiple fixes.
         - Crash? Fix issues: Use migration scripts to fix data, remove deprecated records, ...
         - Deactivate all custom views.
@@ -169,8 +170,8 @@
     - Making your branch green will help you save time during the migration!
     - Keep in mind, errors are not shown all at once. If you don't fix the first, you won't know about the second one. 
 - **Download upgraded db** : 
-    - wget "URL" --tries=0 --continue -O DESTINATION_FILENAME.zip
+    - `wget "URL" --tries=0 --continue -O DESTINATION_FILENAME.zip`
 - Fields and **External id** :
   - Fields with an external id will be deleted during the upgrade of modules (as they are supposed to be in a module)
   - Create the external id in the db before asking for the upgrade (it will prevent you from having duplicates if you create it in your code) 
-- Adapt the **requirements** file for missing modules.
+- Adapt the `requirements.txt` file for missing modules.
