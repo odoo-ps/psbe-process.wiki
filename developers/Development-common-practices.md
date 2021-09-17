@@ -74,6 +74,12 @@ git commit -m "$(echo -e $MSG)" --no-verify
 # tell pre-commit to check changes before making a commit
 pre-commit install
 
+# run pre-commit for all files in a single module
+cd MODULE/
+pre-commit run --files $(find . -type f)
+MSG=":rainbow: pre-commit cleaning\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
+git commit -a -m "$(echo -e $MSG)" --no-verify 
+
 # run pre-commit once for all files
 pre-commit run --all-files
 MSG=":rainbow: pre-commit cleaning\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
