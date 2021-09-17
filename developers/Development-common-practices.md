@@ -56,6 +56,28 @@ The only time where you could mix them is if you need another kind of quotes ins
 
 ## Pre-commit
 
-A pre-commit is a sequence of checks that run before committing your work. An exemple of checks would be that the length of each line does not exceed a precise number of characters, adding the E.O.F (End of File) line, restructuring pieces of codes, etc... To install and configure your pre-commit, please refer to this [link](https://pre-commit.com/).
+Pre-commit helps you to clean code or warn about possible problems. For example, `variable is defined, but never used`, `package is imported, but never used`, `no EOF`, etc. There are even [odoo specific checks](https://github.com/OCA/pylint-odoo/#readme) on your service! Just add pre-commit to your repository once and will assist you with the coding.
 
-An example of good pre-commit configuration can be downloaded [here](files/pre-commit-example.yaml.zip)
+```
+# install copier on your computer if you still don't have it
+python3 -m pip install copier
+
+# navigate to the repo
+cd THE_PROJECT
+
+# copy config files to the repo
+copier -f --vcs-ref=14.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
+git add --force .gitignore .eslintrc.yml .flake8 .isort.cfg .pre-commit-config.yaml .prettierrc.yml .pylintrc .pylintrc-mandatory
+MSG=":heart_eyes: add pre-commit configs\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
+git commit -m "$(echo -e $MSG)"
+
+# tell pre-commit to check changes before making a commit
+pre-commit install
+
+# run pre-commit once for all files
+pre-commit run --all-files
+MSG=":rainbow: pre-commit cleaning\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
+git commit -m "$(echo -e $MSG)" --no-verify 
+```
+
+Note. Example above is for v14. Check [here](https://github.com/odoo-ps/psbe-ps-tech-tools) for other supported versions.
