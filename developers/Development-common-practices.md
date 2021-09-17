@@ -56,6 +56,18 @@ The only time where you could mix them is if you need another kind of quotes ins
 
 ## Pre-commit
 
-A pre-commit is a sequence of checks that run before committing your work. An exemple of checks would be that the length of each line does not exceed a precise number of characters, adding the E.O.F (End of File) line, restructuring pieces of codes, etc... To install and configure your pre-commit, please refer to this [link](https://pre-commit.com/).
+A pre-commit is a sequence of checks that run before committing your work. An example of checks would be that the length of each line does not exceed a precise number of characters, adding the E.O.F (End of File) line, restructuring pieces of codes, etc...
 
-An example of good pre-commit configuration can be downloaded [here](files/pre-commit-example.yaml.zip)
+To install:
+
+```
+python3 -m pip install copier
+cd THE_PROJECT
+git status  # stash/commit changes if any
+
+copier -f --vcs-ref=14.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
+git commit -a -m ":heart_eyes: add pre-commit configs"
+pre-commit install
+```
+
+Note. Example above is for v14. Check for other supported version [here](https://github.com/odoo-ps/psbe-ps-tech-tools).
