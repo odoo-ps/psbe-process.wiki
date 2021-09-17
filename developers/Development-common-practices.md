@@ -77,7 +77,7 @@ pre-commit install
 # run pre-commit once for all files
 pre-commit run --all-files
 MSG=":rainbow: pre-commit cleaning\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
-git commit -m "$(echo -e $MSG)" --no-verify 
+git commit -a -m "$(echo -e $MSG)" --no-verify 
 ```
 
 Note. Example above is for v14. Check [here](https://github.com/odoo-ps/psbe-ps-tech-tools) for other supported versions.
