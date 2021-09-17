@@ -17,4 +17,6 @@ Verify the correctness of your english sentences and your spelling. If needed, a
 
 ###### Rule#4
 
-Create a pull request and ask an Elder for feedback (unless your are an Elder of course). Don't push modifications before having been reviewed
+After updating existing page, don't forget to ask someone else to review.
+
+On adding new pages or even refactoring, create new repo on github, push updated wiki repository there and ask an Elder for feedback (unless your are an Elder of course). Don't push such modifications before having been reviewed.
