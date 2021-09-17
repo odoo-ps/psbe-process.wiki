@@ -69,7 +69,7 @@ cd THE_PROJECT
 copier -f --vcs-ref=14.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
 git add --force .gitignore .eslintrc.yml .flake8 .isort.cfg .pre-commit-config.yaml .prettierrc.yml .pylintrc .pylintrc-mandatory
 MSG=":heart_eyes: add pre-commit configs\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
-git commit -m "$(echo -e $MSG)"
+git commit -m "$(echo -e $MSG)" --no-verify
 
 # tell pre-commit to check changes before making a commit
 pre-commit install
