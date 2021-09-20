@@ -6,13 +6,19 @@ Here are listed the most important development practices. For a complete list of
 
 You files must always end with an <em>Enter</em> to have one less line to edit during the next development. Why? To have one less conflict if someone has to extend your development and add code.
 
+To automatically fix EOF issue consider to set up [pre-commit](#pre-commit).
+
 ## Before each class
 
 Each class must be preceeded with two <em>Enters</em>, to ensure clarity of your code
 
+To automatically fix number of empty lines consider to set up [pre-commit](#pre-commit).
+
 ## Maximum of 100 chars
 
 Each line should not be longer than 100 characters. This might be the less important rule in this list, it is not really enforced and nothing bad would happen if your line is 101 chars long or even 200 as long as it's clear. 
+
+To automatically fix line width consider to set up [pre-commit](#pre-commit).
 
 ## Many2one
 
@@ -53,6 +59,8 @@ For example, do not do this:
 <code>var_2 = "hey"</code>
 
 The only time where you could mix them is if you need another kind of quotes inside current quotes. For example, this is fine <code>"form\[id='id_one']"</code> or in order to avoid this kind of situation: <code>'Hello, I\\' am a developer'</code>.
+
+To automatically fix quotes consistency consider to set up [pre-commit](#pre-commit).
 
 ## Pre-commit
 
