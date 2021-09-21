@@ -73,9 +73,25 @@ Once all the information are present, change the stage to _Analysis_. If there i
 
 **Warning: As we are getting more and more tasks, tasks that do not have the correct information will be put back in _New_. Once corrected you will need to put it back in _Analysis_. This means the task will go back to the end of the queue, so please make sure all the fields are correctly set**
 
+## 2. Specification Review
+_**Responsible:** Functional Team, Functional Tech expert consultant_  
+
+_**Mandatory output:**_ 
+
+* _Approval of the functional consultant specification_
+
+_**Fields that must be empty:**_ 
+
+* _Assigned to_
+* _Reviewer_
+
+_**Description:**_
+
+At this stage, the functional tech expert consultant will review the specification written by the business analysis in charge of the project. If the analysis fails the review, it will need to be improved before moving to the next stage. 
+
 <!-- Done -->
 
-## 2. Analysis 
+## 3. Analysis 
 _**Responsible:** Technical Team(check rotation), Support Responsible_  
 
 _**Mandatory output:**_ 
@@ -120,7 +136,7 @@ If there is change in the estimation, add as a note the new estimation in the de
 The entire time spent by the technical consultants must be logged on the task in the timesheets and thus will be counted for the recurring price (analysis, development, feedback, change requests, meeting about the task, etc.)
 
 <!-- Done -->
-## 3. Waiting for client GO 
+## 4. Waiting for client GO 
 _**Responsible:** Functional consultant, task owner_  
 
 _**Mandatory output:**_ 
@@ -143,7 +159,7 @@ Once the client decide to go for the development, if it wasn't done before (espe
 
 
 <!-- Done -->
-## 4. Planning 
+## 5. Planning 
 _**Responsible:** TFR or CVI by interim_  
 
 _**Mandatory output:**_ 
@@ -160,7 +176,7 @@ The initially planned hours is set in order to reserved the hour needed on the p
 
 
 <!-- Done -->
-## 5. Development
+## 6. Development
 _**Responsible:** Technical Team, Assigned to_  
 
 _**Mandatory output:**_ 
@@ -186,7 +202,7 @@ If the specification are not clear enough ask the task owner and write down the 
 8. At the end of each day or at the end of the task, fill in the task work 
 
 <!-- Done -->
-## 6. Functional Testing 
+## 7. Functional Testing 
 _**Responsible:** Functionnal Team, Task Owner_  
 
 _**Mandatory output:**_ 
@@ -206,7 +222,7 @@ The task owner should check on the test database that the module works as needed
 
 
 <!-- Done -->
-## 7. Client Validation
+## 8. Client Validation
 _**Responsible:** Functionnal Team, Task Owner_  
 
 _**Mandatory output:**_ 
@@ -222,7 +238,7 @@ Once the code review happen and the functional consultant has validated the feat
 - once the client agreed on the feature he can deploy on client's production or ask the assigned developer to deploy it. The task can be moved to _Merge_ by the functional consultant
 - If the client does not agreed with the feature, then the stage of the task is change in fail validation, the functional consultant has to write a comment that explain the change(s) required or describe the scenario to reproduce the bug(s) found. 
 
-## 8. Help & Training
+## 9. Help & Training
 
 _**Responsible:**_ Technical Team, Functional Team
 
@@ -242,7 +258,7 @@ This stage gathers multiple kind of tasks:
  There a few things you should do for this kind of tasks: you should have one or multiple meeting(s) with the client if needed, you should be patient and nice to them. If they ask for your help, it means they are still learning about Odoo, be patient. There are also things that you should not do: don't develop for them, don't hesitate to ask a BA if you have questions on how to handle the client and don't be afraid to tell the client that you don't know the answer to their questions but that you'll get back to them with answers (note the questions down or you'll forget them)
 
 <!-- Done -->
-## 9. Fail Validation
+## 10. Fail Validation
 _**Responsible:** Technical Team, Support Responsible_  
 
 _**Mandatory output:**_ 
@@ -260,7 +276,7 @@ _**Description:**_
 
 
 <!-- Done -->
-## 10. Merge
+## 11. Merge
 _**Responsible:** Technical Team, Consultant assigned_  
 
 _**Mandatory output:**_ 
@@ -271,7 +287,7 @@ _**Description:**_ If the development has not been done in the main client branc
 and then the task will be finally done. Move the task to stage _Done_.
 
 <!-- Done -->
-## 11. Done 
+## 12. Done 
 _**Responsible:** No one, it's done_  
 
 _**Switch to:** It's the end of the process_
