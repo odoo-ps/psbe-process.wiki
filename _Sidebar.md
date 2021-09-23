@@ -12,7 +12,7 @@
 [Recurrent bugs](List-of-bugs) <br/>
 [Code review guidelines](Code-review-guidelines) <br/>
 [Differences between Saas & SH](Starting-a-new-Saas-Customization) <br/>
-[Migrate DB from Saas to SH](https://github.com/odoo/ps-custom/wiki/Platform-change-%3A-from-SaaS-to-Sh) <br/>
+[Migrate DB from Saas to SH](https://github.com/odoo-ps/psbe-process/wiki/from-saas-to-sh) <br/>
 [Change ownership of Github](Github-Ownership) <br/>
 [I have nothing to do, please help me](No-Tasks) <br/>
 [Edit this wiki](Edit-this-wiki) <br/>
