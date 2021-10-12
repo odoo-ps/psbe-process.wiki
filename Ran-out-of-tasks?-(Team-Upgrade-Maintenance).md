@@ -13,6 +13,8 @@
 
 1. [New Review Requests](https://github.com/search?q=org%3Aodoo-ps+team-review-requested%3A%22odoo-ps%2Fpsbe-upgrade-reviewer%22+is%3Aopen&type=issues)
 
+Post timesheet [here](https://www.odoo.com/web#id=2371917&action=333&active_id=853&model=project.task&view_type=form&cids=1&menu_id=4720)
+
 ![LGTM](https://media.giphy.com/media/111ebonMs90YLu/giphy.gif)
 
 # Coding
