@@ -21,6 +21,8 @@
 2. [Custom Upgrade Issues](https://www.odoo.com/web#action=333&active_id=4157&model=project.task&view_type=kanban&cids=1&menu_id=4720): **New (PS)** column + green :green_circle: + group by *Project* (check with assigned developer if they need help)
 3. [New Upgrade Projects](https://www.odoo.com/web#action=333&active_id=4429&model=project.task&view_type=kanban&cids=1&menu_id=4720): **PSBE Custom Upgrades** column + green :green_circle: + group by *Created On: Week*. Priority is for upgrading from oldest Odoo versions.
 
+:bulb: Pro tip: after making filters and grouping, click *★ Favorites > Add to my dashboard*. Now you can see [all in one place](https://www.odoo.com/web#id=&action=1592&model=board.board&view_type=form&cids=1&menu_id=5195).
+
 <img src="https://149351115.v2.pressablecdn.com/wp-content/uploads/2021/09/the-key-launch-opt1.png" width="500"/>
 
 
