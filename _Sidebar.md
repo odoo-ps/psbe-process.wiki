@@ -31,6 +31,7 @@
 
 [Upgrade](Upgrades-team) <br/>
 [Ran out of tasks?](Ran-out-of-tasks%3F-(Team-Upgrade-Maintenance)) <br/>
+[Project and ticket stages status](https://github.com/odoo-ps/psbe-process/wiki/Project-and-ticket-stages-status)<br/>
 
 ###### Partner Requests (EHM)
 
