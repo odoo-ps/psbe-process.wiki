@@ -3,12 +3,12 @@
 EHM
 
 ## Team: 
-EHM, NIL, IPB, SUA, JWI
+EHM, NIL, IPB, SUA, NRY
 
 ## Rotation
-* Mon: JWI 1/2
+* Mon: 
 * Tue: NIL
-* Wed: JWI 1/2
+* Wed: EHM
 * Thu: IPB
 * Fri: SUA
 
