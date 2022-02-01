@@ -39,8 +39,11 @@
 
 ###### Presales (NBE)
 
-[Presales](Presales) <br/>
-
+[Presales team](Presales) <br/>
+[Process](Presales-Tickets-Process) <br/>
+[Routine](Presales-routine) <br/>
+[Technical analysis](Technical-analysis) <br/>
+[Specific Cases (code review, etc.)](Technical-analysis-specific-cases) <br/>
 
 # Functional team (CVI)
 
