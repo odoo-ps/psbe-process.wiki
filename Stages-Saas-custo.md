@@ -2,7 +2,8 @@
 
 Here is described who is in charge of the change of stage for a Saas custo task:
 
-* **_New_ -> _Analysis_** : Functional consultant
+* **_New_ -> _Spec Review_** : Functional consultant
+* **_Spec Review_ -> _Analysis_** : Functional consultant
 * **_Analysis_ -> _Waiting for client go_** : Technical consultant
 * **_Waiting for client go_ -> _Planning_** : Functional consultant
 * **_Planning_ -> _Development_** : Technical consultant
