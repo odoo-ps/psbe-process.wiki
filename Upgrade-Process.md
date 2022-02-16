@@ -1,7 +1,7 @@
-## Doc Migration : Process
+## Doc Upgrade : Process
 
 ### Steps
-0. **Stop the developments**
+0. **Stop all development**
 
 1. **Follow-up by the functional**
     - Write a list of all existing features.
@@ -11,13 +11,13 @@
       (E.g.: Clean numerous heritages that make the understanding/maintenance too complicated by regrouping 5 inherited views in 1 (if business logic agrees))
     - At this stage, you should have a list of all REQUIRED features.
 
-2. **Ask for a migrated database** (at Standard Migration Team)
+2. **Ask for a upgraded database** (at Standard Upgrades Team)
     - Depending on the customizations and number of apps on your db, it may take:
-      - a few hours (the running of standard migration scripts has succeeded with no errors)
+      - a few hours (the running of standard upgrade scripts has succeeded with no errors)
       - a few weeks (errors have been thrown, your db is queued for manual review) 
     - Waiting for your upgraded db, go on with points 3 and 4.  
     - At some point, you will receive your UPGRADED DB.
-      Download the upgraded db from the migration request task:
+      Download the upgraded db from the upgrade request task:
  
       `wget "db link" --tries=0 --continue -O upgraded_db.zip`
 
@@ -38,7 +38,7 @@
             - Move the Server Action to the corresponding model.py file (create a new file if necessary).
             - Replace call to actions for model method.
             - Pay attention, some Server Actions could have been created to update every model record after a development and might not be required anymore.
-            - Migrate Server Actions not declared in the modules if referenced in views/code.
+            - Upgrade Server Actions not declared in the modules if referenced in views/code.
     4. Check **views**:
         - If views are declared in a single file, divide the file into separate files (one file for every model that it contains).
         - For inherited views, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
@@ -49,9 +49,9 @@
         - Don't forget to rename `x_` models/fields [Case Saas to Sh].
         - Check for bootstrap classes that changed in newer versions, you can find the most relevant [here](Bootstrap-cheatsheet). 
     6. Clean code as much as possible:
-        - Clean commented code (either migrate it or delete it).
-    7. Migrate every reference to `__export__` module xmlids, into the custom module in a `data.xml` file.
-    8. Replace references to *ids* to *xmlids*. Migrate every reference without xmlid or whose xmlid belongs to `__export__` module, into the custom module in a `data.xml` file.
+        - Clean commented code (either upgrade it or delete it).
+    7. Upgrade every reference to `__export__` module xmlids, into the custom module in a `data.xml` file.
+    8. Replace references to *ids* to *xmlids*. Upgrade every reference without xmlid or whose xmlid belongs to `__export__` module, into the custom module in a `data.xml` file.
     9. Install your module in an empty db:
         - If everything is working at first time, try again. Are you sure you changed your Odoo version?
         - Not enough? Install with all non-Python files commented.
@@ -68,19 +68,19 @@
         - Test usual flows according to the features' list (both developer and functional).
     12. Make sure your branch is green on Sh.
         - [Monkey patch](Monkey-patch#patch-classes) tests if needed.
-    13. Write tests so that future devs and migrations will be easier to check. (About 1-2 days).
+    13. Write tests so that future devs and upgrades will be easier to check. (About 1-2 days).
     14. At this stage, your branch should be GREEN and your code CLEAN. Everything is WORKING on an EMPTY DB. 
 
 4. **Install your modules on the upgraded database**
     1. Check the upgraded db you've received :
-        - It should be launchable without your modules. (If not, handle small fixes or ask Standard Migration Team)
-        - Is there new apps installed?  (Pay attention that extra apps means extra fees. If not necessary, contact Standard Migration Team for case-by-case solution)
+        - It should be launchable without your modules. (If not, handle small fixes or ask Standard Upgrade Team)
+        - Is there new apps installed?  (Pay attention that extra apps means extra fees. If not necessary, contact Standard Upgrade Team for case-by-case solution)
     2. Make a template of the upgraded db. (Will help you save time during numerous drop/create).
-    3. Migrate the data (More info in the [next point](#migrate-the-data)):
+    3. Upgrade the data (More info in the [next point](#upgrade-the-data)):
         - Rename records xmlid from `__export__` module.
         - Rename `x_` models/fields [Case Saas to Sh].
     4. Try to install and enjoy multiple fixes.
-        - Crash? Fix issues: Use migration scripts to fix data, remove deprecated records, ...
+        - Crash? Fix issues: Use `migrations` scripts to fix data, remove deprecated records, ...
         - Deactivate all custom views.
             (If 2 views from different modules depend on each other, it will crash during the update of the first one when building the global view (because second the module isn't updated yet))
     5. Test your modules and keep enjoying multiple fixes:
@@ -92,15 +92,15 @@
     7. [Upload the upgraded db on Sh](Upload-on-Sh).
     8. At this stage, everything is WORKING on the UPGRADED DB.
 
-<a id="migrate-the-data"></a>
+<a id="upgrade-the-data"></a>
 
-5. **Migrate the data**
+5. **Upgrade the data**
     - If you created new modules :
-        - Create an entry per module on the ir_module_module table and use the migrations folder with pre/post/end prefixed Python files.
+        - Create an entry per module on the ir_module_module table and use the `migrations` folder with pre/post/end prefixed Python files.
     - If you modified existing modules : 
-        - Use the migrations folder with pre/post/end prefixed Python files.
-    - Migrations folder. How to use it : 
-        - Add a folder "migrations" per module (when required).
+        - Use the `migrations` folder with pre/post/end prefixed Python files.
+    - `migrations` folder. How to use it : 
+        - Add a folder `migrations` per module (when required).
         - Add a folder per version of upgrade. (`14.0.1.2.0`for Odoo version `14.0` and Manifest version `1.2.0` (this last one needs to be incremented)). 
         - Make the version on the manifest higher than the current version.
         - Add Python files prefixed by :
@@ -124,11 +124,11 @@
     - At this stage, everything is FULLY TESTED.
 
 7. **Dress rehearsal**
-    - Make a list of all steps for the day of the final migration
-    - Test the whole migration process and track the time to communicate to the client the down time period.
+    - Make a list of all steps for the day of the final upgrade
+    - Test the whole upgrade process and track the time to communicate to the client the down time period.
     - Backup
     - Deactivate the crons of the old db (case changing of platform)
-    - Now, you're READY TO MIGRATE. 
+    - Now, you're READY TO UPGRADE. 
 
 8. **Stay available** 
     - As everything is online, new bugs will come (check Help project with filter on the subscription during 1 week post production). 
@@ -140,23 +140,23 @@
 
 - When making modules installable in an empty db:
     - Create one branch for each module.
-    - Tackle one module at a time (Migrate code, test, make it green on SH, ...).
+    - Tackle one module at a time (Upgrade code, test, make it green on SH, ...).
     - Create a PR for module, when installable in an empty db, so it's easier for the reviewer.
     - Make all modules installable in an empty db before moving to the upgraded db.
 - When making modules installable in the upgraded db, keep the same strategy:
     - Use one branch for each module.
-    - Tackle one module at a time (Migration scripts, test, ...)
+    - Tackle one module at a time (`migrations` scripts, test, ...)
     - Create a PR for module.
 - After everything is merged you can use a new branch for fixes, tags check (E.g.: FIXMEMIG to fix, CHANGEDMIG), feedback from customer, ...
 
 --------------------
 
 #### Good to know / Problems you may encounter
-- **Studio** customizations are handled by Standard Migration Team.
+- **Studio** customizations are handled by Standard Upgrades Team.
 - Case **v13** :
     - Records from account.invoice have been moved to account.move.
     - Fields with Many2one to account.invoice are now pointing out to account.move.   
-      (Handled by Standard Migration Team for integrity constraint respect).
+      (Handled by Standard Upgrades Team for integrity constraint respect).
 - **%refd** for record reference is interpreted even when commented. -> Temporarily remove the %.
 - **Big database** : 
     + is it because of Binary fields that are stored in the database instead of filestore? 
@@ -167,7 +167,7 @@
     + Create the external id associated with the record on the customer's db before the upgrade request.
     + Or recreate the record and remove the old one by script when the data is imported in db.
 - **Green branch** :
-    - Making your branch green will help you save time during the migration!
+    - Making your branch green will help you save time during the upgrade!
     - Keep in mind, errors are not shown all at once. If you don't fix the first, you won't know about the second one. 
 - **Download upgraded db** : 
     - `wget "URL" --tries=0 --continue -O DESTINATION_FILENAME.zip`
