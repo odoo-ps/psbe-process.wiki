@@ -41,7 +41,7 @@ In order to shorten the time required by the customer for his upgrade (and to li
 + Do you handle upgrades for client on their **own repository** or in Time and Materials ? 
    + No. The client has to be hosted by Odoo and pay maintenance fees.
 
-+ What about the upgrades for **sensitive data**? 
++ What about upgrades for **sensitive data**? 
    + If the customer doesn't want to send us his database for the upgrade, we can do upgrades on the customer's server (online). But, be careful, it's billed in Time and Materials and we cannot estimate the time required for the upgrade. 
 
 --------
@@ -49,14 +49,14 @@ In order to shorten the time required by the customer for his upgrade (and to li
 ### Upgrade for Techs
 
 + Follow-up with the functional
-+ Ask for a migrated database (if not done already)
++ Ask for a upgraded database (if not done already)
 + Install your modules on an empty database (locally then on Sh)
 + Install your modules on the upgraded database (locally then on Sh)
-+ Migrate the data
++ Write `migrations` scripts for the data
 + Tests
 
-More details on every steps on [wiki/Migration-Process](Migration-Process)
+More details on every step on [Upgrade Process](Migration-Process)
 
 ##### FAQ
 + Where should I check for **existing devs**? 
-  + In Ps Saas Customisation project, check all Done tasks with subscription same as client's one.
+  + In Ps SaaS Customisation project, check all Done tasks with subscription same as client's one.
