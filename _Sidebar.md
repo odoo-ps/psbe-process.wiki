@@ -23,7 +23,7 @@
 
 ###### Maintenance (CSC)
 
-[Upgrade Process](Upgrade-Process) <br/>
+[Upgrade Process](Migration-Process) <br/>
 [Maintenance Process](Maintenance-process) <br/>
 [Maintenance](Maintenance-team) <br/>
 
