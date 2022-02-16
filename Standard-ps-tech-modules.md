@@ -1,10 +1,10 @@
 Here is a list of modules that have been standardized. The goal is to recycle code so that we don't constantly reinvent the wheel. 
 
-**WARNING : If a module is set as 'installable' = False, it means it is not migrated to the version of the branch. Don't forget to take this into account if doing an estimation**
+**WARNING : If a module is set as 'installable' = False, it means it is not upgraded to the version of the branch. Don't forget to take this into account if doing an estimation**
 
 Come see me if you need to do such a thing as there is a process, especially for the maintenance costs. 
 
-Some modules are not migrated n v13, their manifest is set as 'installable' = False. In this case, the module will need to be migrated. You can find these modules on the psbe-internal repo: . Use branches 12 or 13 according to your needs.
+Some modules are not upgraded in v13, their manifest is set as 'installable' = False. In this case, the module will need to be upgraded. You can find these modules on the psbe-internal repo: . Use branches 12 or 13 according to your needs.
 
 * mass_mailing_improve : improves the speed of mass mailing by splitting email creation and sending. Also it uses 2 crons to send emails, one for odd ids, one for even ids.
 
@@ -63,7 +63,7 @@ https://github.com/odoo-ps/psbe-internal/tree/13.0/webshop_price_visibility
 https://github.com/odoo-ps/psbe-internal/tree/13.0/partner_firstname
 ***
 * Database Anonymization: This module allows you to keep your data confidential for a given database.
-This process is useful, if you want to use the migration process and protect
+This process is useful, if you want to use the upgrade process and protect
 your own or your customer’s confidential data
 
 https://github.com/odoo-ps/psbe-internal/tree/13.0/anonymization
