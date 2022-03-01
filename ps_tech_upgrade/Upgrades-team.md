@@ -2,7 +2,8 @@
 PDA
 
 ## Team
-PDA, CSC, MAU, NSC, DAG, AUP, ABT, MSC, BBR, KIJ
+Tech: PDA, CSC, MAU, NSC, AUP, ABT, MSC, BBR, KIJ, JWI, ISKO, PARO, HEPI, COSH, MAVE.
+Functional: TASC, VABO, TOLA.
 
 ## Resources
 - On custom modules upgrade workflow:
