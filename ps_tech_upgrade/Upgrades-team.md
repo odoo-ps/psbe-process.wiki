@@ -3,6 +3,7 @@ PDA
 
 ## Team
 Tech: PDA, CSC, MAU, NSC, AUP, ABT, MSC, BBR, KIJ, JWI, ISKO, PARO, HEPI, COSH, MAVE.
+
 Functional: TASC, VABO, TOLA.
 
 ## Resources
