@@ -58,8 +58,9 @@ We have created a page to help you getting started with your first development, 
 
 #### Make your life easier
 
-###### Chrome addons
-[Odoo Debug](https://chrome.google.com/webstore/detail/odoo-debug/hmdmhilocobgohohpdpolmibjklfgkbi?utm_source=chrome-ntp-icon) <br/>
+###### Browser addons
+[Odoo Debug](https://github.com/Droggol/OdooDebug) <br/>
+[Odoo Terminal](https://github.com/Tardo/OdooTerminal) <br/>
 [Odoo Runbot](https://chrome.google.com/webstore/detail/odoo-runbot/jllbemjkkabaohnjcnajhflahlkehmlf) 
 
 ###### VS Code addons
@@ -81,6 +82,15 @@ We have created a page to help you getting started with your first development, 
 [gitg](https://www.unix.com/man-page/debian/1/GITG/) <br/>
 [mailcatcher](https://mailcatcher.me/) <br/>
 [psql](http://www.skrenta.com/rt/man/psql.1.html)
+
+###### Odoo tools
+
+[PS-Tech tools](https://github.com/odoo-ps/psbe-ps-tech-tools) <br/>
+[CSV import library](https://github.com/tfrancoi/odoo_csv_import)  <br/>
+[A test generation module](https://github.com/odoo/ps-runbot-testing/tree/master)<br/>
+[Oscout](https://github.com/dutrieuc/oscout) <br/>
+[Manifestoo](https://github.com/sbidoul/manifestoo) <br/>
+
 
 #### Development
 
