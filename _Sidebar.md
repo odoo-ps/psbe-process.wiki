@@ -8,6 +8,7 @@
 [Find information while coding](Find-information) <br/>
 [Common practices](Development-common-practices) <br/>
 [Commit guidelines](Commits-message-guidelines) <br/>
+[Git workflow](https://github.com/odoo-ps/psbe-process/wiki/Git-workflow) <br/>
 [Tips and tricks](Tips-and-tricks) <br/>
 [Recurrent bugs](List-of-bugs) <br/>
 [Code review guidelines](Code-review-guidelines) <br/>
