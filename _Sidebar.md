@@ -24,13 +24,14 @@
 
 ###### Maintenance (CSC)
 
-[Upgrade Process](Upgrade-Process) <br/>
+[Maintenance team](Maintenance-team) <br/>
 [Maintenance Process](Maintenance-process) <br/>
-[Maintenance](Maintenance-team) <br/>
 
 ###### Upgrade (PDA)
 
-[Upgrade](Upgrades-team) <br/>
+[Upgrade team](Upgrades-team) <br/>
+[Upgrade Process](Upgrade-Process) <br/>
+[Update the data - Migration scripts](Update-the-data-migration-scripts) <br/>
 [Ran out of tasks?](Ran-out-of-tasks%3F-(Team-Upgrade-Maintenance)) <br/>
 [Project and ticket stages status](https://github.com/odoo-ps/psbe-process/wiki/Project-and-ticket-stages-status)<br/>
 
