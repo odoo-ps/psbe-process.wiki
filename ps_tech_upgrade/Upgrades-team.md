@@ -8,7 +8,7 @@ Functional: TASC, VABO, TOLA.
 
 ## Resources
 - On custom modules upgrade workflow:
-  **[ps-custom → Upgrade-Process](Migration-Process)**
+  **[ps-custom → Upgrade-Process](Upgrade-Process)**
 - On writing upgrade scripts and the structure of `migrations` folder:
   **[upgrade → How-To](https://github.com/odoo/upgrade/wiki/How-To)**  
   _(N.B. this page is from the upgrade team, that writes upgrades for standard modules, some advice might not apply)_
