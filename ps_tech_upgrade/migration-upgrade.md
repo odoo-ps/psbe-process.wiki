@@ -55,7 +55,7 @@ In order to shorten the time required by the customer for his upgrade (and to li
 + Write `migrations` scripts for the data
 + Tests
 
-More details on every step on [Upgrade Process](Migration-Process)
+More details on every step on [Upgrade Process](Upgrade-Process)
 
 ##### FAQ
 + Where should I check for **existing devs**? 
