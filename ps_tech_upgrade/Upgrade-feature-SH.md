@@ -31,12 +31,14 @@ On the production environment the process is similar but triggered in a differen
 - Go to the `Upgrade` tab in the production branch.
 - Select the version you want to upgrade the database.
 - Commit the upgraded code to the production branch. The commit triggers the process.
-- SH start the Upgrade process:
+- SH starts the Upgrade process consisting in 6 stages:
     - The database becomes unavailable.
-    - A backup is created with the latest data of the database.
-    - The backup dump is sent to the upgrade platform.
-    - Once the upgrade is finished, SH downloads the new dump.
-    - The upgraded database is restored and updated.
+    - **Dumping database**: A backup is created with the latest data of the database.
+    - **Uploading database dump**: The backup dump is sent to the upgrade platform.
+    - **Upgrade process**: Upgrade database to the intended version.
+    - **Downloading database**: SH downloads the upgraded dump from the upgrade platform.
+    - **Restoring dump**: The upgraded database is restored and updated.
+    - **Updating database**: The database is updated to the latest code.
 
 > **SUMMARY**:
 > - In the Upgrade tab, select the new version and click "Start upgrade".
