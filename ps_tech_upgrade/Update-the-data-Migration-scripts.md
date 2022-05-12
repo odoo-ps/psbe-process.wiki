@@ -77,11 +77,15 @@ The steps to create a specific script are:
   Inside that customer specific folder, it works as a normal standard migration script folder.
 - In the customer folder, create a folder for the module you want to create the script.
 - In the module folder, create a folder for the version where you want the upgrade specific script to run. <br/>
-  Note: Scripts in a folder version named '0.0.0' run every time the module is upgraded.
 - Inside the version folder, create the upgrade specific script (pre-post-end according to your need).
 
-Only the scripts on the `master` branch or the upgrade specific repo run when upgrading the customer's database.
+Special scripts:
+- Scripts in a folder version named `0.0.0` run every time the module is upgraded.
+- Scripts named `init-` run before everything else and are able to execute (only) SQL statements. You need to define 'prepare_migration' instead of 'migrate'. They are useful when standard upgrade scripts fail before any of scripts of the (standard) modules run.
 
+> **IMPORTANT**: Only the scripts on the `master` branch or the upgrade specific repo run when upgrading the customer's database.
+
+More information about specific scripts [here](https://github.com/odoo/upgrade/wiki/Debugging-an-Upgrade-Platform-request#how-can-i-write-a-specific-script)
 
 ### Fake Install a module
 
