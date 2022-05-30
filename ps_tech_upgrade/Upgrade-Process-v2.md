@@ -118,8 +118,9 @@
 
 1. Request a new upgraded database:
     - SAAS:
-        - Download the database from TODOWIKI
-        - Upload the database to the Upgrade platform
+        - Download the database from db/_odoo/support/dump.zip
+        - Request a new upgraded database on the [Upgrade platform](https://upgrade.odoo.com/)
+        - Once the upgrade is finished, download the upgraded database from the upgrade platform.
     - SH: 
         - If you have a staging branch for the upgraded version, you can use the [SH Upgrade Feature](Upgrade-feature-SH#staging) to request a new upgraded database.
         - Once the upgrade is finished, download the upgraded database from the upgrade platform.
@@ -195,13 +196,13 @@
 0. Let the customer know the upgrade process is about to begin. Remind them they should not use the database.
 
 1. Upgrade the Production database:
-    - SH: Use the [Upgrade Feature](Upgrade-feature-SH#production)
-    - SAAS: (Saas-upgrade#saas-to-saas-upgrade)
-    - SAAS to SH: (Saas-upgrade#saas-to-sh-upgrade)
+    - SH: Use the [Upgrade Feature](https://github.com/odoo-ps/psbe-process/wiki/Upgrade-feature-SH#production)
+    - SAAS: More info [here](https://github.com/odoo-ps/psbe-process/wiki/Saas-upgrade#saas-to-saas-upgrade)
+    - SAAS to SH: More info [here](https://github.com/odoo-ps/psbe-process/wiki/Saas-upgrade#saas-to-sh-upgrade)
 
 2. Connect to the upgraded database and check that everything looks okay and it's in the right version.
 
-3. Connect to the upgraded database support page (_\_odoo/support_) and make a "Ping!" to update the version of the database on Odoo.
+3. Connect to the upgraded database support page (*_odoo/support*) and make a "Ping!" to update the version of the database on Odoo.
 
 4. Let the customer know their database has been succesfully upgraded and they can use it again.
 
