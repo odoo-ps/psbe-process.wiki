@@ -215,9 +215,9 @@
 7. Let the help team know the upgrade is finished. Send a message to the [rd-support-fun](https://discord.com/channels/678381219515465750/687342604567969865) channel.
     - by e.g.: `Hello guys ! [CUSTOMER] is now upgraded in [VERSION NUMBER]. Their new tickets can be assigned to me. Subscription number: [SUBSCRIPTION]`
 
-8. Proactively check for new tickets/issues on the [Help](https://www.odoo.com/web#action=333&active_id=49&model=project.task) and [PSBE - Maintenance](https://www.odoo.com/web#action=333&active_id=1276&model=project.task) projects with filter on the subscription during 2 weeks post production.
+8. Ring the bell :bell: and enjoy the good work done! :tada:  
 
-9. Stay available for urgent fixes and enjoy the good work done.
+9. Stay available for urgent fixes: Proactively check for new tickets/issues on the [Help](https://www.odoo.com/web#action=333&active_id=49&model=project.task) and [PSBE - Maintenance](https://www.odoo.com/web#action=333&active_id=1276&model=project.task) projects with filter on the subscription during 2 weeks post production.
 
 
 ### Pull Requests
