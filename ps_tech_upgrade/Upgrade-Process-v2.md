@@ -17,7 +17,8 @@
     - Look for a branch with the version and name of the customer (there might be more than one branch for the same customer)
     - The code for the modules might also be in more than one branch (there could be one branch per module)
     - If the code is in more than one branch, keep the latest code of every particular module. **ADVISE**: Merge them into one unique branch for that customer in that version.
-    - If the branch is on **/odoo/ps-custom** move it to **/odoo-ps/psbe-custom**.
+    - For upgrades from SAAS to SAAS: If the branch is on **/odoo/ps-custom** move it to **/odoo-ps/psbe-custom**. Example on how to do it [here](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#transfert-branch-from-ps-cutom-to-new-repo).
+    - For upgrades from SAAS to SH: Follow [this steps](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#test-phase) to move the branch into a new repo and create the new SH project.
 - SH
     - The code should be on a repo in  https://github.com/odoo-ps
     - You can find it on the Odoo SH project page.
@@ -33,7 +34,7 @@
     - by e.g.: \<version>-\<upgrade>-\<trigram> or \<version>-\<upgrade>-\<module>-\<trigram>. Like: 15.0-upgrade-aup
   
    **Create a new branch to merge the code once it's ready** (For SH projects, this should be the expected branch to be on the staging environment)
-    - by e.g.: \<version>-\<staging> on SH or \<version>-\<customer> on SAAS customers. Like: 15.0-staging (SH) or 15.0-customer-name
+    - by e.g.: \<version>-\<staging> on SH or \<version>-\<customer> on SAAS customers. Like: 15.0-staging (SH) or 15.0-customer-name (SAAS)
 
 3. **Add [pre-commit](Development-common-practices#pre-commit)** to the project for the intended version and **Run it on all the files**.<br/>
    Check the warnings and fix them, check the code modified by pre-commit and commit it. You can [create a PR](#pull-requests) for the code to be reviewed.<br/>
@@ -54,7 +55,7 @@
         - Create a *model.py* file for every new model or standard model that has fields added.
         - Rename `x_` models by removing the `x_` prefix, and replacing `_` with `.` (except when model without `x_` already exists).
         - Rename fields by removing the `x_` prefix. (Except when field without `x_` already exists).
-        - If the models/fields are not in English, you can translate them (it's recommendable to leave a comment next to the model/field with its previous name, so you can find it easily in case there are references to it).
+        - If the models/fields are not in English, you can translate them (it's recommendable to leave a comment next to the model/field with its previous name, so you can find it easily in case there are references to it). This is NOT mandatory, it's just improvment for the developers, not for the customer. If it's likely to create more work than advantages, avoid it, or leave it for the end. (You might need to fix views, reports, templates, translations, actions, ...).
     2. Everything that uses models/fields should be adapted to use the new name. (E.g.: domains, views, filters, ...).
     3. Convert **Server Action** from XML to PY with comment (E.g.: #SA756 for server action 756):
         - Move the Server Action to the corresponding model.py file (create a new file if necessary).

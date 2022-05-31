@@ -26,7 +26,7 @@ Steps to use migrations scripts on your module:
 
 > **IMPORTANT**: Migration scripts only run when the module is being updated to the manifest version.
 > - If the module is already in that version, updating it won't run migration scripts.
-> - If the module is being installed, migration scripts won't run. To run migration scripts on a new module, the suggested way is to [Faking Install](#faking-install-a-module) the module.
+> - If the module is being installed, migration scripts won't run. To run migration scripts on a new module, the suggested way is to [Fake Install](#fake-install-a-module) the module.
 
 <br/>
 
@@ -78,6 +78,9 @@ The steps to create a specific script are:
 - In the customer folder, create a folder for the module you want to create the script.
 - In the module folder, create a folder for the version where you want the upgrade specific script to run. <br/>
 - Inside the version folder, create the upgrade specific script (pre-post-end according to your need).
+
+The structure is something like: `/scripts/<subscription_code>/<module>/<version>/<script>.py` <br/>
+For example: `/scripts/M0123456789/account/15.0.0.0/pre-10-fix-account.py`
 
 Special scripts:
 - Scripts in a folder version named `0.0.0` run every time the module is upgraded.

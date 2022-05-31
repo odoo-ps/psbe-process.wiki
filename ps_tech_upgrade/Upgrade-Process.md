@@ -1,177 +1,274 @@
-## Doc Upgrade : Process
+## Doc Upgrade Process (Technical)
 
-### Steps
-0. **Stop all development**
+0. [Find the code of the project](#find-the-code-of-the-project)
+1. [Make modules installable in an EMPTY DATABASE](#make-modules-installable-in-an-empty-database)
+2. [Make modules installable in the UPGRADED DATABASE](#make-modules-installable-in-the-upgraded-database)
+3. [Tests](#tests)
+4. [Dress Rehearsal](#dress-rehearsal)
+5. [Going to production](#going-to-production)
+6. [Pull requests](#pull-requests)
+7. [Good to know / Problems you may encounter](#good-to-know--problems-you-may-encounter)
 
-1. **Follow-up by the functional**
-    - Write a list of all existing features.
-    - Are these still needed by the customer? Challenge him.
-    - Are there features now available in standard?
-    - What can be improved or cleaned?
-      (E.g.: Clean numerous heritages that make the understanding/maintenance too complicated by regrouping 5 inherited views in 1 (if business logic agrees))
-    - At this stage, you should have a list of all REQUIRED features.
 
-2. **Ask for a upgraded database** (at Standard Upgrades Team)
-    - Depending on the customizations and number of apps on your db, it may take:
-      - a few hours (the running of standard upgrade scripts has succeeded with no errors)
-      - a few weeks (errors have been thrown, your db is queued for manual review) 
-    - Waiting for your upgraded db, go on with points 3 and 4.  
-    - At some point, you will receive your UPGRADED DB.
-      Download the upgraded db from the upgrade request task:
- 
-      `wget "db link" --tries=0 --continue -O upgraded_db.zip`
+### Find the code of the project
 
-3. **Install your modules on an empty database**
-    1. Make a template of your db with all required modules installed. (Will help you save time during numerous drop/create).
-        - by e.g.: createdb mydb_template -T db_template
-    2. Check `__manifest__`, dependencies and version:.
-        - Sometimes dependencies can be cleaned.
-        - Upgrade the version, the new convention for manifest version is: <em><b>ODOO_MAJOR.ODOO_MINOR.</b>MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. It has to look like this: <b>14.0.</b>1.0.0 where 14.0 describe the full odoo version and 1.0.0 describe the module version. 
-    3. Case moving from Saas to Sh :
-        1. Convert **fields** and **models** from XML to PY.
-            - Create a *model.py* file for every new model or standard model that has fields added.
-            - Rename `x_` models by removing the `x_` prefix, and replacing `_` with `.` (except when model without `x_` already exists).
-            - Rename fields by removing the `x_` prefix. (Except when field without `x_` already exists).
-            - If the models/fields are not in English, you can translate them (it's recommendable to leave a comment next to the model/field with its previous name, so you can find it easily in case there are references to it).
-        2. Everything that uses models/fields should be adapted to use the new name. (E.g.: domains, views, filters, ...).
-        3. Convert **Server Action** from XML to PY with comment (E.g.: #SA756 for server action 756):
-            - Move the Server Action to the corresponding model.py file (create a new file if necessary).
-            - Replace call to actions for model method.
-            - Pay attention, some Server Actions could have been created to update every model record after a development and might not be required anymore.
-            - Upgrade Server Actions not declared in the modules if referenced in views/code.
-    4. Check **views**:
-        - If views are declared in a single file, divide the file into separate files (one file for every model that it contains).
-        - For inherited views, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
-        - Don't forget to rename *x_* models/fields [Case Saas to Sh].
-    5. Check **reports** and **templates**:
-        - If reports/templates are declared in a single file, divide the file into separate files (one file for every model that it contains).
-        - For inherited reports/templates, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
-        - Don't forget to rename `x_` models/fields [Case Saas to Sh].
-        - Check for bootstrap classes that changed in newer versions, you can find the most relevant [here](Bootstrap-cheatsheet). 
-    6. Clean code as much as possible:
-        - Clean commented code (either upgrade it or delete it).
-    7. Upgrade every reference to `__export__` module xmlids, into the custom module in a `data.xml` file.
-    8. Replace references to *ids* to *xmlids*. Upgrade every reference without xmlid or whose xmlid belongs to `__export__` module, into the custom module in a `data.xml` file.
-    9. Install your module in an empty db:
-        - If everything is working at first time, try again. Are you sure you changed your Odoo version?
-        - Not enough? Install with all non-Python files commented.
-        - Crash? You can comment and add a tag for later review (E.g.: FIXMEMIG to fix, CHANGEDMIG).
-        - Don't forget to fix everything you postpone.
-    10. Regularly reinstall from an empty db if you encountered crashes. Some bugs may not show up again with just an update of the modules. 
-    11. Test your module:
-        - Test every custom view (E.g.: tree, form, calendar, ...): Check that fields and buttons appear where they have to (and if they have invisible, readonly or other conditions).
-        - Test every custom report, template: Check fields, bootstrap classes, styles, ...
-        - Test that you're able to create/read/edit/delete every custom model/field.
-        - Test computed fields.
-        - Test Server Actions (E.g.: on create, edit, buttons, ...).
-        - Tests crons, security (groups, records rules, access rights) and every other custom development present.
-        - Test usual flows according to the features' list (both developer and functional).
-    12. Make sure your branch is green on Sh.
-        - [Monkey patch](Monkey-patch#patch-classes) tests if needed.
-    13. Write tests so that future devs and upgrades will be easier to check. (About 1-2 days).
-    14. At this stage, your branch should be GREEN and your code CLEAN. Everything is WORKING on an EMPTY DB. 
+- SAAS
+    - The code should either be on [odoo-ps/psbe-custom](https://github.com/odoo-ps/psbe-custom) or [odoo/ps-custom](https://github.com/odoo/ps-custom)
+    - Look for a branch with the version and name of the customer (there might be more than one branch for the same customer)
+    - The code for the modules might also be in more than one branch (there could be one branch per module)
+    - If the code is in more than one branch, keep the latest code of every particular module. **ADVISE**: Merge them into one unique branch for that customer in that version.
+    - For upgrades from SAAS to SAAS: If the branch is on **/odoo/ps-custom** move it to **/odoo-ps/psbe-custom**. Example on how to do it [here](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#transfert-branch-from-ps-cutom-to-new-repo).
+    - For upgrades from SAAS to SH: Follow [this steps](https://github.com/odoo/ps-custom/wiki/Platform-change-:-from-SaaS-to-Sh#test-phase) to move the branch into a new repo and create the new SH project.
+- SH
+    - The code should be on a repo in  https://github.com/odoo-ps
+    - You can find it on the Odoo SH project page.
+    - For projects moved from SAAS to SH without migrating their modules, some/all of the code could still be on [odoo-ps/psbe-custom](https://github.com/odoo-ps/psbe-custom) or [odoo/ps-custom](https://github.com/odoo/ps-custom)
 
-4. **Install your modules on the upgraded database**
-    1. Check the upgraded db you've received :
-        - It should be launchable without your modules. (If not, handle small fixes or ask Standard Upgrade Team)
-        - Is there new apps installed?  (Pay attention that extra apps means extra fees. If not necessary, contact Standard Upgrade Team for case-by-case solution)
-    2. Make a template of the upgraded db. (Will help you save time during numerous drop/create).
-    3. Upgrade the data (More info in the [next point](#upgrade-the-data)):
-        - Rename records xmlid from `__export__` module.
-        - Rename `x_` models/fields [Case Saas to Sh].
-    4. Try to install and enjoy multiple fixes.
-        - Crash? Fix issues: Use `migrations` scripts to fix data, remove deprecated records, ...
-        - Deactivate all custom views.
-            (If 2 views from different modules depend on each other, it will crash during the update of the first one when building the global view (because second the module isn't updated yet))
-    5. Test your modules and keep enjoying multiple fixes:
-        - If required, compare the behavior with the original db.
-    6. Check if there are studio_customizations (active and inactive) (E.g.: in views,reports, ...):
-        - You can always wait for the customer's feedback when testing to fix them. But if there are just a few and it is an easy fix, it is recommended to do it earlier in the process.
-        - Check if the active ones are working fine.
-        - If there are inactive studio customizations, try to activate and fix them (only if active in the original db).
-    7. [Upload the upgraded db on Sh](Upload-on-Sh).
-    8. At this stage, everything is WORKING on the UPGRADED DB.
 
-<a id="upgrade-the-data"></a>
+### Make modules installable in an EMPTY DATABASE
 
-5. **Upgrade the data**
-    - If you created new modules :
-        - Create an entry per module on the ir_module_module table and use the `migrations` folder with pre/post/end prefixed Python files.
-    - If you modified existing modules : 
-        - Use the `migrations` folder with pre/post/end prefixed Python files.
-    - `migrations` folder. How to use it : 
-        - Add a folder `migrations` per module (when required).
-        - Add a folder per version of upgrade. (`14.0.1.2.0`for Odoo version `14.0` and Manifest version `1.2.0` (this last one needs to be incremented)). 
-        - Make the version on the manifest higher than the current version.
-        - Add Python files prefixed by :
-            - pre for execution BEFORE the upgrade of the module.
-            - post for execution AFTER the upgrade of the module.
-            - end for execution AT THE END of the upgrade of all the modules.
-        - After that Python files will be executed by alphabetical order. (E.g.: pre-account-move-10.py, pre-account-move-20.py, post-partner.py, end-sale.py).
-        - [Clean sample page](Migration-clean-sample-page).
-        - [Doc for RD scripts](https://github.com/odoo/upgrade/wiki/How-To).
-    - Case deleting fields : 
-      - Remove fields in the table but also in the views, domains, filters, mails, ...
-    - Case Computed/Related stored fields : 
-      - For performance concerns, update them in SQL.
-    - At this stage, everything is WORKING WITH all the DATA fixed.
+1. **Make a template** of your db with all required modules installed. (Will help you save time during numerous drop/create).
+    - by e.g.: createdb mydb_template -T db_template
 
-6. **Tests** 
-    - For client testing purpose, ask for an upgraded db with up-to-date data. 
-    - Merge the filestore coming from the upgrade with the old principal one (auto merged performed on Sh).
-    - Make as many tests as possible in collaboration with the functional and the customer. 
-    - Don't forget the mail.template, translations, daily flows, website, ...
-    - At this stage, everything is FULLY TESTED.
+2. **Create a new branch to work in** (Could be one branch per module to upgrade)
+    - by e.g.: \<version>-\<upgrade>-\<trigram> or \<version>-\<upgrade>-\<module>-\<trigram>. Like: 15.0-upgrade-aup
+  
+   **Create a new branch to merge the code once it's ready** (For SH projects, this should be the expected branch to be on the staging environment)
+    - by e.g.: \<version>-\<staging> on SH or \<version>-\<customer> on SAAS customers. Like: 15.0-staging (SH) or 15.0-customer-name (SAAS)
 
-7. **Dress rehearsal**
-    - Make a list of all steps for the day of the final upgrade
-    - Test the whole upgrade process and track the time to communicate to the client the down time period.
-    - Backup
-    - Deactivate the crons of the old db (case changing of platform)
-    - Now, you're READY TO UPGRADE. 
+3. **Add [pre-commit](Development-common-practices#pre-commit)** to the project for the intended version and **Run it on all the files**.<br/>
+   Check the warnings and fix them, check the code modified by pre-commit and commit it. You can [create a PR](#pull-requests) for the code to be reviewed.<br/>
+   For _\_\_manifest___ tips, check the following point.
 
-8. **Stay available** 
-    - As everything is online, new bugs will come (check Help project with filter on the subscription during 1 week post production). 
-    - Stay available for urgent fixes and enjoy the good work done. 
+4. Check `__manifest__` file:.
+    - Upgrade the version, the new convention for manifest version is: <em><b>ODOO_MAJOR.ODOO_MINOR.</b>MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>.<br/>
+        For example: <b>15.0.</b>1.0.0 where 15.0 describe the full odoo version and 1.0.0 describe the module version. 
+    - Sometimes dependencies can be cleaned.
+    - Replace _description_ with _summary_.
+    - If not present add:
+        - `"author": "Odoo PS"`
+        - `"license": "OEEL-1"`
+        - `"website": "https://www.odoo.com"`
 
---------------------
+5. Case moving from Saas to Sh:
+    1. Convert **fields** and **models** from XML to PY.
+        - Create a *model.py* file for every new model or standard model that has fields added.
+        - Rename `x_` models by removing the `x_` prefix, and replacing `_` with `.` (except when model without `x_` already exists).
+        - Rename fields by removing the `x_` prefix. (Except when field without `x_` already exists).
+        - If the models/fields are not in English, you can translate them (it's recommendable to leave a comment next to the model/field with its previous name, so you can find it easily in case there are references to it). This is NOT mandatory, it's just improvment for the developers, not for the customer. If it's likely to create more work than advantages, avoid it, or leave it for the end. (You might need to fix views, reports, templates, translations, actions, ...).
+    2. Everything that uses models/fields should be adapted to use the new name. (E.g.: domains, views, filters, ...).
+    3. Convert **Server Action** from XML to PY with comment (E.g.: #SA756 for server action 756):
+        - Move the Server Action to the corresponding model.py file (create a new file if necessary).
+        - Replace call to actions for model method.
+        - Pay attention, some Server Actions could have been created to update every model record after a development and might not be required anymore.
+        - Upgrade Server Actions not declared in the modules if referenced in views/code.
 
-### Recommendations
+6. Check **views**:
+    - If views are declared in a single file, divide the file into separate files (one file for every model that it contains).
+    - For inherited views, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
+    - Don't forget to rename *x_* models/fields [Case Saas to Sh].
 
-- When making modules installable in an empty db:
-    - Create one branch for each module.
-    - Tackle one module at a time (Upgrade code, test, make it green on SH, ...).
-    - Create a PR for module, when installable in an empty db, so it's easier for the reviewer.
-    - Make all modules installable in an empty db before moving to the upgraded db.
-- When making modules installable in the upgraded db, keep the same strategy:
-    - Use one branch for each module.
-    - Tackle one module at a time (`migrations` scripts, test, ...)
-    - Create a PR for module.
-- After everything is merged you can use a new branch for fixes, tags check (E.g.: FIXMEMIG to fix, CHANGEDMIG), feedback from customer, ...
+7. Check **reports** and **templates**:
+    - If reports/templates are declared in a single file, divide the file into separate files (one file for every model that it contains).
+    - For inherited reports/templates, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
+    - Don't forget to rename `x_` models/fields [Case Saas to Sh].
+    - Check for bootstrap classes that changed in newer versions, you can find the most relevant [here](Bootstrap-cheatsheet).
+    - Reformat reports/templates into `\<template>` tags if they're declared in `\<record model="ir.ui.view">`.
+    - If reports/templates are in the `views` folder, move them to a `reports` folder.
+
+8. Clean code as much as possible:
+    - Clean commented code (either upgrade it or delete it).
+    - Examples on what to check on the [Code review guidelines](Code-review-guidelines) (files, models, fields, tests).
+
+9. Upgrade every reference to `__export__` module *xmlids*, into the custom module in a `data.xml` file.<br/>
+   Replace references of *ids* to *xmlids*. Upgrade every reference without xmlid or whose xmlid belongs to `__export__` module, into the custom module in a `data.xml` file.
+
+11. Install your module in an empty db:
+    - If everything is working at first time, try again. Are you sure you changed your Odoo version?
+    - Not enough? Install with all non-Python files commented.
+    - Crash? You can comment and add a tag for later review (E.g.: FIXMEUPG, CHANGEDUPG, TODOUPG).
+    - Don't forget to fix everything you postpone.
+
+12. Regularly reinstall from an empty db if you encountered crashes. Some bugs may not show up again with just an update of the modules. 
+
+13. Test your module:
+    - Test every custom view (E.g.: tree, form, calendar, ...): Check that fields and buttons appear where they have to (and if they have invisible, readonly or other conditions).
+    - Test every custom report, template: Check fields, bootstrap classes, styles, ...
+    - Test that you're able to create/read/edit/delete every custom model/field.
+    - Test computed fields.
+    - Test Server Actions (E.g.: on create, edit, buttons, ...).
+    - Tests crons, security (groups, records rules, access rights) and every other custom development present.
+    - Test usual flows according to the feature's list (both developer and functional).
+
+14. Make sure your branch is green on Sh.
+    - Ideally, fix standard tests if needed.
+    - As last resource, you can [Monkey patch](Monkey-patch#patch-classes) standard tests.
+
+15. Write tests so that future devs and upgrades will be easier to check. (About 1-2 days).
+
+16. At this stage, your branch should be GREEN and your code CLEAN. Everything is WORKING on an EMPTY DB.
+
+> **Recommendations**
+> - If the modules are big, create one branch to work on each of them.
+> - Tackle one module at a time (Upgrade code, test, make it green on SH, ...).
+> - Create a [PR](#pull-requests) for each module when installable in an empty db, so it's easier for the reviewer.
+> - Make all modules installable in an empty db before moving to the upgraded db.
+
+
+### Make modules installable in the UPGRADED DATABASE
+
+1. Request a new upgraded database:
+    - SAAS:
+        - Download the database from db/_odoo/support/dump.zip
+        - Request a new upgraded database on the [Upgrade platform](https://upgrade.odoo.com/)
+        - Once the upgrade is finished, download the upgraded database from the upgrade platform.
+    - SH: 
+        - If you have a staging branch for the upgraded version, you can use the [SH Upgrade Feature](Upgrade-feature-SH#staging) to request a new upgraded database.
+        - Once the upgrade is finished, download the upgraded database from the upgrade platform.
+
+2. Check the upgraded database you got:
+    - Are there new apps installed?  (Pay attention that extra apps means extra fees. If not necessary, contact Standard Upgrade Team for case-by-case solution)
+
+3. Make a template of the upgraded db. (Will help you save time during numerous drop/create).
+    - On a terminal run:
+        ```sh
+        createdb <name_templae_db>;
+        psql <name_templae_db> < <path_to_upgraded_db_dumpl.sql>;
+        ```
+    - Neutralize the local database with the [Neutralization scripts](https://github.com/odoo/ps-custom/wiki/Neutralization-script).
+    - You can also run some cleaning scripts so it's easier to login on the database:
+        ```sql
+        UPDATE res_users SET login = 'superadmin' WHERE id = 1;
+        UPDATE res_users SET login = 'admin', active = True WHERE id = 2;
+        UPDATE res_users SET password = 'admin';
+        DELETE FROM fetchmail_server;
+        ```
+
+4. Update the data (More info [here](Update-the-data-migration-scripts)):
+    - Rename records xmlid from `__export__` module.
+    - Rename `x_` models/fields [Case Saas to Sh].
+    - Activate custom views that could have been archived during the upgrade.
+
+5. Try to upgrade the custom modules on the upgraded database and enjoy multiple fixes.
+    - Crash? Fix issues: Use `migrations` scripts to fix data, remove deprecated records, ...
+    - Deactivate all custom views.
+
+6. Test your modules and keep enjoying multiple fixes:
+    - Re-test views, reports, actions, flows. 
+    - If required, compare the behavior with the original db.
+
+7. Check if there are `studio_customizations` (active and inactive) (E.g.: in views, reports, fields, ...):
+    - You can always wait for the customer's feedback when testing to fix them. But if there are just a few and it is an easy fix, it is recommended to do it earlier in the process.
+    - Check if the active ones are working fine.
+    - If there are inactive studio customizations, try to activate and fix them (only if active in the original db).
+
+8. At this stage, everything is WORKING on the UPGRADED DB.
+
+> **Recommendations**
+>
+> Keep the same strategy when making modules installable on an empty db:
+> - Use one branch per module.
+> - Tackle one module at a time (`migrations` scripts, test, ...).
+> - Create a PR for module.
+>
+> After everything is merged you can create new branches for fixes, tags check (E.g.: FIXMEMIG to fix, CHANGEDMIG), feedback from customer, ...
+
+
+### Tests
+
+- For client testing purpose, ask for an upgraded db with up-to-date data. 
+- Make as many tests as possible in collaboration with the functional and the customer. 
+- Don't forget the mail.template, translations, daily flows, website, ...
+- At this stage, everything is FULLY TESTED.
+
+
+### Dress rehearsal
+
+- A few days before going to production (2-3 days) request a new upgraded db to make sure everything is still working properly. Send it to the customer to test too.
+- Make a list of all steps for the day of the final upgrade.
+- Test the whole upgrade process and track the time to communicate to the client the down time period.
+- Now, you're READY TO UPGRADE.
+
+
+### Going to Production
+
+0. Let the customer know the upgrade process is about to begin. Remind them they should not use the database.
+
+1. Upgrade the Production database:
+    - SH: Use the [Upgrade Feature](https://github.com/odoo-ps/psbe-process/wiki/Upgrade-feature-SH#production)
+    - SAAS: More info [here](https://github.com/odoo-ps/psbe-process/wiki/Saas-upgrade#saas-to-saas-upgrade)
+    - SAAS to SH: More info [here](https://github.com/odoo-ps/psbe-process/wiki/Saas-upgrade#saas-to-sh-upgrade)
+
+2. Connect to the upgraded database and check that everything looks okay and it's in the right version.
+
+3. Connect to the upgraded database support page (*_odoo/support*) and make a "Ping!" to update the version of the database on Odoo.
+
+4. Let the customer know their database has been succesfully upgraded and they can use it again.
+
+5. Set the upgrade to "Done". All the subtasks should be closed (Done or Cancelled).
+
+6. Let the maintenance team know the upgrade is finished. Send a message to the [Maintenance](https://discord.com/channels/687964858888617995/844688102727090206) channel. Don't forget to tag the team.
+    - by e.g.: `Hello @Team: Maintenance, [CUSTOMER] is now upgraded to [VERSION NUMBER] 🥳 Their maintenance tickets can be assigned to me`
+
+7. Let the help team know the upgrade is finished. Send a message to the [rd-support-fun](https://discord.com/channels/678381219515465750/687342604567969865) channel.
+    - by e.g.: `Hello guys ! [CUSTOMER] is now upgraded in [VERSION NUMBER]. Their new tickets can be assigned to me. Subscription number: [SUBSCRIPTION]`
+
+8. Proactively check for new tickets/issues on the [Help](https://www.odoo.com/web#action=333&active_id=49&model=project.task) and [PSBE - Maintenance](https://www.odoo.com/web#action=333&active_id=1276&model=project.task) projects with filter on the subscription during 2 weeks post production.
+
+9. Stay available for urgent fixes and enjoy the good work done.
+
+
+### Pull Requests
+
+> All the code pushed to the production branch of the customer should have been reviewed at some point.
+
+For us, the best moment to do so is before the customer begins the tests on that code.<br/>
+That means, that the code has to be reviewed when attempting to merge into staging.
+
+For that we create [Pull Requests (PR)](https://docs.github.com/es/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) on GitHub.
+
+To create a Pull Request, once the code is ready and on a Development branch:
+1. On the repo, select the option `Pull requests`.
+2. Click "New pull request".
+3. Select the base branch (branch you'd like to merge your changes into) and the branch that contains your commits. GitHub will show the difference between them (both commits and files).
+4. If everything is okay and there are not conflicts, click on "Create pull request".
+5. Write a title for the PR and fill the template in the description with:
+    - Summary of the changes
+    - Link to the task
+    - Checkboxes
+    - All the information you consider useful for the reviewer to know before checking the code.
+6. Assign the PR to [PSBE-upgrade-reviewer](https://github.com/orgs/odoo-ps/teams/psbe-upgrade-reviewer)
+7. A reviewer / team of reviewers will check the code and approve it or suggest changes / improvements on it.
+8. If necessary, fix the code according to the reviewer suggestions.
+9. Once the PR is approved, you will be able to merge the changes.<br/>
+    Take into account that there are different kind of merges:
+    - Create merge commit
+    - Squash and merge (recommended)
+    - Rebase and merge
+
+> **Recommendations**
+> - Don't wait to have all the modules tested and ready to merge in staging to create the Pull Request.
+> - Smaller PRs keep the reviewers happier. And take less time for you to get feedback.
+> - You can create partial PRs (one per module, only python files, only views, only templates, ...).
+> - You can create an intermediate branch not in the staging environment, merge the changes there in small batches with PRs and then merge that branch into staging when everything is ready. If all the code was already reviewed, you won't need a new PR for the staging branch.
+
 
 --------------------
 
 #### Good to know / Problems you may encounter
-- **Studio** customizations are handled by Standard Upgrades Team.
-- Case **v13** :
+- Case upgrade from **v12** to a newer version:
     - Records from account.invoice have been moved to account.move.
     - Fields with Many2one to account.invoice are now pointing out to account.move.   
       (Handled by Standard Upgrades Team for integrity constraint respect).
 - **%refd** for record reference is interpreted even when commented. -> Temporarily remove the %.
-- **Big database** : 
-    + is it because of Binary fields that are stored in the database instead of filestore? 
+- **Big database**: 
+    - is it because of Binary fields that are stored in the database instead of filestore? 
       (see project Chou) 
-- **ids in code** :
-    + Always use external id. If the data has to be moved from one table to another, the ids will change, not the external id.
-    + Create the record you need so that you can use it even on an empty db.
-    + Create the external id associated with the record on the customer's db before the upgrade request.
-    + Or recreate the record and remove the old one by script when the data is imported in db.
-- **Green branch** :
+- **ids in code**:
+    - Always use external id. If the data has to be moved from one table to another, the ids will change, not the external id.
+    - Create the record you need so that you can use it even on an empty db.
+    - Create the external id associated with the record on the customer's db before the upgrade request.
+    - Or recreate the record and remove the old one by script when the data is imported in db.
+- **Green branch**:
     - Making your branch green will help you save time during the upgrade!
-    - Keep in mind, errors are not shown all at once. If you don't fix the first, you won't know about the second one. 
-- **Download upgraded db** : 
-    - `wget "URL" --tries=0 --continue -O DESTINATION_FILENAME.zip`
-- Fields and **External id** :
-  - Fields with an external id will be deleted during the upgrade of modules (as they are supposed to be in a module)
-  - Create the external id in the db before asking for the upgrade (it will prevent you from having duplicates if you create it in your code) 
-- Adapt the `requirements.txt` file for missing modules.
+    - Keep in mind, errors are not shown all at once. If you don't fix the first, you won't know about the second one.

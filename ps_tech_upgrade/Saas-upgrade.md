@@ -1,7 +1,7 @@
 ## SAAS Upgrades
 
-0. [SAAS to SAAS Upgrade](#saas-to-saas-upgrade)
-1. [SAAS to SH Upgrade](#saas-to-sh-upgrade)
+[SAAS to SAAS Upgrade](#saas-to-saas-upgrade)
+[SAAS to SH Upgrade](#saas-to-sh-upgrade)
 
 ### SAAS to SAAS Upgrade
 
@@ -28,6 +28,7 @@
 
 #### Download the database dump
 
+0. Connect to the database and deactivate the crons. (Remember which ones were active in case it wasn't all of them).
 1. Go to db/_odoo/support 
 2. Download dump: db/_odoo/support/dump.zip
 3. Note the **Email limit**. You'll need it later.
@@ -62,3 +63,4 @@
 4. Check that the correct database is linked to the subscription.
 5. Set up the Email limit on the support page (same as it was in the SAAS database).
 6. Connect to the DB and check everything is fine.
+7. Enable the crons previously deactivated.
