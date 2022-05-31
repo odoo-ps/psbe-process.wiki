@@ -47,7 +47,8 @@
 
 1. Go to the SH project.
 2. Change project name if needed.
-3. Import the **old** database dump through the interface into the production branch.
+3. Import the **old** database dump through the interface into the production branch. <br/>
+    The main reason for this is to preserve the filestore as the Upgrade platform removes it for the upgrade request.
 4. Import the **upgraded** database dump through the interface into the production branch.
 
 #### Set up the domain (if needed)

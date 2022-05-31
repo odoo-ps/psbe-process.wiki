@@ -15,7 +15,9 @@ The way to work on with the Upgrade feature on the staging environment is:
     - **Uploading database**: The latest database's daily backup is sent to the Upgrade Service platform for processing.
     - **Upgrade process**: The upgrade is processed on the Upgrade Service platform.
     - **Downloading database**: The upgraded database is transferred back to the Odoo.sh platform.
-    - **Waiting user commit...**: In this stage, the upgraded database is restored and updated upon each commit made to the branch to provide an easier development iteration flow for custom migration scripts.
+    - **Waiting user commit...**: In this stage, the upgraded database is restored and updated upon each commit made to the branch to provide an easier development iteration flow for custom migration scripts. <br/>
+        > Once this stage is reached, nothing happens right after (there's no notification or build triggered) <br/>
+        > **You have to commit** something to the branch for the new build to get created.
 - To stop using the feature on the branch, click on the `Exit Upgrade mode`.
 
 > **IMPORTANT**:
