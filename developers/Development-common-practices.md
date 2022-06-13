@@ -1,6 +1,6 @@
 # Development common practices
 
-Here are listed the most important development practices. For a complete list of guidelines, you can look [here](https://www.odoo.com/documentation/14.0/reference/guidelines.html). If you follow them, you will most probably have a lot less to fix after your review and the reviewer will save precious time.
+Here are listed the most important development practices. For a complete list of guidelines, you can look [here](https://www.odoo.com/documentation/15.0/reference/guidelines.html). If you follow them, you will most probably have a lot less to fix after your review and the reviewer will save precious time.
 
 ## EOF
 
@@ -40,7 +40,7 @@ The modules should be named following a precise format, they should start with t
 
 ## Module version
 
-The version of the module is located in the <em>__manifest\__.py</em> file and should follow this precise format: <em>ODOO_MAJOR.ODOO_MINOR.MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. It has to look like this: 14.0.1.0.0 where 14.0 describe the full odoo version and 1.0.0 describe the module version.
+The version of the module is located in the <em>__manifest\__.py</em> file and should follow this precise format: <em>ODOO_MAJOR.ODOO_MINOR.MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. It has to look like this: 15.0.1.0.0 where 15.0 describe the full odoo version and 1.0.0 describe the module version.
 
 ## For rec in self
 
@@ -74,7 +74,7 @@ python3 -m pip install copier
 cd THE_PROJECT
 
 # copy config files to the repo
-copier -f --vcs-ref=14.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
+copier -f --vcs-ref=15.0-pre-commit-config copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
 git add --force .gitignore .eslintrc.yml .flake8 .isort.cfg .pre-commit-config.yaml .prettierrc.yml .pylintrc .pylintrc-mandatory
 MSG=":heart_eyes: add pre-commit configs\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
 git commit -m "$(echo -e $MSG)" --no-verify
@@ -94,4 +94,4 @@ MSG=":rainbow: pre-commit cleaning\n\nsee https://github.com/odoo-ps/psbe-proces
 git commit -a -m "$(echo -e $MSG)" --no-verify 
 ```
 
-Note. Example above is for v14. Check [here](https://github.com/odoo-ps/psbe-ps-tech-tools) for other supported versions.
+Note. Example above is for v15. Check [here](https://github.com/odoo-ps/psbe-ps-tech-tools) for other supported versions.
