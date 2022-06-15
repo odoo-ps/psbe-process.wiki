@@ -211,8 +211,8 @@
 
 0. Let the customer know the upgrade process is about to begin. Remind them they should not use the database.
 
-1. For SH projects, the production branch MUST be named **main**. <br/>
-    If the the production branch's name is not main, it must be renamed the day of te upgrade to ensure minimun downtime for the customer. <br/>
+1. For SH projects, the production branch MUST be named **main** (Special exception for branches called *master*). <br/>
+    If the the production branch's name is not main or master, it must be renamed the day of the upgrade to ensure minimun downtime for the customer. <br/>
     Follow the steps on [this wiki](https://github.com/odoo-ps/psbe-process/wiki/Rename-production-branch-SH) to rename a production branch.
 
 1. Upgrade the Production database:
