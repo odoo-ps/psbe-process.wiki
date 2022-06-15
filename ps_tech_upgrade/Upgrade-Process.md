@@ -1,4 +1,4 @@
-## Doc Upgrade Process (Technical)
+## Upgrade Process (Technical)
 
 0. [Find the code of the project](#find-the-code-of-the-project)
 1. [Make modules installable in an EMPTY DATABASE](#make-modules-installable-in-an-empty-database)
@@ -24,6 +24,12 @@
     - You can find it on the Odoo SH project page.
     - For projects moved from SAAS to SH without migrating their modules, some/all of the code could still be on [odoo-ps/psbe-custom](https://github.com/odoo-ps/psbe-custom) or [odoo/ps-custom](https://github.com/odoo/ps-custom)
 
+> **Recommendations**
+> 
+> For SH projects, clean the repo branches as much as possible.
+>   - Remove already merged dev branches.
+>   - Make staging branches ISO prod when nocessary.
+
 
 ### Make modules installable in an EMPTY DATABASE
 
@@ -36,12 +42,12 @@
    **Create a new branch to merge the code once it's ready** (For SH projects, this should be the expected branch to be on the staging environment)
     - by e.g.: \<version>-\<staging> on SH or \<version>-\<customer> on SAAS customers. Like: 15.0-staging (SH) or 15.0-customer-name (SAAS)
 
-3. **Add [pre-commit](Development-common-practices#pre-commit)** to the project for the intended version and **Run it on all the files**.<br/>
-   Check the warnings and fix them, check the code modified by pre-commit and commit it. You can [create a PR](#pull-requests) for the code to be reviewed.<br/>
+3. **Add [pre-commit](Development-common-practices#pre-commit)** to the project for the intended version and **Run it on all the files**. <br/>
+   Check the warnings and fix them, check the code modified by pre-commit and commit it. You can [create a PR](#pull-requests) for the code to be reviewed. <br/>
    For _\_\_manifest___ tips, check the following point.
 
 4. Check `__manifest__` file:.
-    - Upgrade the version, the new convention for manifest version is: <em><b>ODOO_MAJOR.ODOO_MINOR.</b>MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>.<br/>
+    - Upgrade the version, the new convention for manifest version is: <em><b>ODOO_MAJOR.ODOO_MINOR.</b>MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. <br/>
         For example: <b>15.0.</b>1.0.0 where 15.0 describe the full odoo version and 1.0.0 describe the module version. 
     - Sometimes dependencies can be cleaned.
     - Replace _description_ with _summary_.
@@ -80,18 +86,18 @@
     - Clean commented code (either upgrade it or delete it).
     - Examples on what to check on the [Code review guidelines](Code-review-guidelines) (files, models, fields, tests).
 
-9. Upgrade every reference to `__export__` module *xmlids*, into the custom module in a `data.xml` file.<br/>
+9. Upgrade every reference to `__export__` module *xmlids*, into the custom module in a `data.xml` file. <br/>
    Replace references of *ids* to *xmlids*. Upgrade every reference without xmlid or whose xmlid belongs to `__export__` module, into the custom module in a `data.xml` file.
 
-11. Install your module in an empty db:
+10. Install your module in an empty db:
     - If everything is working at first time, try again. Are you sure you changed your Odoo version?
     - Not enough? Install with all non-Python files commented.
-    - Crash? You can comment and add a tag for later review (E.g.: FIXMEUPG, CHANGEDUPG, TODOUPG).
+    - Crash? You can comment and add a tag for later review (E.g.: TODO-UPG, FIXME-UPG).
     - Don't forget to fix everything you postpone.
 
-12. Regularly reinstall from an empty db if you encountered crashes. Some bugs may not show up again with just an update of the modules. 
+11. Regularly reinstall from an empty db if you encountered crashes. Some bugs may not show up again with just an update of the modules. 
 
-13. Test your module:
+12. Test your module:
     - Test every custom view (E.g.: tree, form, calendar, ...): Check that fields and buttons appear where they have to (and if they have invisible, readonly or other conditions).
     - Test every custom report, template: Check fields, bootstrap classes, styles, ...
     - Test that you're able to create/read/edit/delete every custom model/field.
@@ -100,13 +106,13 @@
     - Tests crons, security (groups, records rules, access rights) and every other custom development present.
     - Test usual flows according to the feature's list (both developer and functional).
 
-14. Make sure your branch is green on Sh.
+13. Make sure your branch is green on Sh.
     - Ideally, fix standard tests if needed.
     - As last resource, you can [Monkey patch](Monkey-patch#patch-classes) standard tests.
 
-15. Write tests so that future devs and upgrades will be easier to check. (About 1-2 days).
+14. Write tests so that future devs and upgrades will be easier to check. (About 1-2 days).
 
-16. At this stage, your branch should be GREEN and your code CLEAN. Everything is WORKING on an EMPTY DB.
+15. At this stage, your branch should be GREEN and your code CLEAN. Everything is WORKING on an EMPTY DB.
 
 > **Recommendations**
 > - If the modules are big, create one branch to work on each of them.
@@ -149,20 +155,25 @@
     - Rename `x_` models/fields [Case Saas to Sh].
     - Activate custom views that could have been archived during the upgrade.
 
-5. Try to upgrade the custom modules on the upgraded database and enjoy multiple fixes.
+5. Case moving from Saas to Sh:
+    - Set the custom modules as NOT imported. <br/>
+        On SAAS, custom modules are imported. When we transfer the project to SH, those modules have to be set as not imported so the CLOC (Tool used to count the custom lines of code on a database) takes them into account to invoice the customer for their developments. <br/>
+        To do so add a migration script to set the modules as not imported. You can use the *set_not_imported_modules* function on [Custom-util](https://github.com/odoo-ps/custom-util/blob/master/migrations/custom_util/custom_util.py) to do so.
+
+6. Try to upgrade the custom modules on the upgraded database and enjoy multiple fixes.
     - Crash? Fix issues: Use `migrations` scripts to fix data, remove deprecated records, ...
     - Deactivate all custom views.
 
-6. Test your modules and keep enjoying multiple fixes:
+7. Test your modules and keep enjoying multiple fixes:
     - Re-test views, reports, actions, flows. 
     - If required, compare the behavior with the original db.
 
-7. Check if there are `studio_customizations` (active and inactive) (E.g.: in views, reports, fields, ...):
+8. Check if there are `studio_customizations` (active and inactive) (E.g.: in views, reports, fields, ...):
     - You can always wait for the customer's feedback when testing to fix them. But if there are just a few and it is an easy fix, it is recommended to do it earlier in the process.
     - Check if the active ones are working fine.
     - If there are inactive studio customizations, try to activate and fix them (only if active in the original db).
 
-8. At this stage, everything is WORKING on the UPGRADED DB.
+9. At this stage, everything is WORKING on the UPGRADED DB.
 
 > **Recommendations**
 >
@@ -185,16 +196,24 @@
 ### Dress rehearsal
 
 - A few days before going to production (2-3 days) request a new upgraded db to make sure everything is still working properly. Send it to the customer to test too.
-- Make a list of all steps for the day of the final upgrade.
+- Make a list of all steps for the day of the final upgrade - Read the wikis for going to prod in case you have any  question about it.
 - Test the whole upgrade process and track the time to communicate to the client the down time period.
-- Backup.
-- Deactivate the crons of the old db [Case Saas to Sh].
+- Check the Lines of Code of the upgraded database:
+    - Connect to the Shell of the staging branch and run `odoo-bin cloc`.
+    - Compare the LOC with the current production database, module by module and the total.
+    - If there's a difference >= 100 LOC (more or less), analyse where it comes from (pre-commit, clean code, migrated fields, views, ...).
+    - Inform the sales about the potential upsell (or downsell) coming. <br/>
+        Provide as much information as possible (ideally, more detailed the more difference there is, mainly for upsells).
 - Now, you're READY TO UPGRADE.
 
 
 ### Going to Production
 
 0. Let the customer know the upgrade process is about to begin. Remind them they should not use the database.
+
+1. For SH projects, the production branch MUST be named **main**. <br/>
+    If the the production branch's name is not main, it must be renamed the day of te upgrade to ensure minimun downtime for the customer. <br/>
+    Follow the steps on [this wiki](https://github.com/odoo-ps/psbe-process/wiki/Rename-production-branch-SH) to rename a production branch.
 
 1. Upgrade the Production database:
     - SH: Use the [Upgrade Feature](https://github.com/odoo-ps/psbe-process/wiki/Upgrade-feature-SH#production)
@@ -219,12 +238,21 @@
 
 9. Stay available for urgent fixes: Proactively check for new tickets/issues on the [Help](https://www.odoo.com/web#action=333&active_id=49&model=project.task) and [PSBE - Maintenance](https://www.odoo.com/web#action=333&active_id=1276&model=project.task) projects with filter on the subscription during 2 weeks post production.
 
+10. After the upgrade, set the upgraded staging branch ISO prod. You can use:
+    ```sh
+    git checkout main
+    git pull
+    git checkout <staging-branch>
+    git reset --hard origin/main
+    git push --force
+    ```
+
 
 ### Pull Requests
 
 > All the code pushed to the production branch of the customer should have been reviewed at some point.
 
-For us, the best moment to do so is before the customer begins the tests on that code.<br/>
+For us, the best moment to do so is before the customer begins the tests on that code. <br/>
 That means, that the code has to be reviewed when attempting to merge into staging.
 
 For that we create [Pull Requests (PR)](https://docs.github.com/es/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) on GitHub.
@@ -242,11 +270,12 @@ To create a Pull Request, once the code is ready and on a Development branch:
 6. Assign the PR to [PSBE-upgrade-reviewer](https://github.com/orgs/odoo-ps/teams/psbe-upgrade-reviewer)
 7. A reviewer / team of reviewers will check the code and approve it or suggest changes / improvements on it.
 8. If necessary, fix the code according to the reviewer suggestions.
-9. Once the PR is approved, you will be able to merge the changes.<br/>
+9. Once the PR is approved, you will be able to merge the changes. <br/>
     Take into account that there are different kind of merges:
     - Create merge commit
     - Squash and merge (recommended)
     - Rebase and merge
+10. Once the development branch is merged, delete it from the repository.
 
 > **Recommendations**
 > - Don't wait to have all the modules tested and ready to merge in staging to create the Pull Request.
