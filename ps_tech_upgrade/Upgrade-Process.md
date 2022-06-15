@@ -4,10 +4,11 @@
 1. [Make modules installable in an EMPTY DATABASE](#make-modules-installable-in-an-empty-database)
 2. [Make modules installable in the UPGRADED DATABASE](#make-modules-installable-in-the-upgraded-database)
 3. [Tests](#tests)
-4. [Dress Rehearsal](#dress-rehearsal)
-5. [Going to production](#going-to-production)
-6. [Pull requests](#pull-requests)
-7. [Good to know / Problems you may encounter](#good-to-know--problems-you-may-encounter)
+4. [Custom Upgrade Issues](#custom-upgrade-issues)
+5. [Dress Rehearsal](#dress-rehearsal)
+6. [Going to production](#going-to-production)
+7. [Pull requests](#pull-requests)
+8. [Good to know / Problems you may encounter](#good-to-know--problems-you-may-encounter)
 
 
 ### Find the code of the project
@@ -79,7 +80,7 @@
     - For inherited reports/templates, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
     - Don't forget to rename `x_` models/fields [Case Saas to Sh].
     - Check for bootstrap classes that changed in newer versions, you can find the most relevant [here](Bootstrap-cheatsheet).
-    - Reformat reports/templates into `\<template>` tags if they're declared in `\<record model="ir.ui.view">`.
+    - Reformat reports/templates into `<template>` tags if they're declared in `<record model="ir.ui.view">`.
     - If reports/templates are in the `views` folder, move them to a `reports` folder.
 
 8. Clean code as much as possible:
@@ -193,6 +194,25 @@
 - At this stage, everything is FULLY TESTED.
 
 
+### Custom Upgrade Issues
+
+When the reviewer or the customer find a ticket on the upgraded database, they will create a ticket.
+This ticket is created in [PSBE Custom Upgrades Issues](https://www.odoo.com/web#action=333&active_id=4157&model=project.task) project and the upgrade task is set as its parent. <br/>
+There should be one ticket per issue found in the database.
+
+For each Custom Upgrades ticket you are assigned to:
+- Create a new branch from the upgrade staging branch. <br/>
+    Suggested name for the branch: \<version>-\<task-id>-\<trigram> or \<version>-\<task-id>-\<small-issue-detail>. By e.g.: 15.0-123456-aup or 15.0-123456-account-report
+- Once the issue is fixed: commit, push and create a PR to the upgrade staging branch. <br/>
+    Remember the Commit guidelines: **[UPG][TASK_ID] module_involved: brief description**
+- Once the PR is approved, squash and merge the commit/s.
+- Remove the development branch merged.
+- Test the fix on the upgraded database.
+- Let the reviewer/functional know the fix is ready to be tested. Send the new database link if necessary.
+
+Remember to move the ticket to the corresponding stage when needed (Functional - Technical - Cust. Feedback - Done)
+
+
 ### Dress rehearsal
 
 - A few days before going to production (2-3 days) request a new upgraded db to make sure everything is still working properly. Send it to the customer to test too.
@@ -224,9 +244,11 @@
 
 3. Connect to the upgraded database support page (*_odoo/support*) and make a "Ping!" to update the version of the database on Odoo.
 
-4. Let the customer know their database has been succesfully upgraded and they can use it again.
+4. If the project has a reviewer assigned, let the reviewer know the upgrade is ready so they can take a look and inform the customer. <br/>
+    If there's no reviewer, let the customer know their database has been succesfully upgraded and they can use it again.
 
-5. Set the upgrade to "Done". All the subtasks should be closed (Done or Cancelled).
+5. If there's no reviewer, set the upgrade to "Done". All the subtasks should be closed (Done or Cancelled).  <br/>
+    Otherwise, this step should be done by the reviewer.
 
 6. Let the maintenance team know the upgrade is finished. Send a message to the [Maintenance](https://discord.com/channels/687964858888617995/844688102727090206) channel. Don't forget to tag the team.
     - by e.g.: `Hello @Team: Maintenance, [CUSTOMER] is now upgraded to [VERSION NUMBER] 🥳 Their maintenance tickets can be assigned to me`
