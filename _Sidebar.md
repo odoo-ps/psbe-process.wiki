@@ -30,7 +30,8 @@
 ###### Upgrade (PDA)
 
 [Upgrade team](Upgrades-team) <br/>
-[Upgrade Process](Upgrade-Process) <br/>
+[Upgrade Process (Technical)](Upgrade-Process) <br/>
+[Upgrade Process (Functional)](Upgrade-Process-Functional) <br/>
 [Update the data - Migration scripts](Update-the-data-migration-scripts) <br/>
 [Upgrade feature SH](Upgrade-feature-SH) <br/>
 [Rename prod branch SH](Rename-production-branch-SH) <br/>
