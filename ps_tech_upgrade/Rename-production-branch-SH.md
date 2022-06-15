@@ -1,6 +1,6 @@
 ## Rename production branch SH
 
-The production brnahces on SH MUST be named **main**.
+The production branches on SH MUST be named **main**.
 
 Steps to rename a prduction branch (read all the wiki before starting):
 
