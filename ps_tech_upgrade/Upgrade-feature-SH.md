@@ -33,9 +33,12 @@ On the production environment the process is similar but triggered in a differen
 - Go to the `Upgrade` tab in the production branch.
 - Select the version you want to upgrade the database.
 - Commit the upgraded code to the production branch. The commit triggers the process. <br/>
-    To make the commit, create a PR from the staging into the main branch:
-    - PR name: [UPG][\<upgrade-ticket-ID>] \<customer-name or customer-module> : Upgrate to \<version>. Like: [UPG][1234567] fominaya: Upgrade to v15.
-    - Squash and merge the PR.
+    To make the commit:
+    - Create a PR from the staging into the main branch.
+    - Check that everything looks fine.
+    - Rebase and merge the PR. 
+
+    This way, the history of the commits done is preserved and you can track down changes in the code to their respective commits (which should include the ticket id with additional details about the issue/change). 
 - SH starts the Upgrade process consisting in 6 stages:
     - **Dumping database**: A backup is created with the latest data of the database. The database becomes unavailable, it remains in maintenance mode until the process is complete.
     - **Uploading database dump**: The backup dump is sent to the upgrade platform.
@@ -49,3 +52,4 @@ On the production environment the process is similar but triggered in a differen
 > - Commit the upgraded code.
 > - Wait for SH and the upgrade platform to do everything.
 > - Take a look at the upgraded database and let the customer know.
+
