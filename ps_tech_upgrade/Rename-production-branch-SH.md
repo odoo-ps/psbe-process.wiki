@@ -24,8 +24,11 @@ Steps to rename a prduction branch (read all the wiki before starting):
 
 7. Restore the last backup created from production into the new **main** branch.
 
-8. Once the restore is completed, move the staging branches back to the Staging environment.
+8. Once the restore is completed, move the custom domains from the old production branch into the new **main** production branch and remove them from the old branch.
 
-9. Once the build of the staging environments is finished, restore the backup of those branches for which you created one.
+9. Move the staging branches back to the Staging environment.
 
-10. Everything is ready and the new production branch is called **main**.
+10. Once the build of the staging environments is finished, restore the backup of those branches for which you created one.
+
+11. Everything is ready and the new production branch is called **main**. <br/>
+    You can remove the old production branch. (Advice: leave it for a few days/weeks in case any issue comes up and a configuration needs to be restored).
