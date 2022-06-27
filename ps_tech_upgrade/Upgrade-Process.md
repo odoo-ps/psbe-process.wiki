@@ -79,7 +79,7 @@
     - If reports/templates are declared in a single file, divide the file into separate files (one file for every model that it contains).
     - For inherited reports/templates, check if its references to standard still exist: inherit_id, xpaths, buttons, fields, etc.
     - Don't forget to rename `x_` models/fields [Case Saas to Sh].
-    - Check for bootstrap classes that changed in newer versions, you can find the most relevant [here](Bootstrap-cheatsheet).
+    - Check for bootstrap classes that changed in newer versions, you can find the most relevant in the [Bootstrap cheatsheet](Bootstrap-cheatsheet) wiki.
     - Reformat reports/templates into `<template>` tags if they're declared in `<record model="ir.ui.view">`.
     - If reports/templates are in the `views` folder, move them to a `reports` folder.
 
@@ -151,7 +151,7 @@
         DELETE FROM fetchmail_server;
         ```
 
-4. Update the data (More info [here](Update-the-data-migration-scripts)):
+4. Update the data (More info in the [Update the data - Migration scripts](Update-the-data-migration-scripts) wiki):
     - Rename records xmlid from `__export__` module.
     - Rename `x_` models/fields [Case Saas to Sh].
     - Activate custom views that could have been archived during the upgrade.
@@ -175,6 +175,14 @@
     - If there are inactive studio customizations, try to activate and fix them (only if active in the original db).
 
 9. At this stage, everything is WORKING on the UPGRADED DB.
+
+10. Prepare a test database for the reviewer/customer:
+    - SH: <br/>
+        - The use of the [SH Upgrade Feature](Upgrade-feature-SH#staging) will provide a testing database when the commit with last fixes is pushed. <br/>
+        - If the project has a reviewer assigned, let the reviewer know the test database is ready so they can test it and ensure there are no blocking issues before delivering the database to the customer. <br/>
+            The reviewer can also create [Custom Upgrade Tickets](#custom-upgrade-issues) with the issues they find the database for you to fix.<br/>
+            The reviewer is responsible to let the customer know the database is ready to be tested.<br/>
+        - If there's no reviewer, let the customer know their database is ready to test. Check step 10 on the [Upgrade Process: Functional](Upgrade-Process-Functional#upgrade-request---sh) wiki.
 
 > **Recommendations**
 >
@@ -233,12 +241,12 @@ Remember to move the ticket to the corresponding stage when needed (Functional -
 
 1. For SH projects, the production branch MUST be named **main** (Special exception for branches called *master*). <br/>
     If the the production branch's name is not main or master, it must be renamed the day of the upgrade to ensure minimun downtime for the customer. <br/>
-    Follow the steps on [this wiki](https://github.com/odoo-ps/psbe-process/wiki/Rename-production-branch-SH) to rename a production branch.
+    Follow the steps on  the [Rename production branch](Rename-production-branch-SH) wiki.
 
 1. Upgrade the Production database:
-    - SH: Use the [Upgrade Feature](https://github.com/odoo-ps/psbe-process/wiki/Upgrade-feature-SH#production)
-    - SAAS: More info [here](https://github.com/odoo-ps/psbe-process/wiki/Saas-upgrade#saas-to-saas-upgrade)
-    - SAAS to SH: More info [here](https://github.com/odoo-ps/psbe-process/wiki/Saas-upgrade#saas-to-sh-upgrade)
+    - SH: Use the [Upgrade Feature](Upgrade-feature-SH#production).
+    - SAAS: More info in the [Saas to Saas upgrade](Saas-upgrade#saas-to-saas-upgrade) wiki.
+    - SAAS to SH: More info in the [Saas to SH upgrade](Saas-upgrade#saas-to-sh-upgrade) wiki.
 
 2. Connect to the upgraded database and check that everything looks okay and it's in the right version.
 
