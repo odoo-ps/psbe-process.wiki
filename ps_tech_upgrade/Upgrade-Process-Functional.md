@@ -13,7 +13,7 @@
     - All modules covered by Maintenance
     - All modules still needed: Info to get from the client
     - Github: Follow the instructions for SH [here](Upgrade-Process#find-the-code-of-the-project)
-    - Sh: In incognito mode ⇒ To de Database URL, add **/_odoo/support** ⇒ Project Page ⇒ Impersonate someone ⇒ Settings ⇒ Add yourself and Set as Admin ⇒ Copy & Paste SH URL ⇒ Log-out
+    - Sh: In incognito mode ⇒ To the Database URL, add **/_odoo/support** ⇒ Project Page ⇒ Impersonate someone ⇒ Settings ⇒ Add yourself and Set as Admin ⇒ Copy & Paste SH URL ⇒ Log-out
     - Dedicated BA (if available) Customer Form ⇒ Task (smart button) ⇒ Group by Project ⇒ List view ⇒ Quickstart ⇒ Look for the Assignee ⇒ Business Analyst
     - Upgrade request status: From the [Upgrade platform](https://upgrade.odoo.com/web#action=150&model=upgrade.request) ⇒ Search for Contract number ⇒ Status
     - Link: Paste link of the upgrade from above
