@@ -6,11 +6,11 @@ EHM
 EHM, NIL, IPB, SUA, NRY
 
 ## Rotation
-* Mon: 
+* Mon: NRY
 * Tue: NIL
-* Wed: EHM
+* Wed: SUA
 * Thu: IPB
-* Fri: SUA
+* Fri: EHM
 
 EHM : Backup
 
