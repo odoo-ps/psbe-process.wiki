@@ -182,7 +182,7 @@
         - If the project has a reviewer assigned, let the reviewer know the test database is ready so they can test it and ensure there are no blocking issues before delivering the database to the customer. <br/>
             The reviewer can also create [Custom Upgrade Tickets](#custom-upgrade-issues) with the issues they find the database for you to fix.<br/>
             The reviewer is responsible to let the customer know the database is ready to be tested.<br/>
-        - If there's no reviewer, let the customer know their database is ready to test. Check step 10 on the [Upgrade Process: Functional](Upgrade-Process-Functional#upgrade-request---sh) wiki.
+        - If there's no reviewer, let the customer know their database is ready to test. Check step 6 on the [Upgrade Process: Functional](Upgrade-Process-Functional#step-2-and-3-technician-assigned-and-internal-testing) wiki.
 
 > **Recommendations**
 >
