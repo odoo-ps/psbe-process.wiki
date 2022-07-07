@@ -80,13 +80,14 @@ The steps to create a specific script are:
 - Inside the version folder, create the upgrade specific script (pre-post-end according to your need).
 
 The structure is something like: `/scripts/<subscription_code>/<module>/<version>/<script>.py` <br/>
-For example: `/scripts/M0123456789/account/15.0.0.0/pre-10-fix-account.py`
+For example: `/scripts/M0123456789/account/15.0.0.0/pre--10-fix-account.py`
+NOTE: Use `pre--` and `post-~|end-~` prefixes to sequence correctly with the generic scripts.
 
 Special scripts:
 - Scripts in a folder version named `0.0.0` run every time the module is upgraded.
 - Scripts named `init-` run before everything else and are able to execute (only) SQL statements. You need to define 'prepare_migration' instead of 'migrate'. They are useful when standard upgrade scripts fail before any of scripts of the (standard) modules run.
 
-> **IMPORTANT**: Only the scripts on the `master` branch or the upgrade specific repo run when upgrading the customer's database.
+> **IMPORTANT**: Only the scripts on the `master` branch of the upgrade specific repo run when upgrading the customer's database.
 
 More information about specific scripts [here](https://github.com/odoo/upgrade/wiki/Debugging-an-Upgrade-Platform-request#how-can-i-write-a-specific-script)
 
