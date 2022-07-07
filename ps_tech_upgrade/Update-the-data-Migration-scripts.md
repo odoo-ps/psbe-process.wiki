@@ -80,7 +80,7 @@ The steps to create a specific script are:
 - Inside the version folder, create the upgrade specific script (pre-post-end according to your need).
 
 The structure is something like: `/scripts/<subscription_code>/<module>/<version>/<script>.py` <br/>
-For example: `/scripts/M0123456789/account/15.0.0.0/pre--10-fix-account.py`
+For example: `/scripts/M0123456789/account/15.0.0.0/pre--10-fix-account.py` <br/>
 NOTE: Use `pre--` and `post-~|end-~` prefixes to sequence correctly with the generic scripts.
 
 Special scripts:
