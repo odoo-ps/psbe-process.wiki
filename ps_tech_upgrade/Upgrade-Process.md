@@ -204,7 +204,7 @@
 
 ### Custom Upgrade Issues
 
-When the reviewer or the customer find a ticket on the upgraded database, they will create a ticket.
+When the reviewer or the customer find a problem on the upgraded database, they will create a ticket.
 This ticket is created in [PSBE Custom Upgrades Issues](https://www.odoo.com/web#action=333&active_id=4157&model=project.task) project and the upgrade task is set as its parent. <br/>
 There should be one ticket per issue found in the database.
 
