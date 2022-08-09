@@ -93,7 +93,7 @@ More information about specific scripts [here](https://github.com/odoo/upgrade/w
 
 ### Fake Install a module
 
-To fake install a module, execute the following SQL query on the database:
+To fake install a module, create an [Upgrade Specific script](#upgrade-specific-scripts) to execute the following SQL query on the database:
 
 ```sql
 INSERT INTO ir_module_module(name, latest_version, state)
@@ -102,3 +102,6 @@ VALUES ('your_module_name', 'module_version', 'to upgrade')
 
 The module_version has to be lower than the manifest version, for migration scripts to run.
 For example, if the manifest version is *15.0.1.0.0*, the latest_version on the insert query could be *15.0.0.0.1*.
+
+The Upgrade Specific script is recommended to be run on the `base` module at the end of the upgrade.
+For example, if you're dealing with an upgrade to v15, create an `end` script on a directory structure like `/<subscription_code>/base/15.0.1.3/<end-script>.py` 
