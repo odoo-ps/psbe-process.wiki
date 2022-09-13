@@ -1,7 +1,7 @@
 ### From Saas to Odoo.sh
 Only the platform change.
 
-**/ ! \ We can only migrate a MAJOR version to Odoo.sh ( 14.0, 15.0, 16.0, ... ) not the minor one 15.1, 15.2 .. **
+**/ ! \ We can only migrate a MAJOR version to Odoo.sh ( 14.0, 15.0, 16.0, ... ) not the minor one 15.1, 15.2 ..**
 
 Also valid if it's a database creation from scratch.
 
