@@ -34,9 +34,8 @@
 2. Download dump: db/_odoo/support/dump.zip
 3. Note the **Email limit**. You'll need it later.
 4. Go back to accounts.odoo.com
-5. Rename the saas db
-    * OPTIONAL if the transfer might take time and you need to lock the db
-6. Ask SAAS team to lock db (Maybe better to warn them before)
+5. Rename the saas db (in order to be able to use that name on Sh)
+6. Remove the contract (to lock the db)
 
 #### Request the upgraded database
 
