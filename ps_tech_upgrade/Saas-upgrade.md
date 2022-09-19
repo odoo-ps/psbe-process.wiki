@@ -59,9 +59,8 @@
 1. Open the settings of the production branch.
 2. Add the custom domain previously deleted.
 
-#### Unlink SAAS db and link SH db to the contract
+#### Link SH db to the contract
 
-1. Go into https://www.odoo.com
 3. Go to the new Odoo.sh  production *_odoo/support* page and trigger a "Ping!" to automatically link the db with the subscription.
 4. Check that the correct database is linked to the subscription.
 5. Set up the Email limit on the support page (same as it was in the SAAS database).
