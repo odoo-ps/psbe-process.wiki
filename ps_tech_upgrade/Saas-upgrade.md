@@ -36,6 +36,8 @@
 4. Go back to accounts.odoo.com
 5. Rename the saas db (in order to be able to use that name on Sh)
 6. Remove the contract (to lock the db)
+    1. Go into https://www.odoo.com
+    2. Look for the SAAS database in _Subscriptions/Databases/Databases_ and put the field Contract to False.
 
 #### Request the upgraded database
 
