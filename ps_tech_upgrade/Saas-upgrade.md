@@ -29,12 +29,13 @@
 #### Download the database dump
 
 0. Connect to the database and deactivate the crons. (Remember which ones were active in case it wasn't all of them).
+    * OPTIONAL if downloading the db takes time
 1. Go to db/_odoo/support 
 2. Download dump: db/_odoo/support/dump.zip
 3. Note the **Email limit**. You'll need it later.
 4. Go back to accounts.odoo.com
 5. Rename the saas db
-    * OPTIONNAL if the transfer might take time and you need to lock the db
+    * OPTIONAL if the transfer might take time and you need to lock the db
 6. Ask SAAS team to lock db (Maybe better to warn them before)
 
 #### Request the upgraded database
