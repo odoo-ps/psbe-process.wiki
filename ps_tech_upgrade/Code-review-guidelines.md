@@ -75,3 +75,35 @@ Things to check when you start reviewing PRs... and to pay attention to when cod
 - Migration files
     - Use of xml_id when possible.
     - Use of SQL scripts for Updates/Deletes when possible, instead of python code.
+
+- Performance
+    - Avoid calling CRUD methods in loops: for `create` collect values in vals_list and make a simple call. For `unlink`, create a recorset and make a single call, for `search`, make a general search and in the for filter by id, for `write` create a recordset when possible.
+
+      **Instead of**
+      ```py
+      for element in list:
+          self.env["res.partner"].create({"name": element})
+      ```
+
+      **Prefer**
+
+      ```py
+      vals_dict = []
+      for element in list:
+          vals_dict.append({"name": element})
+      self.env["res.partner"].create(vals_dict)
+      ```
+
+      **Instead of**
+      ```py
+      for element in list:
+          order = self.env["sale.order"].search([("name", "=", element), ("state", "=", "draft")])
+      ```
+
+      **Prefer**
+
+      ```py
+      all_orders = self.env["sale.order"].search([("state", "=", "draft")])
+      for element in list:
+          order = all_orders.filtered(lambda o: o.name == element)
+      ```
