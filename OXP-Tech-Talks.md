@@ -27,3 +27,18 @@ This page lists all the talks from the OXP that we feel can help developers.
 * [Towards idiomatic Python with types for the Odoo ORM](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/towards-idiomatic-python-with-types-for-the-odoo-orm-4744): Another way of using python 
 
 * [Patterns and antipatterns in Odoo module development](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/patterns-and-antipatterns-in-odoo-module-development-4728): This talks shows learn how to structure business models to avoid performance and security issues, ease extensibility, and avoid being flagged as a noob by code reviewers.
+
+## **2021**
+
+* [How to Develop Your Own In-App-Purchase Service in Odoo](https://www.odoo.com/fr_FR/event/odoo-experience-2021-2847/track/how-to-develop-your-own-in-app-purchase-service-in-odoo-4249): This talks shows how to implement your IAP system
+
+* [Supporting 5000 concurrent users in Odoo](https://www.odoo.com/fr_FR/event/odoo-experience-2021-2847/track/supporting-5000-concurrent-users-in-odoo-4183): This is about performance improvement
+
+* [Deploying & Scaling your Odoo Server](https://www.odoo.com/fr_FR/event/odoo-experience-2021-2847/track/deploying-scaling-your-odoo-server-4415): Talk about sysadmin for Odoo
+
+* [Améliorer l'expérience client avec la signature électronique](https://www.odoo.com/fr_FR/event/odoo-experience-2021-2847/track/ameliorer-l-experience-client-avec-la-signature-electronique-4147): This talks shows how to add signature requests in documents
+
+* [How to Efficiently Create Modern REST APIs With FastAPI and Odoo](https://www.odoo.com/fr_FR/event/odoo-experience-2021-2847/track/how-to-efficiently-create-modern-rest-apis-with-fastapi-and-odoo-4222): shows how to rapidly create beautiful, well-documented, and fast REST APIs, using the FastAPI library and the Odoo backend API
+
+## **2022**
+* []()
