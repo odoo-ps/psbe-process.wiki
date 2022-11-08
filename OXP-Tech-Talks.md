@@ -20,4 +20,10 @@ This page lists all the talks from the OXP that we feel can help developers.
 
 * [Odoo Upgrade - How to handle Customisations Business Developer](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/odoo-upgrade-how-to-handle-customisations-4874): This talks is not really technical but shws the process to do an upgrade
 
-* [Speed up your website with the new fragment cache (t-cache)](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/speed-up-your-website-with-the-new-fragment-cache-t-cache-4870): This talks focuses on Odoo 16 new functionality that allows to cache part or all of a website page for fasterr rendering
+* [Speed up your website with the new fragment cache (t-cache)](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/speed-up-your-website-with-the-new-fragment-cache-t-cache-4870): This talks focuses on Odoo 16 new functionality that allows to cache part or all of a website page for faster rendering
+
+* [How to manage customers' sensitive data and keep them anonymized through the use of a blockchain?](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/how-to-manage-customers-sensitive-data-and-keep-them-anonymized-through-the-use-of-a-blockchain-4789): This talk shows how to use blockchain technology to secure and anonymize data.
+
+* [Towards idiomatic Python with types for the Odoo ORM](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/towards-idiomatic-python-with-types-for-the-odoo-orm-4744): Another way of using python 
+
+* [Patterns and antipatterns in Odoo module development](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/patterns-and-antipatterns-in-odoo-module-development-4728): This talks shows learn how to structure business models to avoid performance and security issues, ease extensibility, and avoid being flagged as a noob by code reviewers.
