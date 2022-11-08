@@ -19,7 +19,7 @@ er's video but it's interesting to go over the basics once in a while.
 
 * [Building custom apps using React or Vue](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/building-custom-apps-using-react-or-vue-4748): This talks shows how to use React and Vue to create apps that look better than native Odoo
 
-* [Odoo Upgrade - How to handle Customisations Business Developer](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/odoo-upgrade-how-to-handle-customisations-4874): This talks is not really technical but shws the process to do an upgrade
+* [Odoo Upgrade - How to handle Customisations Business Developer](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/odoo-upgrade-how-to-handle-customisations-4874): This talks is not really technical but shows the process to do an upgrade
 
 * [Speed up your website with the new fragment cache (t-cache)](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/speed-up-your-website-with-the-new-fragment-cache-t-cache-4870): This talks focuses on Odoo 16 new functionality that allows to cache part or all of a website page for faster rendering
 
