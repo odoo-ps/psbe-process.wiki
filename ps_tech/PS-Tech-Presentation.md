@@ -99,7 +99,8 @@ We have created a page to help you getting started with your first development, 
 [Commits guidelines](Commits-message-guidelines) <br/>
 [Tips and tricks](Tips-and-tricks) <br/>
 [Recurrent bugs](List-of-bugs) <br/>
-[Move from Saas to SH](Move-from-SaaS-to-SH)
+[Move from Saas to SH](Move-from-SaaS-to-SH) <br/>
+[OXP Tech Talks](oxp-tech-talks)
 
 #### General
 
