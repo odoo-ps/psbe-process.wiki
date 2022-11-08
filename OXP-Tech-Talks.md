@@ -40,5 +40,27 @@ This page lists all the talks from the OXP that we feel can help developers.
 
 * [How to Efficiently Create Modern REST APIs With FastAPI and Odoo](https://www.odoo.com/fr_FR/event/odoo-experience-2021-2847/track/how-to-efficiently-create-modern-rest-apis-with-fastapi-and-odoo-4222): shows how to rapidly create beautiful, well-documented, and fast REST APIs, using the FastAPI library and the Odoo backend API
 
-## **2022**
-* []()
+## **2020**
+
+* [Why Browser Debugger is a Developer's Best Friend](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/why-browser-debugger-is-a-developer-s-best-friend-3850): This one is paramount for the developer, don't miss it!!
+
+* [Owl: The New Odoo UI Framework](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/owl-the-new-odoo-ui-framework-3845): Presenatation of the new JS framework
+
+* [Developing New Widgets for Your Views in Owl](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/developing-new-widgets-for-your-views-in-owl-3863): This talk shows how to develop field widgets in Owl for the main Odoo views
+
+* [Best Practices in Handling Performance Issues](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/best-practices-in-handling-performance-issues-3857)
+
+* [Odoo's Test Framework: Learn Best Practices](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/odoo-s-test-framework-learn-best-practices-3844): shows how to test Odoo modules
+
+* [Security: Odoo Code Hardening](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/security-odoo-code-hardening-3853): This talk shows developers hints of best practices to ensure the security of their Odoo code and avoid common pitfalls
+
+* [Empower Your App by Inheriting from Odoo Mixins](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/empower-your-app-by-inheriting-from-odoo-mixins-3860): Shows the many features that mixins can bring
+
+* [How to Design Resilient Odoo Crons](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/how-to-design-resilient-odoo-crons-3949): very important talk about how to design your crons the right way from TFR
+
+* [Odoo 3D Product View with Google model-viewer](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/odoo-3d-product-view-with-google-model-viewer-2108): How to add 3d models to Odoo
+
+* [Common Performance Pitfalls in Odoo Apps](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/common-performance-pitfalls-in-odoo-apps-3842): Important talk about performance from NSE
+
+
+* [Importing Big Data Made Easy](https://www.youtube.com/watch?v=3FlYr9gQvsU): The best talk ever made at Odoo
