@@ -2,7 +2,8 @@ This page lists all the talks from the OXP that we feel can help developers.
 
 ## **2022**
 
-* [Uncovering the cool tech in Odoo](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/uncovering-the-cool-tech-in-odoo-4903): This is quite a beginner's video but it's interesting to go over the basics once in a while.
+* [Uncovering the cool tech in Odoo](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/uncovering-the-cool-tech-in-odoo-4903): This is quite a beginnImporting Big Data Made Easy
+er's video but it's interesting to go over the basics once in a while.
 
 * [Adding features to Odoo PoS : a case study](https://www.odoo.com/fr_FR/event/odoo-experience-2022-2190/track/adding-features-to-odoo-pos-a-case-study-4724) : This talk explains how to modify the POS system, which can be tricky
 
@@ -62,5 +63,6 @@ This page lists all the talks from the OXP that we feel can help developers.
 
 * [Common Performance Pitfalls in Odoo Apps](https://www.odoo.com/fr_FR/event/odoo-experience-2020-2622/track/common-performance-pitfalls-in-odoo-apps-3842): Important talk about performance from NSE
 
+## **2019**
 
 * [Importing Big Data Made Easy](https://www.youtube.com/watch?v=3FlYr9gQvsU): The best talk ever made at Odoo
