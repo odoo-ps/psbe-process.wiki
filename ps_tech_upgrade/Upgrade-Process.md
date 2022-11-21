@@ -224,6 +224,8 @@ Remember to move the ticket to the corresponding stage when needed (Functional -
 ### Dress rehearsal
 
 - A few days before going to production (2-3 days) request a new upgraded db to make sure everything is still working properly. Send it to the customer to test too.
+
+  N.B. if on SH, be sure to exit and re-enter the upgrade mode on the staging branch, wait for the upgrade to complete on the platform, then trigger a new build (push an empty commit or redeliver the last webhook for the branch). Only this way you're sure you're testing the upgrade on the latest version of production data (well, the latest backup really).
 - Make a list of all steps for the day of the final upgrade - Read the wikis for going to prod in case you have any  question about it.
 - Test the whole upgrade process and track the time to communicate to the client the down time period.
 - Check the Lines of Code of the upgraded database:
