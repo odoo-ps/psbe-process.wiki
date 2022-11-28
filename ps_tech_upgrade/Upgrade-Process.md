@@ -34,8 +34,10 @@
 
 ### Make modules installable in an EMPTY DATABASE
 
-1. **Make a template** of your db with all required modules installed. (Will help you save time during numerous drop/create).
-    - by e.g.: createdb mydb_template -T db_template
+1. **Make a local template** of your db with all required modules installed. (Will help you save time during numerous drop/create).
+    - find all standard modules required by your custom project (e.g. via [manifestoo](https://github.com/sbidoul/manifestoo))
+    - create odoo db in the desired version with required std modules installed (e.g. via `odev init <new_db_template> <version> <comma_separated_list_of_std_module_requirements>`; [`odev` docs](https://github.com/odoo-ps/psbe-ps-tech-tools/tree/odev#odev))
+    - by e.g.: `createdb <new_db_to_test_against> -T <new_db_template>`
 
 2. **Create a new branch to work in** (Could be one branch per module to upgrade)
     - by e.g.: \<version>-\<upgrade>-\<trigram> or \<version>-\<upgrade>-\<module>-\<trigram>. Like: 15.0-upgrade-aup
