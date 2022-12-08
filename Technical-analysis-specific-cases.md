@@ -14,11 +14,11 @@
 
 
 ### Code review
-For code review, you need to get ahold of the module code. If it's a free module you can download it off the Odoo App Store. If it's not free, ask MVA to send you the module.
+For code review, you need to get ahold of the module code. If it's a free module you can download it off the Odoo App Store. If it's not free, ask MVA or SEA to send you the module.
 
 The process has changed so please read carefully:
 
-1. First look at what the module does, check with the Business Analyst that it does what the customer needs. If not, the module is refused
+1. First check the licence ! Look at what the module does, check with the Business Analyst that it does what the customer needs. If not, the module is refused
 
 2. Start reading thought the code. You can immediately see if you find enormities that would disqualify this code. Bad code is easy to spot, or you might just notice something that you know will be a problem. Ask yourself this: Would I maintain this code? If the answer is no, the module is refused
 
@@ -28,13 +28,11 @@ The process has changed so please read carefully:
 * it comes from an error in the module => refused
 * it comes from a test failing => ok but tests will need to be corrected, so allow time for that in estimate for code review
 
-5. If the module is not too big, and you did all these steps and feel like this is maintainable code, the review is done. The number.of lines and maintenance cost are visible on the app page on the app store. If you feel the module is too large to be validated in the hour, hour and a half you spent, use odoo-bin cloc to estimate the time for a full review as app page doesn't discriminate between python, xml, etc.
+5. Use odoo-bin cloc to estimate the time for a full review as app page doesn't discriminate between python, xml, etc. and use the ps-tools to give a proper estimation to the BA for the whole review. If you refuse it you can still give advice on how to fix the errors or a estimation in time and material if the customer want us to do it.
 
-6. If you validated or refused the module task goes in "functional testing" 
+6. If you validated or refused the module task goes in "Waiting for client go" 
 
-7. On the partner-project, add a commit to specify the result of your test as so:
-![](https://user-images.githubusercontent.com/42338102/97451235-d73c1e80-1933-11eb-845f-6ca8d2f24af0.png)
-
+7. When the task reach the Planning stage, you can use the branch previously created to Open a PR to master and do the review.
 ### Project psbe-partner-requests
 
 This project is for us at PS tech to do some tests without having to waste time creating a trial project. If you use it for something, put your trigram in your branch so people don't mess with it. If you use to test third party apps, name the branch with the tech name of the module. Use commits to give your feedback on the module. For instance if you commit that the module is bad and will not be maintained or reused, it saves time for someone else the would have to analyse this module and it will be displayed on the branch in odoo.sh and github.
