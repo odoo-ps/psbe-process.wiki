@@ -24,7 +24,7 @@ The process has changed so please read carefully:
 
 3. Based on the customer's need ask yourself this other question: Would I use and mofiy this code or start from scratch? If you would start from scratch, the module is refused
 
-4. Install it on a branch of the customer sh project. If the customer is not yet on sh, use the project psbe-partner-requests. Check if everything seems ok. If the branch is red 2 cases:
+4. Install it on the project psbe-pstech-reviews. Check if everything seems ok. If the branch is red 2 cases:
 * it comes from an error in the module => refused
 * it comes from a test failing => ok but tests will need to be corrected, so allow time for that in estimate for code review
 
