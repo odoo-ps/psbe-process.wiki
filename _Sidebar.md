@@ -30,7 +30,6 @@
 
 ###### Upgrade (PDA)
 
-[Upgrade team](Upgrades-team) <br/>
 [Upgrade Process (Technical)](Upgrade-Process) <br/>
 [Upgrade Process (Functional)](Upgrade-Process-Functional) <br/>
 [Update the data - Migration scripts](Update-the-data-migration-scripts) <br/>
