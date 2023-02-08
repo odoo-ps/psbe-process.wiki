@@ -20,7 +20,8 @@ Watch the explanation in [this video](https://drive.google.com/file/d/10_wVR7Y79
         - Tags: "Team BE-IN", "saas".
         - Move the subtasks to [PSIN Custom Upgrades Issues](https://www.odoo.com/web#action=333&active_id=4645&model=project.task)
         - Add Loc tag
-        - Ping @Jinal Patel (jip) to let her know a new project has arrived in her pipe. 
+        - ⚠ SaaS custom project are for IN team members. However, should the SaaS DB have /studio in the loc of the custom modules, we (PSBE) have to double-check the server actions and the complexity of the code. Ask to PDA for more insights.
+        - Ping @Jinal Patel (jip) to let her know a new project has arrived in her pipe.
         - Send an email to the client saying that we have well received the upgrade request and that a tech will soon by assigned to work on the upgrade
 
         <a name="stay-in-SAAS" />
@@ -49,10 +50,13 @@ Watch the explanation in [this video](https://drive.google.com/file/d/10_wVR7Y79
     - Developments are still ongoing (look for any task in [PSBE - Tech Quickstart](https://www.odoo.com/web#action=333&active_id=549&model=project.task) and ask the BA) (Video: 10:30 to 11:50).
     - The Maintenance fees are reduced by more than 50% with Maintenance Adjustment (see with the sales + his manager for a potential regularization).
 
-5. Everything is completed and fine? Set the task as Ready and send an email to the customer to let him know the upgrade process has started.
-    - The customer should have at least 2 staging branches during the upgrade: one for the current version and the other for the upgraded version. (Video: 14:20 to 15:35).
-    - Confirm with the customer which branch can be rebuild and used for the upgrade (if 2 or more branches on the project). Let the sales know that you'll add a new staging branch for the upgrade (if only 1 on the project). <br/>
-    Mail template: ***PSBE Upgrade - Upgrade start***
+5. Everything is completed and fine? Set the task as Ready and send an email to the customer to let him know the upgrade process has started. <br/>
+Mail template: ***PSBE Upgrade - Upgrade start***
+
+    - For SH projects: The customer should have at least 2 staging branches during the upgrade: one for the current version and the other for the upgraded version. (Video: 14:20 to 15:35).
+        - If the Odoo.SH project hosts 2 or more staging branches, confirm with the customer which branch can be rebuild and used for the upgrade.
+        - If the Odoo.SH project hosts only 1 staging branch, the developer needs to add a **free** staging branch for upgrade purposes.<br/>
+      You must ping the saleperson to explain that he/she doesn't have to take that upsell into account. 
 
 > Other info in the video:
 > - Upgrade project pipe: 00:00 to 2:00
@@ -137,6 +141,7 @@ Watch the explanation in [this video](https://drive.google.com/file/d/1k8sr3bYEe
     - Take a look at the upgraded database and let the customer know it has been successfully upgraded and they can use it again.
     - Explain the post upgrade procedure to create tickets.  <br/>
     Mail template: ***PSBE Upgrade - Production upgrade ready*** 
+    - Ask the developper to delete the staging branch created for upgrade purposes.
     - Set the upgrade task as "Done". All the subtasks should be closed (Done or Canceled).
 
 5. Stay available for urgent fixes and enjoy the good work done. <br/>
