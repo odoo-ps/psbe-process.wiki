@@ -45,6 +45,10 @@
    **Create a new branch to merge the code once it's ready** (For SH projects, this should be the expected branch to be on the staging environment)
     - by e.g.: \<version>-\<staging> on SH or \<version>-\<customer> on SAAS customers. Like: 15.0-staging (SH) or 15.0-customer-name (SAAS)
 
+   In the following image, you can find an example of good practises on how to work in the repo on the different stages of the Upgrade Process:<br/><br/>
+![Good-practises-repo](https://user-images.githubusercontent.com/28193899/217796763-8c7b9bf7-f29e-47c1-ae26-462ea0505f90.png)
+
+
 3. **Add [pre-commit](Development-common-practices#pre-commit)** to the project for the intended version and **Run it on all the files**. <br/>
    Check the warnings and fix them, check the code modified by pre-commit and commit it. You can [create a PR](#pull-requests) for the code to be reviewed. <br/>
    For _\_\_manifest___ tips, check the following point.
