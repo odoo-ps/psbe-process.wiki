@@ -20,7 +20,17 @@ Watch the explanation in [this video](https://drive.google.com/file/d/10_wVR7Y79
         - Tags: "Team BE-IN", "saas".
         - Move the subtasks to [PSIN Custom Upgrades Issues](https://www.odoo.com/web#action=333&active_id=4645&model=project.task)
         - Add Loc tag
-        - ⚠ SaaS custom project are for IN team members. However, should the SaaS DB have /studio in the loc of the custom modules, we (PSBE) have to double-check the server actions and the complexity of the code. Ask to PDA for more insights.
+        - ⚠ SaaS custom project are for IN team members. When you have a saas db with “odoo/studio” module in the loc. This means that the db has python code directly embedded in the database and not set into modules as it should be done. We need to investigate this, clean (put it into module(s)) and maybe move the db from Saas to SH. This is a discussion to have with the account manager of the client and the boss. If clean-up is needed, the project should be left in PSBE and not moved to PSIN. Ask to PDA for more insights.
+
+
+Step 1: check the client database, make a copy. 
+Step 2: Go to the “Server Actions”
+Step 3: Open one, and go over the different records. We are looking for Python code written under the “Python code” tab. When you see code go to step 4. 
+Step 4: Click on the small bug button, look for the “View Metadata” section. If no XML ID is set, it means that it is handwritten. Should be in a module. 
+
+
+You can also check the “Automated Actions”
+
         - Ping @Jinal Patel (jip) to let her know a new project has arrived in her pipe.
         - Send an email to the client saying that we have well received the upgrade request and that a tech will soon by assigned to work on the upgrade
 
