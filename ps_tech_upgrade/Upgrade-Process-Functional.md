@@ -20,27 +20,20 @@ Watch the explanation in [this video](https://drive.google.com/file/d/10_wVR7Y79
         - Tags: "Team BE-IN", "saas".
         - Move the subtasks to [PSIN Custom Upgrades Issues](https://www.odoo.com/web#action=333&active_id=4645&model=project.task)
         - Add Loc tag
-        - ⚠ SaaS custom project are for IN team members. When you have a saas db with “odoo/studio” module in the loc. This means that the db has python code directly embedded in the database and not set into modules as it should be done. We need to investigate this, clean (put it into module(s)) and maybe move the db from Saas to SH. This is a discussion to have with the account manager of the client and the boss. If clean-up is needed, the project should be left in PSBE and not moved to PSIN. Ask to PDA for more insights.
+        - ⚠ SaaS custom project are for IN team members. When you have a saas db with “odoo/studio” module in the Loc. This means that the db has Python code directly embedded in the database and not set into modules as it should be done. We need to investigate this (video [check odoo/studio](https://drive.google.com/file/d/1jNmJ0ggFVJ-0IH41ILA65yWVkq-4orAB/view?usp=sharing )), clean (put it into module(s)) and maybe move the db from Saas to SH. This is a discussion to have with the account manager of the client and the PDA. If clean-up is needed, the project should be left in PSBE and not moved to PSIN. To stay in SAAS, the database has to be cleaned (all custom code inside modules) and for a total amount of less than 25 hours of development. Ask to PDA for more insights.  
 
-
-* * * * * Step 1: check the client database, make a copy. 
-* * * * * Step 2: Go to the “Server Actions”
-* * * * * Step 3: Open one, and go over the different records. We are looking for Python code written under the “Python code” tab. When you see code go to step 4. 
-* * * * * Step 4: Click on the small bug button, look for the “View Metadata” section. If no XML ID is set, it means that it is handwritten. Should be in a module. 
-
-
-You can also check the Automated Actions.
+          * Step 1: check the client database, make a copy. 
+          * Step 2: Go to the “Server Actions”
+          * Step 3: Open one, and go over the different records. We are looking for Python code written under the “Python code” tab. When you see code go to step 4. 
+          * Step 4: Click on the small bug button, look for the “View Metadata” section. If no XML ID is set, it means that it is handwritten. Should be in a module. You can also check the Automated Actions.
 
         - Ping @Jinal Patel (jip) to let her know a new project has arrived in her pipe.
         - Send an email to the client saying that we have well received the upgrade request and that a tech will soon by assigned to work on the upgrade
-
-        <a name="stay-in-SAAS" />
-        <sup>(1)</sup> To stay in SAAS, the database has to be cleaned (all custom code inside modules) and for a total amount of less than 25 hours of development. In case of potential switch to SH, confirm with PDA.
-    - **Referrer**: (video: 27:25 to 31:35)
+        - **Referrer**: (video: 27:25 to 31:35)
         - If there is a tag Maintained by Referrer on the upgrade main task.
         - Inform the sales that the partner should be handling the custom part of the upgrade, if the maintenance fee is paid to him. 
         - Move the parent task to Standard Upgrades stage and the subtasks in [Upgrade Issues](https://www.odoo.com/web#action=333&active_id=70&model=project.task)
-        - Inform the customer.
+      - Inform the customer.
 
 2. Complete the missing description of the project for Saas and Sh (video: 3:30 to 24:28)
     - All modules covered by Maintenance?
