@@ -42,6 +42,8 @@ The modules should be named following a precise format, they should start with t
 
 The version of the module is located in the <em>__manifest\__.py</em> file and should follow this precise format: <em>ODOO_MAJOR.ODOO_MINOR.MODULE_MAJOR.MODULE_MINOR.BUGFIX</em>. It has to look like this: 15.0.1.0.0 where 15.0 describe the full odoo version and 1.0.0 describe the module version.
 
+For most cases, the module version should be treated separately from odoo version, increasing independently along with changes done in the module code (that also means if odoo major version increases, eg. during an upgrade, the module version does not get reset to a lower one, but keeps increasing on its own). There's no strict rule on what versioning scheme to use for the module, the important aspect is that the increase is meaningful and will trigger the necessary platform actions (e.g. odoo.sh will auto-update the module when the version is increased), but if in doubt on what to use, resorting to [Semantic Versioning](https://semver.org/) is in general good advice.
+
 ## For rec in self
 
 Most of the time, people forget about adding <code>for rec in self:</code> in their methods. This is not required all the time but it's required for many methods that might be called on multiple instances of the model at the same time. For example, a compute method might be called on all instances of the method because when the records are loaded, the compute method is triggered (note: it is also triggered when it's <em>depends</em> variables are changed)
