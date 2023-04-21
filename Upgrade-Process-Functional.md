@@ -18,7 +18,6 @@ Watch the explanation in [this video](https://drive.google.com/file/d/10_wVR7Y79
         If the DB stays in SAAS<sup>[(1)](#stay-in-SAAS)</sup>, transfer the project to India: <br/>
         - Stage: PSBE Custom Upgrades ⇒ PSIN Custom Upgrades.
         - Tags: "Team BE-IN", "saas".
-        - Move the subtasks to [PSIN Custom Upgrades Issues](https://www.odoo.com/web#action=333&active_id=4645&model=project.task)
         - Add Loc tag
         - ⚠ SaaS custom project are for IN team members. When you have a saas db with “odoo/studio” module in the Loc. This means that the db has Python code directly embedded in the database and not set into modules as it should be done. We need to investigate this (video [check odoo/studio](https://drive.google.com/file/d/1jNmJ0ggFVJ-0IH41ILA65yWVkq-4orAB/view?usp=sharing )), clean (put it into module(s)) and maybe move the db from Saas to SH. This is a discussion to have with the account manager of the client and PDA. If clean-up is needed, the project should be left in PSBE and not moved to PSIN. To stay in SAAS, the database has to be cleaned (all custom code inside modules) and for a total amount of less than 25 hours of development. Ask to PDA for more insights. 
 
