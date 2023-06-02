@@ -19,6 +19,7 @@ Here is a non-exhaustive list of changes types
     <li>[ADD]: New feature added</li>
     <li>[IMP]: Improved a module/feature</li>
     <li>[FIX]: Fixed a module/feature</li>
+    <li>[UPG]: Upgraded a module/feature</li>
     <li>[TYPO]: Fixed a typo</li>
     <li>[TEST]: Add/Improve/Fixe a unit test</li>
     <li>[MERGE]</li>
