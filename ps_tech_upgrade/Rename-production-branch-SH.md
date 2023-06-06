@@ -13,7 +13,7 @@ Steps to rename a prduction branch (read all the wiki before starting):
 3. Once the back up is finished, create a new branch from the production branch with name: **main**.
 
 4. On Github, set the new **main** branch as the default branch. <br/>
-    Github repo ⇒ Settings ⇒ Branches ⇒ Default branch
+    Github repo ⇒ Settings ⇒ General ⇒ Default branch
 
 5. Check staging branches:
     - If any staging branch is in another version (due to an upgrade for example) the database will be lost. To avoid this, create a backup for that branch before moving the production branch to development (step 4) and restore it after.
