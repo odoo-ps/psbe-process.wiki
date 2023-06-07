@@ -1,8 +1,8 @@
 ## Manager:
-CSC
+NSC
 
 ## Team: 
-CSC, MAU, NSC, AUP, ABT, KIJ, BBR, MSC
+CSC, MAU, NSC, AUP, ABT, KIJ, BBR, MSC, PARO, ISKO, OPLO, DAAD, ERL, MAVE, NAMA
 
 ## Rotation:
 The rotation of who's in charge of new maintenance tickets is by week.  
