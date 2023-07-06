@@ -2,7 +2,7 @@
 NBE
 
 ## Team
-JNC, CRO, BOA, DAG, AVS, ASD, EMI
+JNC, CRO, BOA, ASD, EMI, NGI, NIL, SILA, FLNC, NRY
 
 ## Rotation
 Please find our Calendar here: https://calendar.google.com/calendar/u/0?cid=Y19uaGlrN243aTd1bzNrM2x1OTkxZmI5a2F0Z0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t
