@@ -75,9 +75,9 @@ python3 -m pip install copier
 # navigate to the repo
 cd THE_PROJECT
 
-# copy config files to the repo
-copier copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
-git add --force .gitignore .eslintrc.yml .flake8 .isort.cfg .pre-commit-config.yaml .prettierrc.yml .pylintrc .pylintrc-mandatory
+# copy config files to the repo using the template by answering the prompts - if uncertain, go with the default answers
+copier --vcs-ref pre-commit-template git@github.com:odoo-ps/psbe-ps-tech-tools.git .
+git add --force .gitignore .eslintrc.yml .flake8 .isort.cfg .pre-commit-config.yaml .prettierrc.yml .pylintrc .pylintrc-mandatory .copier-answers.yml
 MSG=":heart_eyes: add pre-commit configs\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
 git commit -m "$(echo -e $MSG)" --no-verify
 
@@ -93,7 +93,9 @@ git commit -a -m "$(echo -e $MSG)" --no-verify
 # run pre-commit once for all files
 pre-commit run --all-files
 MSG=":rainbow: pre-commit cleaning\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
-git commit -a -m "$(echo -e $MSG)" --no-verify 
-```
+git commit -a -m "$(echo -e $MSG)" --no-verify
 
-Note. Example above is for v15. Check [here](https://github.com/odoo-ps/psbe-ps-tech-tools) for other supported versions.
+# to update the config
+cd THE_PROJECT
+copier update
+```
