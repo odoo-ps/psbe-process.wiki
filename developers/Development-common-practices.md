@@ -72,11 +72,14 @@ Pre-commit helps you to clean code or warn about possible problems. For example,
 # install copier on your computer if you still don't have it
 python3 -m pip install copier
 
+# or in case it is already installed, upgrade it 
+python3 -m pip install copier --upgrade
+
 # navigate to the repo
 cd THE_PROJECT
 
 # copy config files to the repo using the template by answering the prompts - if uncertain, go with the default answers
-copier git@github.com:odoo-ps/psbe-ps-tech-tools.git .
+copier copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
 git add --force .gitignore .eslintrc.yml .flake8 .isort.cfg .pre-commit-config.yaml .prettierrc.yml .pylintrc .pylintrc-mandatory .copier-answers.yml
 MSG=":heart_eyes: add pre-commit configs\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
 git commit -m "$(echo -e $MSG)" --no-verify
