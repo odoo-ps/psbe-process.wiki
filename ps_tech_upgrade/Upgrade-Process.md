@@ -268,14 +268,11 @@ Remember to move the ticket to the corresponding stage when needed (Functional -
 6. Let the maintenance team know the upgrade is finished. Send a message to the [Maintenance](https://discord.com/channels/687964858888617995/844688102727090206) channel. Don't forget to tag the team.
     - by e.g.: `Hello @Team: Maintenance, [CUSTOMER] is now upgraded to [VERSION NUMBER] 🥳 Their maintenance tickets can be assigned to me`
 
-7. Let the help team know the upgrade is finished. Send a message to the [rd-support-fun](https://discord.com/channels/678381219515465750/687342604567969865) channel.
-    - by e.g.: `Hello guys ! [CUSTOMER] is now upgraded in [VERSION NUMBER]. Their new tickets can be assigned to me. Subscription number: [SUBSCRIPTION]`
+7. Ring the bell :bell: and enjoy the good work done! :tada:  
 
-8. Ring the bell :bell: and enjoy the good work done! :tada:  
+8. Stay available for urgent fixes: Proactively check for new tickets/issues on the [Help](https://www.odoo.com/web#action=333&active_id=49&model=project.task) and [PSBE - Maintenance](https://www.odoo.com/web#action=333&active_id=1276&model=project.task) projects with filter on the subscription during 2 weeks post production.
 
-9. Stay available for urgent fixes: Proactively check for new tickets/issues on the [Help](https://www.odoo.com/web#action=333&active_id=49&model=project.task) and [PSBE - Maintenance](https://www.odoo.com/web#action=333&active_id=1276&model=project.task) projects with filter on the subscription during 2 weeks post production.
-
-10. After the upgrade, set the upgraded staging branch ISO prod. You can use:
+9. After the upgrade, set the upgraded staging branch ISO prod. You can use:
     ```sh
     git checkout main
     git pull
