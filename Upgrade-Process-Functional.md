@@ -8,6 +8,13 @@
 
 ### Step 1: Upgrade Request received
 
+**A new project is created when the first upgrade ticket arrives in the Upgrade Issues pipe. **
+
+**Assign TASC to the ticket and Ping her. **
+
+**She will handle the communication regarding this first ticket and will make first checks and dispatch. A reviewer will be assigned at the same time as a technician. This will allow a better distribution of resources. In the meantime, Tasc will handle the communication with the client if needed. **
+
+
 Watch the explanation in [this video](https://drive.google.com/file/d/10_wVR7Y794y57yfTwHPqXxr4f1tPTMbu).
 
 1. SAAS, SH, or Referrer?
