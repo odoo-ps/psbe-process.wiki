@@ -12,6 +12,7 @@ A new project is created when the first upgrade ticket arrives in the Upgrade Is
 
 Assign TASC to the ticket and Ping her. 
 She will handle the communication regarding this first ticket and will make first checks and dispatch. A reviewer will be assigned at the same time as a technician. This will allow a better distribution of resources. In the meantime, Tasc will handle the communication with the client if needed.
+
 For other countries (US, IN, ...), you can assess the ticket and ping the SPOC from the PSCountry team >>>
 List of SPOC per country: https://www.odoo.com/web#id=9991&cids=1&menu_id=6447&action=5066&model=knowledge.article&view_type=form
 
