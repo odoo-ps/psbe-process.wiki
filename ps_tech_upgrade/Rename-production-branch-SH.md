@@ -6,13 +6,13 @@ Steps to rename a prduction branch (read all the wiki before starting):
 
 0. Make sure the customer is not not using the database. The best moment for this is while an upgrade process is going to production.
 
-1. Create a back-up of the database.
+1. Create a back-up of the database.<br/>*Note: You do not need to download this backup locally, it will be available for restoration even after dropping the production database.*
 
-2. Connect to the support page *db/_odoo/support* and note the *Email limit*. You'll need it later.
+2. Connect to the support page `db/_odoo/support` and note the **Email limit**. You'll need it later.
 
-3. Once the back up is finished, create a new branch from the production branch with name: **main**.
+3. Once the back up is finished, create a new branch from the production branch with name: `main`
 
-4. On Github, set the new **main** branch as the default branch. <br/>
+4. On Github, set the new `main` branch as the default branch. <br/>
     Github repo ⇒ Settings ⇒ General ⇒ Default branch
 
 5. Check staging branches:
@@ -20,11 +20,11 @@ Steps to rename a prduction branch (read all the wiki before starting):
     - If any staging branch is in Upgrade Mode, exit the mode before moving the production branch to development.
     - If you wanna keep some other staging branch database, create a backup for it.
 
-6. On SH, move the production branch into the Development environment. This will also drop the staging branches.
+6. On SH, move the production branch into the Development environment. This will also drop the staging branches. This will not drop the backups.
 
 7. Move the new **main** branch into the Production environment.
 
-8. Restore the last backup created from production into the new **main** branch.
+8. Restore the last backup created from production into the new `main` branch.<br/>*Note: the manual backups may become visible only when the build is finished; do not panic.*
 
 9. Once the restore is completed:
     - Move the custom domains from the old production branch into the new **main** production branch and remove them from the old branch. 
