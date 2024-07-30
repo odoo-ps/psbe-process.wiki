@@ -267,6 +267,7 @@ _**Mandatory output:**  Nope_
 _**Description:**_
 It's done, yippee! The maintenance Fee of 4€ per hour will be add automatically on the subscription.
 
+- We usually support a freshly deployed task for ~2 weeks after deployment for bugs, as it's more efficient than going through the maintenance team (you still have the dev in mind)
 - If you have a bug related to that task, send a ticket to help It will reach the ps technical support who will solve the problem asap
 - If your client want to change something, no problem create a new task with the description change, you can/should reference this task in the description. 
 
