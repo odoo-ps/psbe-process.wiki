@@ -79,8 +79,8 @@ python3 -m pip install copier --upgrade
 cd THE_PROJECT
 
 # copy config files to the repo using the template by answering the prompts - if uncertain, go with the default answers
-copier copy git@github.com:odoo-ps/psbe-ps-tech-tools.git .
-git add --force .gitignore .eslintrc.yml .flake8 .isort.cfg .pre-commit-config.yaml .prettierrc.yml .pylintrc .pylintrc-mandatory .copier-answers.yml
+copier copy git@github.com:odoo-ps/psbe-ps-tech-tools.git . --trust
+git add --force .gitignore .eslintrc.yml .ruff.toml .pre-commit-config.yaml .prettierrc.cjs .pylintrc-odoo .copier-answers.yml 
 MSG="[PRE-COMMIT] :heart_eyes: add pre-commit configs\n\nsee https://github.com/odoo-ps/psbe-process/wiki/Development-common-practices#pre-commit"
 git commit -m "$(echo -e $MSG)" --no-verify
 
