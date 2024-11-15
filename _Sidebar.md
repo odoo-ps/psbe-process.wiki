@@ -24,9 +24,6 @@
 [Process](Presales-Tickets-Process) <br/>
 [ROI-RFX process](GAP-RFQ-RFI-RFP-and-POC-Process) <br/>
 [Routine](Presales-routine) <br/>
-[Technical analysis](Technical-analysis) <br/>
-[Is it a development?](Is-it-a-development%3F) <br/>
-[Specific Cases (code review, etc.)](Technical-analysis-specific-cases) <br/>
 
 # Functional team (CVI)
 
