@@ -2,22 +2,7 @@
 
 # Technical team (MVA)
 
-###### General
-[PS Tech Presentation](Ps-Tech-Presentation) <br/>
-[Timesheets](Timesheet) <br/>
-[Find information while coding](Find-information) <br/>
-[Common practices](Development-common-practices) <br/>
-[Commit guidelines](Commits-message-guidelines) <br/>
-[Git workflow](https://github.com/odoo-ps/psbe-process/wiki/Git-workflow) <br/>
-[Tips and tricks](Tips-and-tricks) <br/>
-[Recurrent bugs](List-of-bugs) <br/>
-[Code review guidelines](Code-review-guidelines) <br/>
-[Differences between Saas & SH](Starting-a-new-Saas-Customization) <br/>
-[Migrate DB from Saas to SH](https://github.com/odoo-ps/psbe-process/wiki/from-saas-to-sh) <br/>
-[OXP Tech Talks](oxp-tech-talks) <br/>
-[Change ownership of Github](Github-Ownership) <br/>
-[I have nothing to do, please help me](No-Tasks) <br/>
-[Edit this wiki](Edit-this-wiki) <br/>
+
 
 ###### Quickstart (SEA)
 [Quickstart processes](Ps-Saas-Customisation-process) <br/>
