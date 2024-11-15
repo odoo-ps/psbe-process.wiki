@@ -4,10 +4,6 @@
 
 
 
-###### Quickstart (SEA)
-[Quickstart processes](Ps-Saas-Customisation-process) <br/>
-[Start a quickstart task](PS-Tech-Presentation) <br/>
-
 ###### Maintenance (CSC)
 
 [Maintenance team](Maintenance-team) <br/>
@@ -19,10 +15,8 @@
 [Upgrade Process (Functional)](Upgrade-Process-Functional) <br/>
 [Update the data - Migration scripts](Update-the-data-migration-scripts) <br/>
 [Upgrade feature SH](Upgrade-feature-SH) <br/>
-[Rename prod branch SH](Rename-production-branch-SH) <br/>
 [Ran out of tasks?](Ran-out-of-tasks%3F-(Team-Upgrade-Maintenance)) <br/>
 
-###### Partner Requests (EHM)
 
 [Partner Request process](Partner) <br/>
 
