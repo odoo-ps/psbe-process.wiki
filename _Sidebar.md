@@ -9,7 +9,7 @@
 [Maintenance team](Maintenance-team) <br/>
 [Maintenance Process](Maintenance-process) <br/>
 
-###### Upgrade (PDA)
+###### Upgrade (CSC)
 
 [Upgrade Process (Technical)](Upgrade-Process) <br/>
 [Upgrade Process (Functional)](Upgrade-Process-Functional) <br/>
@@ -18,9 +18,7 @@
 [Ran out of tasks?](Ran-out-of-tasks%3F-(Team-Upgrade-Maintenance)) <br/>
 
 
-[Partner Request process](Partner) <br/>
-
-###### Presales (NBE)
+###### Presales (SEA)
 
 [Presales team](Presales) <br/>
 [Process](Presales-Tickets-Process) <br/>
