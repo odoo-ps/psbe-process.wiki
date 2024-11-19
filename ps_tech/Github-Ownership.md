@@ -1,1 +1,1 @@
-Check the history bisous
+https://www.odoo.com/odoo/knowledge/24382
