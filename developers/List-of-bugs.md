@@ -1,1 +1,1 @@
-Probably useless but to check by ROS 
+Moved to knwoledge https://www.odoo.com/odoo/knowledge/24369
