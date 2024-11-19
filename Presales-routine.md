@@ -1,1 +1,1 @@
-Soon to be moved to Knowledge
+https://www.odoo.com/odoo/knowledge/8356
