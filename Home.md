@@ -1,6 +1,6 @@
 # Professional services department
 
-(the wiki may be outdated, the current documentation is hosted on : https://www.odoo.com/odoo/knowledge. The transfer of relevant / important articles is on the way :) ) 
+(the wiki may be outdated, the current documentation is hosted on : https://www.odoo.com/odoo/knowledge (good starting article: https://www.odoo.com/odoo/knowledge/8296). The transfer of relevant / important articles is on the way :) ) 
 
 
 
